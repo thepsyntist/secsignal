@@ -4,6 +4,15 @@
 
 ## 2026-11-28
 
+### 🟠 College Board Confirms Data Breach Affecting Account Systems
+`exploited`
+
+College Board confirmed a data breach impacting account registration and financial aid application systems following student reports of unexpected password changes.
+
+**Do:** Monitor accounts for suspicious activity and review access controls for registration systems.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/)
+
 ### 🟠 TRENDnet TEW-751DR UPnP gena.php OS Command Injection
 `CVE-2026-138005 · CVSS 10.0 · EPSS 0.03`
 
@@ -931,22 +940,4 @@ A now-patched flaw in Ghostscript allows crafted files to escape the security sa
 **Do:** Update Ghostscript to the latest patched version across all Linux servers handling user-uploaded documents.
 
 [The Hacker News](https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html)
-
-## 2026-11-21
-
-### 🔴 Microsoft Entra Connect Health Flaw Exploited in Tenant Breach
-`exploited`
-
-Attackers exploited a vulnerability in Microsoft Entra Connect Health to gain unauthorized access to administrator email addresses and tenant configuration information.
-
-**Do:** Review Microsoft security advisories and audit Entra tenant configuration and access logs.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/)
-
-### 🔴 FBI National Crime Information Center Database Breached
-`exploited`
-
-FBI systems containing the National Crime Information Center (NCIC) database used for law enforcement information sharing have reportedly been breached.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/) · [SecurityWeek](https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/) · [The Record](https://therecord.media/fbi-cyberattack-data-breach)
 

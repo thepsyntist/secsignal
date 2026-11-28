@@ -1,5 +1,28 @@
 [
  {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes",
+  "tier": "watch",
+  "score": 61,
+  "headline": "College Board Confirms Data Breach Affecting Account Systems",
+  "tldr": "College Board confirmed a data breach impacting account registration and financial aid application systems following student reports of unexpected password changes.",
+  "action": "Monitor accounts for suspicious activity and review access controls for registration systems.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+   }
+  ],
+  "first_seen": "2026-11-28T23:45:09+00:00",
+  "updated": "2026-11-28T23:45:09+00:00"
+ },
+ {
   "key": "nvd:CVE-2026-138005",
   "tier": "watch",
   "score": 59,
