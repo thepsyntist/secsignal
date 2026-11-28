@@ -1,5 +1,30 @@
 [
  {
+  "key": "nvd:CVE-2026-138005",
+  "tier": "watch",
+  "score": 59,
+  "headline": "TRENDnet TEW-751DR UPnP gena.php OS Command Injection",
+  "tldr": "TRENDnet TEW-751DR version 1.03B01 contains an OS command injection vulnerability in the UPnP Event Handler via the uri argument in gena.php. The exploit is publicly available.",
+  "action": "Disconnect affected TRENDnet routers from the network or apply vendor patches if available.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-138005"
+  ],
+  "cvss": 10.0,
+  "epss": 0.03253,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138005"
+   }
+  ],
+  "first_seen": "2026-11-28T16:57:30+00:00",
+  "updated": "2026-11-28T16:57:30+00:00"
+ },
+ {
   "key": "rss:https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts",
   "tier": "watch",
   "score": 69,
@@ -17,10 +42,14 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
    }
   ],
   "first_seen": "2026-11-27T22:45:14+00:00",
-  "updated": "2026-11-27T22:45:14+00:00"
+  "updated": "2026-11-28T16:57:30+00:00"
  },
  {
   "key": "rss:https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach",
@@ -192,10 +221,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
    }
   ],
   "first_seen": "2026-11-27T13:59:01+00:00",
-  "updated": "2026-11-27T13:59:01+00:00"
+  "updated": "2026-11-28T16:57:30+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",

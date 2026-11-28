@@ -2,6 +2,17 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-11-28
+
+### 🟠 TRENDnet TEW-751DR UPnP gena.php OS Command Injection
+`CVE-2026-138005 · CVSS 10.0 · EPSS 0.03`
+
+TRENDnet TEW-751DR version 1.03B01 contains an OS command injection vulnerability in the UPnP Event Handler via the uri argument in gena.php. The exploit is publicly available.
+
+**Do:** Disconnect affected TRENDnet routers from the network or apply vendor patches if available.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138005)
+
 ## 2026-11-27
 
 ### 🔴 SAP and British DWP Confirm Cyberattacks and Source Code Access
@@ -38,7 +49,7 @@ The pCloud Pass password manager suffered a cyberattack where unknown devices co
 
 **Do:** Review account access logs, rotate master passwords, and monitor accounts for unauthorized activity.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/) · [The Hacker News](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html)
 
 ### 🟠 US Air Force Cloud One Platform Reported Breached
 `exploited`
@@ -56,7 +67,7 @@ Attackers tampered with Q-Dir and DesktopOK installation files and update proces
 
 **Do:** Verify integrity of downloaded SoftwareOK utilities and monitor endpoints for unauthorized remote access tools.
 
-[The Hacker News](https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html)
+[The Hacker News](https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/)
 
 ### 🟠 Switzerland Confirms AI-Assisted Cyberattacks Breach Critical Infrastructure
 `exploited`
@@ -938,22 +949,4 @@ Attackers exploited a vulnerability in Microsoft Entra Connect Health to gain un
 FBI systems containing the National Crime Information Center (NCIC) database used for law enforcement information sharing have reportedly been breached.
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/) · [SecurityWeek](https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/) · [The Record](https://therecord.media/fbi-cyberattack-data-breach)
-
-### 🔴 MONAI Label Arbitrary File Write Zero-Day Exploited by AI Agents
-`exploited`
-
-China-linked threat actors used autonomous AI agents to discover and exploit a zero-day arbitrary file write vulnerability in MONAI Label 0.8.5 and earlier, gaining root access to a university server.
-
-**Do:** Upgrade MONAI Label beyond version 0.8.5 or restrict network access to the server.
-
-[The Hacker News](https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html) · [SecurityWeek](https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/)
-
-### 🟠 GnuPG GPGME Memory Bug CVE-2026-129975
-`CVE-2026-129975`
-
-A memory bug in GPGME versions prior to 2.3.0, triggered by a malicious OpenPGP key with a long user ID, could expose application data. Fixed versions have been released.
-
-**Do:** Upgrade GPGME to version 2.3.0 or later.
-
-[The Hacker News](https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html)
 
