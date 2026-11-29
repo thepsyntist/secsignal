@@ -13,6 +13,60 @@ An OS command injection vulnerability exists in D-Link R15 routers up to version
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138165)
 
+### 🟠 D-Link R95 SetQoSHostInfo OS Command Injection CVE-2026-138225
+`CVE-2026-138225 · CVSS 10.0 · exploited`
+
+D-Link R95 version 1.04B04Beta contains an OS command injection vulnerability in the SetQoSHostInfo function of /bin/ssi via the Hostname argument. An exploit has been published.
+
+**Do:** Upgrade or apply patches for D-Link R95 when available, and restrict access to the web interface.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138225)
+
+### 🟠 D-Link R95 SetSecureDNSSettings OS Command Injection CVE-2026-138226
+`CVE-2026-138226 · CVSS 10.0 · exploited`
+
+D-Link R95 version 1.04B04Beta contains an OS command injection vulnerability in the SetSecureDNSSettings function via the URI argument. An exploit is publicly available.
+
+**Do:** Upgrade or apply patches for D-Link R95 when available, and restrict access to the web interface.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138226)
+
+### 🟠 D-Link R95 SetTimeSettings OS Command Injection CVE-2026-138227
+`CVE-2026-138227 · CVSS 10.0 · exploited`
+
+D-Link R95 version 1.04B04Beta contains an OS command injection vulnerability in the SetTimeSettings function via the TZLocation argument. An exploit has been made public.
+
+**Do:** Upgrade or apply patches for D-Link R95 when available, and restrict access to the web interface.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138227)
+
+### 🟠 D-Link DIR-X1860Z routerd Buffer Overflow CVE-2026-138278
+`CVE-2026-138278 · CVSS 10.0 · exploited`
+
+D-Link DIR-X1860Z version 1.0.7.260821.161908 contains a stack-based buffer overflow in the hexString2bin function of liblubus.so via key_index. An exploit has been published.
+
+**Do:** Upgrade D-Link DIR-X1860Z firmware or restrict remote administrative access.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138278)
+
+### 🟠 D-Link DIR-X1860Z telnet CGI OS Command Injection CVE-2026-138279
+`CVE-2026-138279 · CVSS 10.0 · exploited`
+
+D-Link DIR-X1860Z version 1.0.7.260821.161908 contains an OS command injection vulnerability in /www/cgi-bin/telnet via the x argument. An exploit has been disclosed.
+
+**Do:** Upgrade D-Link DIR-X1860Z firmware or restrict remote administrative access.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138279)
+
+### 🟠 New Balance Japan Suffers Breach Exposing 3.7 Million Records
+`exploited`
+
+New Balance Japan disclosed a third-party data breach exposing 3.74 million customer records from its online store.
+
+**Do:** Review third-party integrations and monitor impacted systems for unauthorized activity.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/)
+
 ## 2026-11-28
 
 ### 🟠 College Board Confirms Data Breach Affecting Account Systems
@@ -78,7 +132,7 @@ Hackers have reportedly breached the US Air Force's Cloud One computing platform
 
 **Do:** Review federal threat intelligence and harden cloud infrastructure access controls.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/) · [SecurityWeek](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/)
 
 ### 🟠 SoftwareOK Official Site Trojanized to Deliver Malware via Q-Dir and DesktopOK
 `exploited`
@@ -925,21 +979,4 @@ E-commerce platform Cleverbridge suffered a data breach exposing customer paymen
 **Do:** Review statements for unauthorized transactions if you made purchases via Cleverbridge.
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/)
-
-### 🟠 OpenRouter Drops AI Providers Following Months of Prompt Theft
-`exploited`
-
-Attackers stole prompts and data from inside three AI inference providers for months, prompting OpenRouter to drop the providers.
-
-**Do:** Audit AI vendor data retention policies and review integrations with third-party inference providers.
-
-[The Hacker News](https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/)
-
-### 🟠 Ghostscript Sandbox-Escape RCE Vulnerability in File Processing Apps
-
-A now-patched flaw in Ghostscript allows crafted files to escape the security sandbox and achieve remote code execution on servers processing PDFs and images.
-
-**Do:** Update Ghostscript to the latest patched version across all Linux servers handling user-uploaded documents.
-
-[The Hacker News](https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html)
 
