@@ -2,6 +2,17 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-11-29
+
+### 🟠 D-Link R15 Upload Handler OS Command Injection CVE-2026-138165
+`CVE-2026-138165 · CVSS 10.0`
+
+An OS command injection vulnerability exists in D-Link R15 routers up to version 1.22 via the filename argument in the upload handler. An exploit has been published.
+
+**Do:** Upgrade D-Link R15 firmware beyond 1.22 or restrict network access to the device.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138165)
+
 ## 2026-11-28
 
 ### 🟠 College Board Confirms Data Breach Affecting Account Systems
@@ -905,15 +916,6 @@ Hackers are actively exploiting a vulnerability in GL.iNet cloud remote manageme
 **Do:** Disable cloud remote management on GL.iNet devices and check for unauthorized backdoors.
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/) · [The Hacker News](https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html) · [SecurityWeek](https://www.securityweek.com/gl-inet-routers-kvms-compromised-via-remote-management-service-flaw/)
-
-### 🟠 Rackspace Spot Cloud Platform Breach Exposes Kubernetes Secrets
-`exploited`
-
-Rackspace notified customers that compromised credentials led to a breach of its Rackspace Spot platform, enabling attackers to deploy unauthorized workloads and access Kubernetes secrets in customer clusters.
-
-**Do:** Audit Rackspace Spot environments, rotate compromised credentials, and check Kubernetes clusters for unauthorized workloads.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/)
 
 ### 🟠 Cleverbridge Data Breach Exposes Credit Card Numbers and CVVs
 `exploited`
