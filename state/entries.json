@@ -1,5 +1,124 @@
 [
  {
+  "key": "rss:https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+  "tier": "watch",
+  "score": 64,
+  "headline": "RubyGems Metadata Regular Expression RCE Flaw",
+  "tldr": "RubyGems.org fixed a critical flaw allowing gem publishers to supply malicious regular expressions in metadata that, when combined with a memory corruption bug in Ruby's regexp compiler, could achieve remote code execution.",
+  "action": "Update Ruby and monitor RubyGems publishing pipelines.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html"
+   }
+  ],
+  "first_seen": "2026-11-30T11:49:40+00:00",
+  "updated": "2026-11-30T11:49:40+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys",
+  "tier": "watch",
+  "score": 61,
+  "headline": "easyDNS Data Breach Exposes Customer Info and AWS Keys",
+  "tldr": "Canadian domain name registrar easyDNS suffered a breach of its AWS account, resulting in the theft of customer personal information and AWS keys.",
+  "action": "Audit and rotate AWS keys exposed in the easyDNS breach.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
+   }
+  ],
+  "first_seen": "2026-11-30T11:49:40+00:00",
+  "updated": "2026-11-30T11:49:40+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-127148",
+  "tier": "watch",
+  "score": 59,
+  "headline": "CODESYS Control Runtime System Out-of-Bounds Write RCE",
+  "tldr": "An out-of-bounds write vulnerability in the CmpChannelMgr and CmpChannelMgrEmbedded components of CODESYS Control runtime system allows unauthenticated remote attackers to execute arbitrary code.",
+  "action": "Apply available security updates from CODESYS for affected Control runtime systems.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-127148"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127148"
+   }
+  ],
+  "first_seen": "2026-11-30T11:49:40+00:00",
+  "updated": "2026-11-30T11:49:40+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+  "tier": "watch",
+  "score": 56,
+  "headline": "Erlang/OTP TLS Client Impersonation Vulnerability CVE-2026-124286",
+  "tldr": "A critical vulnerability (CVE-2026-124286) in the Erlang/OTP TLS client implementation allows an attacker to impersonate TLS servers and intercept encrypted communications.",
+  "action": "Upgrade Erlang/OTP to patched versions addressing CVE-2026-124286.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-124286"
+  ],
+  "cvss": null,
+  "epss": 0.00368,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+   }
+  ],
+  "first_seen": "2026-11-30T11:49:40+00:00",
+  "updated": "2026-11-30T11:49:40+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach",
+  "tier": "watch",
+  "score": 53,
+  "headline": "Jagex RuneScape Discloses Security Breach",
+  "tldr": "Video game developer Jagex disclosed that attackers breached its systems and stole player data, prompting password reset warnings.",
+  "action": "Change passwords for RuneScape and Old School RuneScape accounts.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/"
+   }
+  ],
+  "first_seen": "2026-11-30T11:49:40+00:00",
+  "updated": "2026-11-30T11:49:40+00:00"
+ },
+ {
   "key": "nvd:CVE-2026-138445",
   "tier": "watch",
   "score": 51,
@@ -183,7 +302,8 @@
   "exploited": false,
   "kev": false,
   "cves": [
-   "CVE-2026-138165"
+   "CVE-2026-138165",
+   "CVE-2026-138416"
   ],
   "cvss": 10.0,
   "epss": null,
@@ -192,10 +312,14 @@
    {
     "source": "NVD",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138165"
+   },
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138416"
    }
   ],
   "first_seen": "2026-11-29T07:39:52+00:00",
-  "updated": "2026-11-29T07:39:52+00:00"
+  "updated": "2026-11-30T11:49:40+00:00"
  },
  {
   "key": "rss:https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes",
@@ -342,10 +466,14 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/"
    }
   ],
   "first_seen": "2026-11-27T22:45:14+00:00",
-  "updated": "2026-11-27T22:45:14+00:00"
+  "updated": "2026-11-30T11:49:40+00:00"
  },
  {
   "key": "rss:https://therecord.media/japan-education-ministry-cyberattack",
@@ -400,10 +528,14 @@
    {
     "source": "The Record",
     "url": "https://therecord.media/sap-germany-cyberattack-github"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/"
    }
   ],
   "first_seen": "2026-11-27T13:59:01+00:00",
-  "updated": "2026-11-27T13:59:01+00:00"
+  "updated": "2026-11-30T11:49:40+00:00"
  },
  {
   "key": "rss:https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks",
@@ -15671,52 +15803,6 @@
   ],
   "first_seen": "2026-10-31T12:44:35+00:00",
   "updated": "2026-11-02T16:19:35+00:00"
- },
- {
-  "key": "ghsa:GHSA-hff9-5pqw-6w9f",
-  "tier": "act",
-  "score": 72,
-  "headline": "imgproxy ICO Loader Integer Overflow RCE Vulnerability",
-  "tldr": "An integer overflow in the ICO loader of imgproxy, imgproxy/v2, and imgproxy/v3 allows remote code execution or denial of service via a crafted network request.",
-  "action": "Upgrade imgproxy to the latest patched version.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "github",
-  "links": [
-   {
-    "source": "GitHub Advisory",
-    "url": "https://github.com/advisories/GHSA-hff9-5pqw-6w9f"
-   }
-  ],
-  "first_seen": "2026-10-31T05:54:37+00:00",
-  "updated": "2026-10-31T05:54:37+00:00"
- },
- {
-  "key": "ghsa:GHSA-4xm8-rg9h-jhq2",
-  "tier": "watch",
-  "score": 67,
-  "headline": "Signal K Server Path Traversal JWT Secret Disclosure and RCE",
-  "tldr": "A path traversal flaw in signalk-server and @signalk/resources-provider allows unauthenticated users to read arbitrary files, including the JWT signing secret, leading to RCE.",
-  "action": "Upgrade signalk-server and @signalk/resources-provider to patched versions.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "GitHub Advisory",
-    "url": "https://github.com/advisories/GHSA-4xm8-rg9h-jhq2"
-   }
-  ],
-  "first_seen": "2026-10-31T05:54:37+00:00",
-  "updated": "2026-10-31T05:54:37+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/10/chinese-hackers-use-ai-powered-artex-to.html",

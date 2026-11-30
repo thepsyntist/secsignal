@@ -4,6 +4,50 @@
 
 ## 2026-11-30
 
+### 🟠 RubyGems Metadata Regular Expression RCE Flaw
+
+RubyGems.org fixed a critical flaw allowing gem publishers to supply malicious regular expressions in metadata that, when combined with a memory corruption bug in Ruby's regexp compiler, could achieve remote code execution.
+
+**Do:** Update Ruby and monitor RubyGems publishing pipelines.
+
+[The Hacker News](https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html)
+
+### 🟠 easyDNS Data Breach Exposes Customer Info and AWS Keys
+`exploited`
+
+Canadian domain name registrar easyDNS suffered a breach of its AWS account, resulting in the theft of customer personal information and AWS keys.
+
+**Do:** Audit and rotate AWS keys exposed in the easyDNS breach.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/)
+
+### 🟠 CODESYS Control Runtime System Out-of-Bounds Write RCE
+`CVE-2026-127148 · CVSS 9.8`
+
+An out-of-bounds write vulnerability in the CmpChannelMgr and CmpChannelMgrEmbedded components of CODESYS Control runtime system allows unauthenticated remote attackers to execute arbitrary code.
+
+**Do:** Apply available security updates from CODESYS for affected Control runtime systems.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127148)
+
+### 🟠 Erlang/OTP TLS Client Impersonation Vulnerability CVE-2026-124286
+`CVE-2026-124286 · EPSS 0.00`
+
+A critical vulnerability (CVE-2026-124286) in the Erlang/OTP TLS client implementation allows an attacker to impersonate TLS servers and intercept encrypted communications.
+
+**Do:** Upgrade Erlang/OTP to patched versions addressing CVE-2026-124286.
+
+[The Hacker News](https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html)
+
+### 🟠 Jagex RuneScape Discloses Security Breach
+`exploited`
+
+Video game developer Jagex disclosed that attackers breached its systems and stole player data, prompting password reset warnings.
+
+**Do:** Change passwords for RuneScape and Old School RuneScape accounts.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/)
+
 ### 🟠 Umami Reports API SQL Injection Vulnerability
 `CVE-2026-138445 · CVSS 9.9`
 
@@ -16,13 +60,13 @@ Umami through 3.5.0 contains an SQL injection vulnerability in the Reports API o
 ## 2026-11-29
 
 ### 🟠 D-Link R15 Upload Handler OS Command Injection CVE-2026-138165
-`CVE-2026-138165 · CVSS 10.0`
+`CVE-2026-138165, CVE-2026-138416 · CVSS 10.0`
 
 An OS command injection vulnerability exists in D-Link R15 routers up to version 1.22 via the filename argument in the upload handler. An exploit has been published.
 
 **Do:** Upgrade D-Link R15 firmware beyond 1.22 or restrict network access to the device.
 
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138165)
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138165) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138416)
 
 ### 🟠 D-Link R95 SetQoSHostInfo OS Command Injection CVE-2026-138225
 `CVE-2026-138225 · CVSS 10.0 · exploited`
@@ -107,7 +151,7 @@ SAP and the UK Department for Work and Pensions experienced security incidents, 
 
 **Do:** Audit employee GitHub tokens and review access controls for development environments.
 
-[The Record](https://therecord.media/uk-department-work-pensions-cyber-incident) · [SecurityWeek](https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/) · [The Record](https://therecord.media/sap-germany-cyberattack-github)
+[The Record](https://therecord.media/uk-department-work-pensions-cyber-incident) · [SecurityWeek](https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/) · [The Record](https://therecord.media/sap-germany-cyberattack-github) · [SecurityWeek](https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/)
 
 ### 🔴 Direk Tech Smart Portal Missing Authorization Active Directory Privilege Escalation
 `CVE-2026-137706 · CVSS 9.9`
@@ -187,7 +231,7 @@ Medical technology company Boston Scientific is sending breach notices to indivi
 
 **Do:** Monitor affected individuals for identity theft and watch for official guidance.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/) · [SecurityWeek](https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/)
 
 ### 🟠 Japan Education Ministry Procurement System Breached
 `exploited`
@@ -854,15 +898,6 @@ Hackers exploited an Azure API Management Classic tier vulnerability to steal AP
 **Do:** Review Azure API Management configurations and rotate compromised API credentials.
 
 [The Record](https://therecord.media/norway-microsoft-cyberattack-equinor) · [SecurityWeek](https://www.securityweek.com/azure-flaw-exploited-to-target-secrets-at-norwegian-energy-firms/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/)
-
-### 🔴 Cisco Expressway RCE Flaw Actively Exploited
-`exploited`
-
-CISA added a critical Cisco Expressway RCE vulnerability to its KEV catalog after confirming active exploitation in the wild.
-
-**Do:** Apply the latest security updates from Cisco immediately.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/)
 
 ### 🔴 Now exploited: Idunno.AntiCsrf ASP.NET Library RCE Flaw CVE-2026-131914 Exploited
 `CVE-2026-131914, CVE-2026-132165, CVE-2026-132224, CVE-2026-136716 · EPSS 0.01 · CISA KEV`
