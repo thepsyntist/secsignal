@@ -1,5 +1,30 @@
 [
  {
+  "key": "nvd:CVE-2026-138445",
+  "tier": "watch",
+  "score": 51,
+  "headline": "Umami Reports API SQL Injection Vulnerability",
+  "tldr": "Umami through 3.5.0 contains an SQL injection vulnerability in the Reports API object filters via the prefix field. Authenticated users or share token holders can exploit this to read or modify data.",
+  "action": "Upgrade Umami beyond version 3.5.0.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-138445"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138445"
+   }
+  ],
+  "first_seen": "2026-11-30T00:26:02+00:00",
+  "updated": "2026-11-30T00:26:02+00:00"
+ },
+ {
   "key": "nvd:CVE-2026-138225",
   "tier": "watch",
   "score": 64,
@@ -15694,29 +15719,6 @@
   "updated": "2026-10-31T05:54:37+00:00"
  },
  {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/critical-linux-kernel-flaw-allows-remote-root-attacks-on-mptcp-servers",
-  "tier": "act",
-  "score": 77,
-  "headline": "Linux Kernel MPTCP Remote Root RCE Vulnerability",
-  "tldr": "Researchers developed an exploit for a critical Linux kernel vulnerability enabling unauthenticated remote root execution on servers with MPTCP listeners.",
-  "action": "Monitor for Linux kernel updates addressing MPTCP vulnerabilities and apply patches promptly.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "linux kernel",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/critical-linux-kernel-flaw-allows-remote-root-attacks-on-mptcp-servers/"
-   }
-  ],
-  "first_seen": "2026-10-30T22:27:36+00:00",
-  "updated": "2026-10-30T22:27:36+00:00"
- },
- {
   "key": "rss:https://thehackernews.com/2026/10/chinese-hackers-use-ai-powered-artex-to.html",
   "tier": "watch",
   "score": 61,
@@ -15742,29 +15744,6 @@
   ],
   "first_seen": "2026-10-30T22:27:36+00:00",
   "updated": "2026-11-02T23:37:22+00:00"
- },
- {
-  "key": "ghsa:GHSA-5xjx-3w67-w9x9",
-  "tier": "watch",
-  "score": 59,
-  "headline": "actions/pypa/gh-action-pypi-publish: CA trust store issue in PyPI publishing",
-  "tldr": "pypi-publish action versions before 1.14.2 bundled a revoked root CA in the certifi trust store used for Sigstore Trusted Publishing and Digital Attestations.",
-  "action": "Upgrade actions/pypa/gh-action-pypi-publish to version 1.14.2 or later.",
-  "category": "supply_chain",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": 9.3,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "GitHub Advisory",
-    "url": "https://github.com/advisories/GHSA-5xjx-3w67-w9x9"
-   }
-  ],
-  "first_seen": "2026-10-30T22:27:36+00:00",
-  "updated": "2026-10-30T22:27:36+00:00"
  },
  {
   "key": "kev:CVE-2026-118527",
@@ -15809,31 +15788,6 @@
   "updated": "2026-11-02T16:19:35+00:00"
  },
  {
-  "key": "kev:CVE-2026-111357",
-  "tier": "act",
-  "score": 92,
-  "headline": "Ivanti Connect Secure Missing Auth Privilege Escalation Flaw Added to KEV",
-  "tldr": "CISA added CVE-2026-111357, a missing authentication vulnerability in Ivanti Connect Secure allowing privilege escalation, to its KEV catalog.",
-  "action": "Apply vendor mitigations and follow CISA BOD 26-04 guidance immediately.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2026-111357"
-  ],
-  "cvss": null,
-  "epss": 0.00316,
-  "watch": "ivanti",
-  "links": [
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111357"
-   }
-  ],
-  "first_seen": "2026-10-30T18:04:39+00:00",
-  "updated": "2026-10-30T18:04:39+00:00"
- },
- {
   "key": "rss:https://arstechnica.com/security/2026/10/hackers-steal-6-3-billion-from-binance-in-record-crypto-heist",
   "tier": "act",
   "score": 85,
@@ -15863,33 +15817,6 @@
   ],
   "first_seen": "2026-10-30T18:04:39+00:00",
   "updated": "2026-11-01T23:40:53+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/10/trezor-warns-of-suspected-hardware.html",
-  "tier": "watch",
-  "score": 69,
-  "headline": "Trezor Warns of Hardware Implant in Reseller Wallet",
-  "tldr": "Trezor warned customers about a suspected hardware implant in a Trezor Safe 5 wallet sold by reseller CryptoBilis that leaks recovery phrases over a mobile network.",
-  "action": "Move funds to a new wallet with a new recovery phrase if purchased from CryptoBilis.",
-  "category": "supply_chain",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/10/trezor-warns-of-suspected-hardware.html"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/trezor-warns-of-suspected-crypto-theft-implant-in-hardware-wallet/"
-   }
-  ],
-  "first_seen": "2026-10-30T18:04:39+00:00",
-  "updated": "2026-10-30T18:04:39+00:00"
  },
  {
   "key": "rss:https://therecord.media/florida-warns-5-million-affected-financial-aid-site-breach",
@@ -15948,129 +15875,6 @@
   "updated": "2026-11-02T16:19:35+00:00"
  },
  {
-  "key": "nvd:CVE-2026-18894",
-  "tier": "watch",
-  "score": 67,
-  "headline": "IBM Langflow OSS Stored Python Component Execution Flaw",
-  "tldr": "IBM Langflow OSS 1.0.0 through 1.12.4 allows remote attackers to trigger pre-existing stored Python component code in public workflows.",
-  "action": "Upgrade IBM Langflow OSS to version 1.12.5 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-18894"
-  ],
-  "cvss": 9.8,
-  "epss": 0.00427,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18894"
-   }
-  ],
-  "first_seen": "2026-10-30T18:04:39+00:00",
-  "updated": "2026-10-30T18:04:39+00:00"
- },
- {
-  "key": "nvd:CVE-2026-119597",
-  "tier": "watch",
-  "score": 67,
-  "headline": "OpenDeepWiki Hard-Coded JWT Signing Key Vulnerability",
-  "tldr": "OpenDeepWiki through 2.0.6 contains a hard-coded JWT signing key vulnerability allowing unauthenticated attackers to forge administrator tokens.",
-  "action": "Upgrade OpenDeepWiki beyond version 2.0.6.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-119597"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119597"
-   }
-  ],
-  "first_seen": "2026-10-30T18:04:39+00:00",
-  "updated": "2026-10-30T18:04:39+00:00"
- },
- {
-  "key": "nvd:CVE-2026-119660",
-  "tier": "watch",
-  "score": 67,
-  "headline": "MuseBot Authentication Bypass Vulnerability",
-  "tldr": "MuseBot before 2.0.0 contains an authentication bypass vulnerability allowing unauthenticated attackers to forge admin sessions using a hard-coded session key.",
-  "action": "Upgrade MuseBot to version 2.0.0 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-119660"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119660"
-   }
-  ],
-  "first_seen": "2026-10-30T18:04:39+00:00",
-  "updated": "2026-10-30T18:04:39+00:00"
- },
- {
-  "key": "nvd:CVE-2026-119706",
-  "tier": "watch",
-  "score": 67,
-  "headline": "InternLM LMDeploy Unauthenticated RCE Vulnerability",
-  "tldr": "InternLM LMDeploy 0.9.0 through 0.18.0 contains an unauthenticated RCE vulnerability allowing attackers to execute OS commands via pickled data sent to the /update_weights endpoint.",
-  "action": "Upgrade InternLM LMDeploy beyond version 0.18.0.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-119706"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119706"
-   }
-  ],
-  "first_seen": "2026-10-30T18:04:39+00:00",
-  "updated": "2026-10-30T18:04:39+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/10/teamviewer-flaw-lets-remote-computers.html",
-  "tier": "watch",
-  "score": 64,
-  "headline": "TeamViewer Host-to-Viewer Attack Vulnerability",
-  "tldr": "TeamViewer patched a vulnerability that allows a compromised or malicious host machine to attack the remote user connecting to control it during a session.",
-  "action": "Update TeamViewer to the latest patched version.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/10/teamviewer-flaw-lets-remote-computers.html"
-   }
-  ],
-  "first_seen": "2026-10-30T18:04:39+00:00",
-  "updated": "2026-10-30T18:04:39+00:00"
- },
- {
   "key": "rss:https://therecord.media/hackers-target-government-windows-systems-asia-new-malware",
   "tier": "watch",
   "score": 61,
@@ -16096,29 +15900,6 @@
   ],
   "first_seen": "2026-10-30T18:04:39+00:00",
   "updated": "2026-11-01T13:37:31+00:00"
- },
- {
-  "key": "rss:https://www.securityweek.com/bulletproof-host-virtualine-loses-its-domain-to-fbi-seizure",
-  "tier": "watch",
-  "score": 61,
-  "headline": "FBI Seizes Domain of Bulletproof Host Virtualine",
-  "tldr": "The FBI seized the domain of bulletproof hosting provider Virtualine, which supported ransomware, infostealers, and hack-for-hire services.",
-  "action": "",
-  "category": "outage",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/bulletproof-host-virtualine-loses-its-domain-to-fbi-seizure/"
-   }
-  ],
-  "first_seen": "2026-10-30T18:04:39+00:00",
-  "updated": "2026-10-30T18:04:39+00:00"
  },
  {
   "key": "kev:CVE-2026-76418",
@@ -16213,90 +15994,5 @@
   ],
   "first_seen": "2026-10-30T12:15:34+00:00",
   "updated": "2026-11-01T13:37:31+00:00"
- },
- {
-  "key": "rss:https://www.securityweek.com/fresh-wordpress-vulnerability-in-attackers-crosshairs",
-  "tier": "watch",
-  "score": 48,
-  "headline": "Fresh WordPress Vulnerability in Attackers’ Crosshairs",
-  "tldr": "Threat actors are attempting to exploit a high-severity unauthenticated race condition leading to remote code execution. The post Fresh WordPress Vulnerability in Attackers’ Crosshairs appeared first on SecurityWeek .",
-  "action": "",
-  "category": "",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/fresh-wordpress-vulnerability-in-attackers-crosshairs/"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/10/wordpress-rce-flaw-draws-nearly-63000.html"
-   }
-  ],
-  "first_seen": "2026-10-30T12:15:34+00:00",
-  "updated": "2026-10-30T18:04:39+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/10/official-claude-code-vs-code-extension.html",
-  "tier": "watch",
-  "score": 48,
-  "headline": "Official Claude Code VS Code Extension Compromised to Install Persistent SSH Backdoor",
-  "tldr": "Cybersecurity researchers have disclosed that the official Anthropic Claude Code extension was compromised on the Open VSX registry to install a persistent SSH backdoor on infected hosts. The issue has since been traced to the compromise of the Cursor Marketplace, prompting the AI coding platform Cursor to briefly take down the service to remove the malware.",
-  "action": "",
-  "category": "",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/10/official-claude-code-vs-code-extension.html"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/malicious-claude-code-extension-on-cursor-planted-ssh-backdoors/"
-   },
-   {
-    "source": "Ars Technica",
-    "url": "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/"
-   }
-  ],
-  "first_seen": "2026-10-30T12:15:34+00:00",
-  "updated": "2026-10-30T22:27:36+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/10/php2shell-attack-roots-25-servers.html",
-  "tier": "watch",
-  "score": 48,
-  "headline": "PHP2Shell Attack Roots 25 Servers, Breaches U.S. Government-Affiliated Network",
-  "tldr": "Cybersecurity researchers have disclosed details of what appears to be an artificial intelligence (AI)-assisted attack orchestrated by a suspected China-nexus threat actor that has leveraged the PHP2Shell vulnerabilities to breach exposed systems. The activity, which was observed on October 25, 2026, involved an attacker combining PHP2Shell with a kernel privilege escalation exploit to root",
-  "action": "",
-  "category": "",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/10/php2shell-attack-roots-25-servers.html"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/php2shell-attacks-root-palo-alto-firewalls-but-fail-against-wordpress/"
-   }
-  ],
-  "first_seen": "2026-10-30T12:15:34+00:00",
-  "updated": "2026-10-30T18:04:39+00:00"
  }
 ]

@@ -2,6 +2,17 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-11-30
+
+### 🟠 Umami Reports API SQL Injection Vulnerability
+`CVE-2026-138445 · CVSS 9.9`
+
+Umami through 3.5.0 contains an SQL injection vulnerability in the Reports API object filters via the prefix field. Authenticated users or share token holders can exploit this to read or modify data.
+
+**Do:** Upgrade Umami beyond version 3.5.0.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138445)
+
 ## 2026-11-29
 
 ### 🟠 D-Link R15 Upload Handler OS Command Injection CVE-2026-138165
@@ -959,24 +970,4 @@ China-aligned actor Webworm is using a customized SoftEther VPN Bridge disguised
 **Do:** Monitor network perimeters for anomalous or disguised SoftEther VPN traffic signatures.
 
 [The Hacker News](https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html)
-
-## 2026-11-22
-
-### 🟠 GL.iNet Cloud Remote Management Flaw Exploited
-`exploited`
-
-Hackers are actively exploiting a vulnerability in GL.iNet cloud remote management services to install custom malware, backdoors, and reverse shells on customer routers and KVM devices.
-
-**Do:** Disable cloud remote management on GL.iNet devices and check for unauthorized backdoors.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/) · [The Hacker News](https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html) · [SecurityWeek](https://www.securityweek.com/gl-inet-routers-kvms-compromised-via-remote-management-service-flaw/)
-
-### 🟠 Cleverbridge Data Breach Exposes Credit Card Numbers and CVVs
-`exploited`
-
-E-commerce platform Cleverbridge suffered a data breach exposing customer payment card information, including credit card numbers and CVV security codes.
-
-**Do:** Review statements for unauthorized transactions if you made purchases via Cleverbridge.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/)
 
