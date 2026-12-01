@@ -11,7 +11,7 @@ CISA added TYPO3 CMS CVE-2026-125160 (info disclosure) and Rejetto HTTP File Ser
 
 **Do:** Apply vendor mitigations for CVE-2026-125160 and CVE-2026-61500 per CISA BOD 26-04.
 
-[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-125160) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-61500)
+[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-125160) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-61500) · [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/) · [The Record](https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs) · [SecurityWeek](https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/)
 
 ### 🔴 Kedacom Phoenix Streaming Media Server Unrestricted File Upload RCE
 `CVE-2023-54425 · CVSS 9.8 · exploited`
@@ -22,6 +22,22 @@ Kedacom Phoenix surveillance platform streaming media server through 1R2SP8Fix5L
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2023-54425)
 
+### 🔴 Canada NEXCOL Export Permit System Breached
+`exploited`
+
+Global Affairs Canada took its New Export Controls Online (NEXCOL) system offline following a cyberattack suspected of using AI tools.
+
+[The Hacker News](https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html) · [SecurityWeek](https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/)
+
+### 🟠 WhatsApp Urges iOS Updates Due to Active Exploitation
+`exploited`
+
+WhatsApp urges iOS users to update their devices following the discovery of malware exploiting an older iOS vulnerability via malicious websites.
+
+**Do:** Update Apple iOS to the latest version immediately.
+
+[The Hacker News](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html)
+
 ### 🟠 Active Exploitation of WordPress WP Rocket RCE Flaw CVE-2026-125812
 `CVE-2026-125812 · EPSS 0.01 · exploited`
 
@@ -29,7 +45,7 @@ Threat actors are actively exploiting a critical remote code execution vulnerabi
 
 **Do:** Update WP Rocket immediately to the latest patched version.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/) · [The Hacker News](https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html) · [SecurityWeek](https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/)
 
 ### 🟠 FreeIPA krbPrincipalMatch Whitespace Privilege Escalation Flaw
 `CVE-2026-107934 · CVSS 9.1`
@@ -67,6 +83,23 @@ PyTables <= 3.12 automatically unpickles certain HDF5 metadata attributes withou
 
 [GitHub Advisory](https://github.com/advisories/GHSA-3r7g-mq96-7hhc)
 
+### 🟠 Linux Kernel USB2Shell Local Root Vulnerability
+
+A flaw dubbed USB2Shell in the Linux kernel allows crafted USB devices to run commands as root without authentication or user interaction upon connection.
+
+**Do:** Update Linux kernel to patched versions.
+
+[The Hacker News](https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html) · [The Hacker News](https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/)
+
+### 🟠 Nextgen Healthcare Mirth Connect BridgeLink Flaws
+`CVE-2026-128050, CVE-2026-128061, CVE-2026-128062`
+
+Nextgen Healthcare Mirth Connect BridgeLink versions prior to 26.3.1 contain default credentials and weak password vulnerabilities allowing RCE and MitM attacks.
+
+**Do:** Upgrade Mirth Connect BridgeLink to version 26.3.1 or later.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01)
+
 ### 🟠 Pion DTLS Signature Scheme Confusion Peer Impersonation Vulnerability
 `CVE-2026-135388 · CVSS 9.1 · EPSS 0.00`
 
@@ -98,7 +131,7 @@ A critical vulnerability in RabbitMQ allows unauthenticated users with access to
 
 An automated AI-powered credential theft campaign dubbed React2Keys has stolen over 50,000 credentials from 19,000 hosts across 400 organizations.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/) · [SecurityWeek](https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/)
 
 ### 🟠 Ghana Central Bank Warns of Cyberattacks Impacting Financial System
 `exploited`
@@ -106,6 +139,31 @@ An automated AI-powered credential theft campaign dubbed React2Keys has stolen o
 Ghana's central bank issued warnings regarding multiple cybersecurity incidents impacting dozens of banks and causing banking disruptions.
 
 [The Record](https://therecord.media/ghana-cyberattack-financial-system)
+
+### 🟠 WAVLINK WL-WN530BE1-A Buffer Overflow CVE-2026-140042
+`CVE-2026-140042 · CVSS 9.9 · EPSS 0.01`
+
+A stack-based buffer overflow exists in WAVLINK WL-WN530BE1-A M30BE1_V251117 via the protocol.csp endpoint device_name parameter.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-140042)
+
+### 🟠 Ruby websocket-driver Message Corruption CVE-2026-140016
+`CVE-2026-140004, CVE-2026-140016 · CVSS 9.1 · EPSS 0.01`
+
+An unauthenticated remote client can trigger message corruption or denial of service in websocket-driver via crafted draft75/draft76 WebSocket connections.
+
+**Do:** Update websocket-driver.
+
+[GitHub Advisory](https://github.com/advisories/GHSA-v36f-rjg3-3v46) · [GitHub Advisory](https://github.com/advisories/GHSA-pf93-24xc-xgxc)
+
+### 🟠 npm cross-spawn Windows Command Injection CVE-2026-137199
+`CVE-2026-137199 · CVSS 9.2 · EPSS 0.01`
+
+cross-spawn on Windows improperly escapes arguments when spawning batch files other than npm cmd-shims, allowing command injection.
+
+**Do:** Update cross-spawn.
+
+[GitHub Advisory](https://github.com/advisories/GHSA-ghv9-86vm-4v8m)
 
 ### 🟠 MY ERP SQL Injection Vulnerability CVE-2026-137903
 `CVE-2026-137903 · CVSS 9.8`
@@ -125,12 +183,67 @@ Jupyter MCP Server relies on the client-supplied Host header rather than TCP pee
 
 [GitHub Advisory](https://github.com/advisories/GHSA-f8rf-rcrx-h6r9)
 
+### 🟠 Japanese Power Company JERA Discloses Data Breach
+`exploited`
+
+Japan's JERA suffered a data breach where hackers stole 400 records containing email addresses and business partner information.
+
+[SecurityWeek](https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/)
+
+### 🟠 Hugging Face and GitHub Flooded With Fake Game Cheat Lures
+`exploited`
+
+Attackers flooded Hugging Face Spaces and GitHub with over 5,000 fake game-cheat pages distributing credential-stealing malware.
+
+[The Hacker News](https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html)
+
 ### 🟠 Turnitin and BilimClass Platforms Confirm Cyberattacks and Data Exposure
 `exploited`
 
 Education technology company Turnitin confirmed unauthorized access to systems between October 1 and November 23 exposing student data, alongside a breach at Kazakh software BilimClass.
 
 [The Record](https://therecord.media/kazakhstan-bilimclass-second-breach) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/)
+
+### 🟠 EDK II Network-Boot UEFI Secure Boot Bypass Flaw
+`CVE-2026-97631 · EPSS 0.01`
+
+An 18-year-old vulnerability, CVE-2026-97631, in EDK II's network-boot code allows network-based pre-OS code execution and Secure Boot bypass.
+
+**Do:** Apply firmware updates addressing EDK II network-boot vulnerabilities when available.
+
+[The Hacker News](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)
+
+### 🟠 OFFIS DCMTK DICOM Toolkit Authorization Flaws
+`CVE-2026-125130, CVE-2026-126500`
+
+OFFIS DCMTK Toolkit versions 3.5.4 through 3.7.0 contain missing authorization and string comparison vulnerabilities impacting product integrity and availability.
+
+**Do:** Update OFFIS DCMTK Toolkit beyond version 3.7.0.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02)
+
+### 🟠 WAGO OS Linux Shell Command Injection and PROFIBUS Flaws
+`CVE-2026-80466, CVE-2026-88850 · EPSS 0.01`
+
+Custom WAGO OS Linux versions prior to 4.10.0 (70) on CC100, Edge Controller, and PFC100 G2 devices contain vulnerabilities allowing shell command injection and PROFIBUS parameter modification.
+
+**Do:** Upgrade WAGO OS Linux to version 4.10.0 (70) or later.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01)
+
+### 🟠 Microsoft Store Fake 2FA and AI Apps Contain Backdoors
+`exploited`
+
+Fake applications disguised as 2FA tools and AI image upscalers on the Microsoft Store contained backdoors between September and November.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/)
+
+### 🟠 Illinois and Alabama Government Systems Disrupted
+`exploited`
+
+Cook County Illinois Circuit Court and Alabama's state pension system experienced cybersecurity incidents and outages.
+
+[The Record](https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site)
 
 ### 🟠 German Drugstore dm Discloses Bazaarvoice Third-Party Data Breach
 `exploited`
@@ -199,7 +312,7 @@ Canadian domain name registrar easyDNS suffered a breach of its AWS account, res
 
 **Do:** Audit and rotate AWS keys exposed in the easyDNS breach.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/) · [The Hacker News](https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/) · [The Hacker News](https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html) · [SecurityWeek](https://www.securityweek.com/easydns-data-breach-impacts-customer-information/)
 
 ### 🟠 CODESYS Control Runtime System Out-of-Bounds Write RCE
 `CVE-2026-127148 · CVSS 9.8`
@@ -838,224 +951,4 @@ BusyBox through 1.38.0 contains an absolute path traversal vulnerability in tftp
 **Do:** Update BusyBox to a patched version when available.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136411)
-
-## 2026-11-24
-
-### 🔴 Microsoft SharePoint Path Traversal RCE Vulnerability CVE-2026-70193
-`CVE-2026-70193 · CVSS 9.9`
-
-A path traversal vulnerability in Microsoft Office SharePoint allows an authorized attacker to execute code over a network. It carries a CVSS score of 9.9.
-
-**Do:** Apply the latest security updates for Microsoft SharePoint.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70193)
-
-### 🔴 Azure Event Grid Improper Authentication Flaw CVE-2026-62841
-`CVE-2026-62841 · CVSS 10.0`
-
-Improper authentication in Azure Event Grid allows an unauthorized attacker to elevate privileges over a network with a CVSS score of 10.0.
-
-**Do:** Apply the latest security updates for Azure Event Grid.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-62841)
-
-### 🔴 VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation
-`CVE-2026-123903 · exploited`
-
-Broadcom has shipped patches to address 23 vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one critical bug that could be abused to bypass authentication. The critical vulnerability, tracked as CVE-2026-123903, is rated 9.8 out of 10.0 on the CVSS scoring system.
-
-[The Hacker News](https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html) · [SecurityWeek](https://www.securityweek.com/vmware-updates-patch-critical-esx-vcenter-vulnerabilities/)
-
-### 🟠 Korea Electric Power Corporation Breached, Impacting 1.5 Million
-`exploited`
-
-A threat actor breached the internal network of Korea Electric Power Corporation (KEPCO) and accessed two systems containing customer, employee, and contractor data, impacting 1.5 million.
-
-**Do:** Monitor internal networks and review access controls for critical infrastructure systems.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/)
-
-### 🟠 Profile Data Roaming Service SSRF Privilege Escalation CVE-2026-109480
-`CVE-2026-109480 · CVSS 9.6`
-
-A server-side request forgery vulnerability in Profile Data Roaming Service (PDRS) allows an authorized attacker to elevate privileges over a network.
-
-**Do:** Apply available security patches for PDRS.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109480)
-
-### 🟠 Azure Machine Learning SSRF Privilege Escalation CVE-2026-118285
-`CVE-2026-118285 · CVSS 9.6`
-
-A server-side request forgery vulnerability in Azure Machine Learning allows an authorized attacker to elevate privileges over a network.
-
-**Do:** Apply the latest Azure Machine Learning updates.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-118285)
-
-### 🟠 Azure Site Recovery Improper Access Control CVE-2026-118286
-`CVE-2026-118286 · CVSS 9.1`
-
-Improper access control in Azure Site Recovery allows an unauthorized attacker to elevate privileges over a network.
-
-**Do:** Apply the latest updates for Azure Site Recovery.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-118286)
-
-### 🟠 M365 Copilot Improper Authorization Flaw CVE-2026-50691
-`CVE-2026-50691 · CVSS 9.9`
-
-Improper authorization in M365 Copilot allows an authorized attacker to elevate privileges over a network.
-
-**Do:** Apply the latest security updates for M365 Copilot.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-50691)
-
-### 🟠 CVE-2026-123167: SolarWinds Serv-U is affected by a privilege escalation vulnerability that, when exploited, can allow a
-`CVE-2026-123167 · CVSS 9.1 · exploited`
-
-SolarWinds Serv-U is affected by a privilege escalation vulnerability that, when exploited, can allow a domain administrator to access files that otherwise would require elevated privileges. The risk is lower for Windows installations.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123167)
-
-### 🟠 CVE-2026-123168: SolarWinds Serv-U is affected by an insufficient validation vulnerability that, when exploited, could l
-`CVE-2026-123168 · CVSS 9.1 · exploited`
-
-SolarWinds Serv-U is affected by an insufficient validation vulnerability that, when exploited, could lead to privilege escalation into the root user in Linux installations. The risk is lower for Windows installations.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123168)
-
-### 🟠 CVE-2026-123172: Solarwinds Serv-U is affected by a privilege escalation vulnerability that, when exploited, could lead 
-`CVE-2026-123172 · CVSS 9.1 · exploited`
-
-Solarwinds Serv-U is affected by a privilege escalation vulnerability that, when exploited, could lead to the escalation of privileges to root for Linux installations. The risk is lower for Windows installations.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123172)
-
-### 🟠 McDonald’s Japan discloses breach exposing customer purchase and location data
-
-McDonald’s Japan disclosed a cybersecurity breach that exposed customers’ purchase histories and mobile device location data.
-
-[The Record](https://therecord.media/japan-mcdonalds-cyberattack-breach) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/)
-
-### 🟠 European Commission Uncovers Data Breach in Cyberattack Investigation
-
-Names and email addresses of EU Academy users were exposed in the AI-assisted cyberattack the European Commission detected in October. The post European Commission Uncovers Data Breach in Cyberattack Investigation appeared first on SecurityWeek .
-
-[SecurityWeek](https://www.securityweek.com/european-commission-uncovers-data-breach-in-cyberattack-investigation/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/european-commission-confirms-data-theft-in-eu-academy-breach/)
-
-### 🟠 Authentication Methods Portal Extension XSS Flaw CVE-2026-109490
-`CVE-2026-109490 · CVSS 9.3`
-
-An XSS vulnerability in the Authentication Methods Portal Extension allows an unauthorized attacker to elevate privileges over a network.
-
-**Do:** Apply available security updates from Microsoft.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109490)
-
-### 🟠 Microsoft Clarity Authorization Bypass Flaw CVE-2026-113824
-`CVE-2026-113824 · CVSS 9.1`
-
-An authorization bypass through user-controlled key in Microsoft Clarity allows an unauthorized attacker to elevate privileges over a network.
-
-**Do:** Apply available updates for Microsoft Clarity.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113824)
-
-### 🟠 Azure DevTest Labs Authentication Bypass CVE-2026-69899
-`CVE-2026-69899 · CVSS 9.1`
-
-Authentication bypass by spoofing in Azure DevTest Labs allows an unauthorized attacker to perform spoofing over a network.
-
-**Do:** Apply available patches for Azure DevTest Labs.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69899)
-
-### 🟠 Azure Portal XSS Flaw CVE-2026-70305
-`CVE-2026-70305 · CVSS 9.6`
-
-Cross-site scripting in Azure Portal allows an unauthorized attacker to perform spoofing over a network.
-
-**Do:** Apply the latest updates for Azure Portal.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70305)
-
-### 🟠 CVE-2026-82315: SolarWinds Serv-U is affected by another Time-of-Check to Time-of-Use (TOCTOU) vulnerability.
-`CVE-2026-82315 · CVSS 9.1`
-
-SolarWinds Serv-U is affected by another Time-of-Check to Time-of-Use (TOCTOU) vulnerability. A user with domain administrator or higher privileges may be able to access or modify protected files outside the intended directory, potentially leading to code execution.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-82315)
-
-### 🟠 CVE-2026-82316: SolarWinds Serv-U is affected by a Time-of-Check to Time-of-Use (TOCTOU) vulnerability.
-`CVE-2026-82316 · CVSS 9.1`
-
-SolarWinds Serv-U is affected by a Time-of-Check to Time-of-Use (TOCTOU) vulnerability. A user with domain administrator or higher privileges may be able to access or modify protected files outside the intended directory, potentially leading to code execution.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-82316)
-
-### 🟠 CVE-2026-82319: SolarWinds Serv-U is affected by a time-of-check to time-of-use (TOCTOU) vulnerability.
-`CVE-2026-82319 · CVSS 9.1`
-
-SolarWinds Serv-U is affected by a time-of-check to time-of-use (TOCTOU) vulnerability. A user with domain administrator or higher privileges may allow a user to modify protected files outside their home directory.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-82319)
-
-### 🟠 CVE-2026-82320: SolarWinds Serv-U was found to be affected by another type confusion vulnerability that may allow domain
-`CVE-2026-82320 · CVSS 9.1`
-
-SolarWinds Serv-U was found to be affected by another type confusion vulnerability that may allow domain administrators to escalate privileges to that of a system administrator. The risk is lower for Windows installations.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-82320)
-
-### 🟠 CVE-2026-82321: SolarWinds Serv-U was found to be affected by a type confusion vulnerability that may allow domain admin
-`CVE-2026-82321 · CVSS 9.1`
-
-SolarWinds Serv-U was found to be affected by a type confusion vulnerability that may allow domain administrators to escalate privileges to that of a system administrator. The risk is lower for Windows installations.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-82321)
-
-### 🟠 CVE-2026-82322: SolarWinds Serv-U is affected by an Insecure Direct Object Reference (IDOR) vulnerability that allows a 
-`CVE-2026-82322 · CVSS 9.1`
-
-SolarWinds Serv-U is affected by an Insecure Direct Object Reference (IDOR) vulnerability that allows a domain group administrator to bypass restrictions and escalate privileges to the server administrator level. The risk is lower for Windows installations.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-82322)
-
-### 🟠 Amazon says hackers' AI agents found and exploited 0-day with little human input
-`exploited`
-
-The Cairn AI framework is proving to be a boon for defenders and attackers.
-
-[Ars Technica](https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/)
-
-### 🟠 From Vulnerability Noise to Resilience: Rethinking Security in the AI Era
-
-AI-driven development is adding complexity to software supply chains, leaving security teams overwhelmed by vulnerabilities that may pose little actual risk. RapidFort explains how runtime visibility, container hardening, and automated remediation can reduce vulnerability noise and improve software resilience.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/from-vulnerability-noise-to-resilience-rethinking-security-in-the-ai-era/)
-
-### 🟠 McDonald's Japan data breach exposes customer location information
-
-McDonald's Japan, the fast-food giant's Japanese subsidiary, has disclosed a data breach after attackers accessed a database containing sensitive information for users of the company's official smartphone app. [...]
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/)
-
-### 🟠 Carnegie Endowment for International Peace says third-party breach leaked donation info
-
-Some donors to the Carnegie Endowment for International Peace had their information leaked due to a cyberattack on a third-party vendor named Soapbox Engage.
-
-[The Record](https://therecord.media/carnegie-endowment-data-breach)
-
-### 🟠 1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO
-
-Hackers stole personal information from the company’s customer portal and supplier relationship management platform. The post 1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO appeared first on SecurityWeek .
-
-[SecurityWeek](https://www.securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco/)
-
-### 🟠 Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns
-
-A previously undocumented Iran-aligned cyber espionage group called Volant Manticore has targeted telecommunications companies, airlines, and critical infrastructure in Cyprus. Central to the group's operations is a backdoor called KuboShell that uses the InterPlanetary File System (IPFS) for command-and-control (C2) and deploys Homa, a post-compromise framework that's a reimplementation of
-
-[The Hacker News](https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html)
 
