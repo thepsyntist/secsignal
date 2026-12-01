@@ -1,5 +1,531 @@
 [
  {
+  "key": "kev:CVE-2026-125160",
+  "tier": "act",
+  "score": 87,
+  "headline": "CISA Adds TYPO3 CMS and Rejetto HFS Flaws to KEV",
+  "tldr": "CISA added TYPO3 CMS CVE-2026-125160 (info disclosure) and Rejetto HTTP File Server CVE-2026-61500 (PRNG weakness leading to RCE) to its KEV catalog based on active exploitation.",
+  "action": "Apply vendor mitigations for CVE-2026-125160 and CVE-2026-61500 per CISA BOD 26-04.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-125160",
+   "CVE-2026-61500"
+  ],
+  "cvss": null,
+  "epss": 0.02274,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+   },
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+   },
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+   }
+  ],
+  "first_seen": "2026-12-01T02:31:13+00:00",
+  "updated": "2026-12-01T02:31:13+00:00"
+ },
+ {
+  "key": "nvd:CVE-2023-54425",
+  "tier": "act",
+  "score": 72,
+  "headline": "Kedacom Phoenix Streaming Media Server Unrestricted File Upload RCE",
+  "tldr": "Kedacom Phoenix surveillance platform streaming media server through 1R2SP8Fix5L contains an unrestricted file upload vulnerability in the upload_fcgi endpoint exploited in the wild.",
+  "action": "Apply vendor patches or restrict access to the upload endpoint.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": false,
+  "cves": [
+   "CVE-2023-54425"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54425"
+   }
+  ],
+  "first_seen": "2026-12-01T02:31:13+00:00",
+  "updated": "2026-12-01T02:31:13+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Active Exploitation of WordPress WP Rocket RCE Flaw CVE-2026-125812",
+  "tldr": "Threat actors are actively exploiting a critical remote code execution vulnerability, CVE-2026-125812, in the WP Rocket caching plugin for WordPress.",
+  "action": "Update WP Rocket immediately to the latest patched version.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": false,
+  "cves": [
+   "CVE-2026-125812"
+  ],
+  "cvss": null,
+  "epss": 0.01307,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+   }
+  ],
+  "first_seen": "2026-12-01T02:31:13+00:00",
+  "updated": "2026-12-01T02:31:13+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-107934",
+  "tier": "watch",
+  "score": 67,
+  "headline": "FreeIPA krbPrincipalMatch Whitespace Privilege Escalation Flaw",
+  "tldr": "FreeIPA contains a privilege escalation vulnerability where insignificant whitespace in principal names allows service principals to impersonate protected accounts like admin.",
+  "action": "Apply FreeIPA security updates as provided by your vendor.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-107934"
+  ],
+  "cvss": 9.1,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107934"
+   }
+  ],
+  "first_seen": "2026-12-01T02:31:13+00:00",
+  "updated": "2026-12-01T02:31:13+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-108122",
+  "tier": "watch",
+  "score": 67,
+  "headline": "FreeIPA Predictable NT Hash Generation Authentication Flaw",
+  "tldr": "FreeIPA assigns a predictable all-zero value to the ipaNTHash attribute when NT hash generation is disabled, allowing Samba NTLM pass-the-hash authentication without a password.",
+  "action": "Apply FreeIPA patches addressing the NTHash behavior.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-108122"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108122"
+   }
+  ],
+  "first_seen": "2026-12-01T02:31:13+00:00",
+  "updated": "2026-12-01T02:31:13+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-140094",
+  "tier": "watch",
+  "score": 67,
+  "headline": "OpenShift-apiserver TemplateInstance Authorization Flaw",
+  "tldr": "Incomplete authorization checks in openshift-apiserver TemplateInstance instantiation allow authenticated users with standard roles to specify arbitrary privileged group memberships.",
+  "action": "Upgrade openshift-apiserver to patched versions.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-140094"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094"
+   }
+  ],
+  "first_seen": "2026-12-01T02:31:13+00:00",
+  "updated": "2026-12-01T02:31:13+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-3r7g-mq96-7hhc",
+  "tier": "watch",
+  "score": 67,
+  "headline": "PyTables Remote Code Execution via Auto-Unpickled HDF5 Attributes",
+  "tldr": "PyTables <= 3.12 automatically unpickles certain HDF5 metadata attributes without allowlists, enabling remote code execution when opening malicious .h5 files.",
+  "action": "Upgrade PyTables beyond version 3.12 and avoid opening untrusted HDF5 files.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-134019"
+  ],
+  "cvss": 9.8,
+  "epss": 0.00851,
+  "watch": "",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-3r7g-mq96-7hhc"
+   }
+  ],
+  "first_seen": "2026-12-01T02:31:13+00:00",
+  "updated": "2026-12-01T02:31:13+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-7c2r-jhm9-43vf",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Pion DTLS Signature Scheme Confusion Peer Impersonation Vulnerability",
+  "tldr": "Pion DTLS v2 and v3 fail to validate that a handshake signature scheme matches the certificate's public key type, allowing an attacker to bypass private key proof of possession and impersonate peers.",
+  "action": "Upgrade github.com/pion/dtls/v2 and v3 to patched versions.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-135388"
+  ],
+  "cvss": 9.1,
+  "epss": 0.00346,
+  "watch": "github",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-7c2r-jhm9-43vf"
+   }
+  ],
+  "first_seen": "2026-12-01T02:31:13+00:00",
+  "updated": "2026-12-01T02:31:13+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-vx8c-f5hh-c8pf",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Tinyauth Nginx Authentication Bypass via X-Original-URL Header",
+  "tldr": "Tinyauth's Nginx forward-auth endpoint trusts the client-supplied X-Original-URL header, allowing attackers to bypass authentication or access restrictions.",
+  "action": "Configure Nginx or Nginx Proxy Manager to overwrite or remove the client-supplied X-Original-URL header.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-137182"
+  ],
+  "cvss": 9.1,
+  "epss": null,
+  "watch": "github",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-vx8c-f5hh-c8pf"
+   }
+  ],
+  "first_seen": "2026-12-01T02:31:13+00:00",
+  "updated": "2026-12-01T02:31:13+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+  "tier": "watch",
+  "score": 64,
+  "headline": "RabbitMQ OAuth2 Management Plugin Authentication Bypass Flaw",
+  "tldr": "A critical vulnerability in RabbitMQ allows unauthenticated users with access to the management port to mint privileged access tokens on deployments using the OAuth2 login. Fixed in versions 4.4.1 and 4.3.8.",
+  "action": "Upgrade RabbitMQ to version 4.4.1 or 4.3.8 and restrict management port access.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html"
+   }
+  ],
+  "first_seen": "2026-12-01T02:31:13+00:00",
+  "updated": "2026-12-01T02:31:13+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations",
+  "tier": "watch",
+  "score": 61,
+  "headline": "React2Keys Campaign Steals Credentials Across 400 Organizations",
+  "tldr": "An automated AI-powered credential theft campaign dubbed React2Keys has stolen over 50,000 credentials from 19,000 hosts across 400 organizations.",
+  "action": "",
+  "category": "malware",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/"
+   }
+  ],
+  "first_seen": "2026-12-01T02:31:13+00:00",
+  "updated": "2026-12-01T02:31:13+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/ghana-cyberattack-financial-system",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Ghana Central Bank Warns of Cyberattacks Impacting Financial System",
+  "tldr": "Ghana's central bank issued warnings regarding multiple cybersecurity incidents impacting dozens of banks and causing banking disruptions.",
+  "action": "",
+  "category": "outage",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/ghana-cyberattack-financial-system"
+   }
+  ],
+  "first_seen": "2026-12-01T02:31:13+00:00",
+  "updated": "2026-12-01T02:31:13+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-137903",
+  "tier": "watch",
+  "score": 59,
+  "headline": "MY ERP SQL Injection Vulnerability CVE-2026-137903",
+  "tldr": "Yirmibeş Yazılım MY ERP before 1.204 contains an SQL injection vulnerability allowing unauthenticated or authenticated database manipulation.",
+  "action": "Upgrade MY ERP to version 1.204 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-137903"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137903"
+   }
+  ],
+  "first_seen": "2026-12-01T02:31:13+00:00",
+  "updated": "2026-12-01T02:31:13+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-f8rf-rcrx-h6r9",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Jupyter MCP Server Host-Header Spoof Authentication Bypass",
+  "tldr": "Jupyter MCP Server relies on the client-supplied Host header rather than TCP peer addresses for localhost checks, allowing request forgery bypasses on management routes.",
+  "action": "Update jupyter-mcp-server to the latest patched version.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-137189"
+  ],
+  "cvss": 9.3,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-f8rf-rcrx-h6r9"
+   }
+  ],
+  "first_seen": "2026-12-01T02:31:13+00:00",
+  "updated": "2026-12-01T02:31:13+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/kazakhstan-bilimclass-second-breach",
+  "tier": "watch",
+  "score": 58,
+  "headline": "Turnitin and BilimClass Platforms Confirm Cyberattacks and Data Exposure",
+  "tldr": "Education technology company Turnitin confirmed unauthorized access to systems between October 1 and November 23 exposing student data, alongside a breach at Kazakh software BilimClass.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/kazakhstan-bilimclass-second-breach"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
+   }
+  ],
+  "first_seen": "2026-12-01T02:31:13+00:00",
+  "updated": "2026-12-01T02:31:13+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach",
+  "tier": "watch",
+  "score": 53,
+  "headline": "German Drugstore dm Discloses Bazaarvoice Third-Party Data Breach",
+  "tldr": "German retailer dm informed customers that personal information was exposed following a data breach at third-party review provider Bazaarvoice.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
+   }
+  ],
+  "first_seen": "2026-12-01T02:31:13+00:00",
+  "updated": "2026-12-01T02:31:13+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack",
+  "tier": "watch",
+  "score": 53,
+  "headline": "Pacific Blue Cross Investigates Cyberattack and Outage",
+  "tldr": "Canadian insurance provider Pacific Blue Cross took its website offline while investigating a major cyber incident affecting internal systems.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/"
+   }
+  ],
+  "first_seen": "2026-12-01T02:31:13+00:00",
+  "updated": "2026-12-01T02:31:13+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-115422",
+  "tier": "watch",
+  "score": 51,
+  "headline": "389 Directory Server VLV Information Disclosure Vulnerability",
+  "tldr": "389 Directory Server evaluates LDAP search filters during Virtual List View construction without enforcing attribute access controls, disclosing protected values via contentCount changes.",
+  "action": "Apply updates to 389 Directory Server.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-115422"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115422"
+   }
+  ],
+  "first_seen": "2026-12-01T02:31:13+00:00",
+  "updated": "2026-12-01T02:31:13+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-90958",
+  "tier": "watch",
+  "score": 51,
+  "headline": "FreeIPA SMB NTLM Authentication Lockout Bypass Flaw",
+  "tldr": "FreeIPA fails to increment account-lockout failure counters during SMB/NTLM authentication attempts, permitting unlimited password-guessing attacks over SMB.",
+  "action": "Apply FreeIPA patches for account lockout enforcement.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-90958"
+  ],
+  "cvss": 9.1,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90958"
+   }
+  ],
+  "first_seen": "2026-12-01T02:31:13+00:00",
+  "updated": "2026-12-01T02:31:13+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-cp55-wmv6-wxpp",
+  "tier": "watch",
+  "score": 51,
+  "headline": "NukeViet CMS Stored XSS via Internal DTD Entities in SVG Uploads",
+  "tldr": "NukeViet CMS contains a stored XSS vulnerability where uploaded SVG files containing hidden script elements inside internal DTD entities bypass sanitization.",
+  "action": "Update NukeViet CMS to the latest patched version.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-94567"
+  ],
+  "cvss": 9.3,
+  "epss": 0.00881,
+  "watch": "",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-cp55-wmv6-wxpp"
+   }
+  ],
+  "first_seen": "2026-12-01T02:31:13+00:00",
+  "updated": "2026-12-01T02:31:13+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-662q-v5rm-78gm",
+  "tier": "watch",
+  "score": 51,
+  "headline": "NukeViet CMS Unauthenticated Stored XSS in Contact Module",
+  "tldr": "An HTML parser differential in NukeViet's input filter allows unauthenticated users to inject malicious JavaScript via the Contact module.",
+  "action": "Update NukeViet CMS to the latest patched version.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-94565"
+  ],
+  "cvss": 9.3,
+  "epss": 0.00819,
+  "watch": "",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-662q-v5rm-78gm"
+   }
+  ],
+  "first_seen": "2026-12-01T02:31:13+00:00",
+  "updated": "2026-12-01T02:31:13+00:00"
+ },
+ {
   "key": "rss:https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
   "tier": "watch",
   "score": 64,
@@ -40,10 +566,14 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
    }
   ],
   "first_seen": "2026-11-30T11:49:40+00:00",
-  "updated": "2026-11-30T11:49:40+00:00"
+  "updated": "2026-12-01T02:31:13+00:00"
  },
  {
   "key": "nvd:CVE-2026-127148",
@@ -339,10 +869,18 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+   },
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/cyberattack-college-board-ai"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/"
    }
   ],
   "first_seen": "2026-11-28T23:45:09+00:00",
-  "updated": "2026-11-28T23:45:09+00:00"
+  "updated": "2026-12-01T02:31:13+00:00"
  },
  {
   "key": "nvd:CVE-2026-138005",
@@ -391,10 +929,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/"
    }
   ],
   "first_seen": "2026-11-27T22:45:14+00:00",
-  "updated": "2026-11-28T16:57:30+00:00"
+  "updated": "2026-12-01T02:31:13+00:00"
  },
  {
   "key": "rss:https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach",
@@ -632,10 +1174,14 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/"
    }
   ],
   "first_seen": "2026-11-27T13:59:01+00:00",
-  "updated": "2026-11-27T22:45:14+00:00"
+  "updated": "2026-12-01T02:31:13+00:00"
  },
  {
   "key": "rss:https://therecord.media/france-afp-hit-by-cyberattack",
@@ -15651,127 +16197,6 @@
   ],
   "first_seen": "2026-11-01T13:37:31+00:00",
   "updated": "2026-11-01T13:37:31+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/northflank-security-breach-leads-to-abuse-of-customers-ai-api-keys",
-  "tier": "watch",
-  "score": 69,
-  "headline": "Northflank Security Breach Exposes API Keys",
-  "tldr": "Cloud application hosting platform Northflank suffered a security breach resulting in the unauthorized use of customers' AI API keys stored on the platform.",
-  "action": "Rotate all credentials, API keys, and secrets stored on Northflank.",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/northflank-security-breach-leads-to-abuse-of-customers-ai-api-keys/"
-   }
-  ],
-  "first_seen": "2026-10-31T18:38:10+00:00",
-  "updated": "2026-10-31T18:38:10+00:00"
- },
- {
-  "key": "nvd:CVE-2026-120201",
-  "tier": "watch",
-  "score": 67,
-  "headline": "Jpom Authentication Bypass and RCE Vulnerability",
-  "tldr": "Jpom 2.10.0 through 2.11.12 contains an authentication bypass flaw via injected query conditions in the JPOM-USER-TOKEN header, allowing unauthenticated attackers to execute commands.",
-  "action": "Upgrade Jpom to patched versions and restrict network access.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-120201"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120201"
-   }
-  ],
-  "first_seen": "2026-10-31T18:38:10+00:00",
-  "updated": "2026-10-31T18:38:10+00:00"
- },
- {
-  "key": "nvd:CVE-2026-120209",
-  "tier": "watch",
-  "score": 67,
-  "headline": "AJ-Report Hard-Coded JWT Secret RCE Vulnerability",
-  "tldr": "AJ-Report through 1.7.1 uses a hard-coded JWT secret to sign share tokens, allowing attackers to forge tokens and achieve unauthenticated remote code execution via GroovyClassLoader.",
-  "action": "Upgrade AJ-Report beyond 1.7.1 and rotate signing keys.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-120209"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120209"
-   }
-  ],
-  "first_seen": "2026-10-31T18:38:10+00:00",
-  "updated": "2026-10-31T18:38:10+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/new-android-sms-of-death-exploit-can-remotely-crash-unpatched-phones",
-  "tier": "watch",
-  "score": 56,
-  "headline": "Android SMS of Death CVE-2026-58882 PoC Released",
-  "tldr": "A proof-of-concept exploit has been released for CVE-2026-58882, an Android vulnerability enabling remote crashes or cellular service disruption via a crafted text message.",
-  "action": "Apply the latest Android security patches.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-58882"
-  ],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/new-android-sms-of-death-exploit-can-remotely-crash-unpatched-phones/"
-   }
-  ],
-  "first_seen": "2026-10-31T18:38:10+00:00",
-  "updated": "2026-10-31T18:38:10+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/10/a-shared-chatgpt-link-could-run.html",
-  "tier": "watch",
-  "score": 64,
-  "headline": "OpenAI ChatGPT Share Link Arbitrary Code Execution Flaw",
-  "tldr": "A vulnerability in ChatGPT allowed malicious shared links to execute arbitrary code within the logged-in session of users who opened them, exposing private conversations. OpenAI patched the issue.",
-  "action": "",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/10/a-shared-chatgpt-link-could-run.html"
-   }
-  ],
-  "first_seen": "2026-10-31T12:44:35+00:00",
-  "updated": "2026-10-31T12:44:35+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/10/chainalysis-confirms-intrusion-into.html",
