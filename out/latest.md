@@ -2,6 +2,150 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-02
+
+### 🔴 HPE Networking COP Hard-Coded Credentials CVE-2026-137285
+`CVE-2026-137285 · EPSS 0.01`
+
+HPE Networking Central On-Premises (COP) contains critical 10.0-rated hard-coded credentials flaws allowing full appliance takeover and data access.
+
+**Do:** Upgrade HPE Networking COP platforms to the latest security releases.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/) · [The Hacker News](https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html) · [The Record](https://therecord.media/spyware-pegasus-poland-israel)
+
+### 🟠 Google Fixes Android Video Decoder and IMS RCE Flaws
+
+Android 17 QPR2 security patch level 2026-12-01 fixes 85 flaws, including video decoder and IMS vulnerabilities allowing zero-click remote code execution.
+
+**Do:** Apply the December 2026 Android security patch level or later.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/) · [The Hacker News](https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html)
+
+### 🟠 Foxconn Confirms Security Breach Following Extortion Demand
+`exploited`
+
+Foxconn confirmed a security breach after threat actors claimed the theft of 55 GB of data and demanded a $15 million ransom.
+
+**Do:** Monitor networks for unauthorized access and review credential security.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/)
+
+### 🟠 vBulletin PHP Object Injection RCE CVE-2026-137330
+`CVE-2026-137330 · CVSS 9.8`
+
+vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1, and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability via BBCode attachments, allowing unauthenticated RCE.
+
+**Do:** Apply vBulletin patch levels 6.2.2 PL1, 6.2.3 PL1, 6.2.4 PL1 or higher.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137330)
+
+### 🟠 AI-Assisted CyberStrikeAI Tool Used to Breach ISP Linux Servers
+`exploited`
+
+Microsoft disclosed a rapid intrusion at an ISP using the CyberStrikeAI platform to deploy PHP shells on three peer servers within 13 minutes and steal customer data.
+
+**Do:** Audit Linux server access controls and monitor for unauthorized PHP shell deployment.
+
+[The Hacker News](https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/)
+
+### 🟠 Django RCE Vulnerability CVE-2026-124827
+`CVE-2026-124827`
+
+A critical remote code execution vulnerability, CVE-2026-124827 (Django4shell), affects Django via GeoDjango form validation. Maintainers released versions 6.1.4, 6.0.11, and 5.2.20.
+
+**Do:** Upgrade Django to versions 6.1.4, 6.0.11, 5.2.20 or later.
+
+[The Hacker News](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html)
+
+### 🟠 pCloud Pass Confirms Exposure of Encrypted Password Vaults
+`exploited`
+
+pCloud Pass notified users that encrypted copies of their password vaults were exposed during a recently disclosed cyberattack.
+
+**Do:** Rotate master passwords and review account security for pCloud Pass users.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/)
+
+### 🟠 Accenture and Foxconn Confirm Ransomware Breaches
+`exploited`
+
+Technology companies Accenture and Foxconn confirmed separate security breaches following ransomware group claims involving data theft.
+
+**Do:** Verify incident response readiness and check endpoint hygiene.
+
+[The Record](https://therecord.media/accenture-foxconn-ransomware-cyber)
+
+### 🟠 Russian Hackers Target Kyiv Electric Utility Website
+`exploited`
+
+Russian threat actors targeted the website of Kyiv's electricity distribution company, disrupting services used during regional infrastructure power outages.
+
+**Do:** Review web application defenses and DDoS mitigation controls for critical utilities.
+
+[The Record](https://therecord.media/russia-kyiv-cyberattack-electricity)
+
+### 🟠 Proliance Surgeons and Omni Insurance Data Breaches
+`exploited`
+
+Data breaches at Proliance Surgeons and Omni Insurance impacted 1.69 million and 1.49 million individuals respectively.
+
+**Do:** Notify affected individuals and monitor for misuse of leaked medical and insurance records.
+
+[SecurityWeek](https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/)
+
+### 🟠 Canada Confirms Government Data Stolen in Cyberattack
+`exploited`
+
+Foreign Affairs Minister Anita Anand confirmed that approximately 125,000 documents were affected in a recent government cyberattack.
+
+**Do:** Monitor government network perimeters and audit access logs.
+
+[SecurityWeek](https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/)
+
+### 🟠 Swoole Out-of-Bounds Read Information Disclosure CVE-2026-142097
+`CVE-2026-142097 · CVSS 9.1`
+
+Swoole before 6.1.14 and 6.2.7 contains an out-of-bounds read mishandling CRLFCRLF requests, allowing unauthenticated attackers to leak heap memory including Authorization and Cookie headers.
+
+**Do:** Upgrade Swoole to version 6.1.14 or 6.2.7 and above.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142097)
+
+### 🟠 3K Yazilim Smart Mite Web Konsol SQL Injection CVE-2026-104695
+`CVE-2026-104695 · CVSS 9.8`
+
+Smart Mite Web Konsol before v1.1.0 contains an SQL injection vulnerability allowing unauthenticated attackers to execute arbitrary SQL commands.
+
+**Do:** Upgrade Smart Mite Web Konsol to version 1.1.0 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-104695)
+
+### 🟠 Weborf CRLF Injection Authentication Bypass CVE-2026-142489
+`CVE-2026-142489 · CVSS 9.8`
+
+Weborf before 1.8 contains a CRLF injection flaw in auth_check_request() allowing attackers to bypass external authentication, gain WebDAV write access, and achieve RCE.
+
+**Do:** Upgrade Weborf to version 1.8 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142489)
+
+### 🟠 Osaic Wealth Data Breach Affects 3.3 Million Individuals
+
+Wealth management company Osaic disclosed a data breach affecting 3.3 million individuals, exposing names, Social Security numbers, and account numbers.
+
+**Do:** Monitor affected accounts for identity theft and review security notices from Osaic.
+
+[SecurityWeek](https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/)
+
+### 🟠 TZRat Android Malware Silently Streams Victims' Screens
+`exploited`
+
+A new Android RAT called TZRat can livestream device screens without triggering sharing prompts or status bar indicators. Campaigns have targeted users in Romania and the U.A.E.
+
+**Do:** Monitor endpoints for unauthorized remote access trojans and update Android security software.
+
+[The Hacker News](https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/)
+
 ## 2026-12-01
 
 ### 🔴 CISA Adds TYPO3 CMS and Rejetto HFS Flaws to KEV
@@ -36,7 +180,7 @@ WhatsApp urges iOS users to update their devices following the discovery of malw
 
 **Do:** Update Apple iOS to the latest version immediately.
 
-[The Hacker News](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html)
+[The Hacker News](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html) · [SecurityWeek](https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/)
 
 ### 🟠 Active Exploitation of WordPress WP Rocket RCE Flaw CVE-2026-125812
 `CVE-2026-125812 · EPSS 0.01 · exploited`
@@ -827,128 +971,4 @@ FIFA announced it is investigating a recent cyberattack that provided hackers ac
 **Do:** Upgrade @waline/client to a patched version.
 
 [GitHub Advisory](https://github.com/advisories/GHSA-crj3-q72p-ggqm)
-
-## 2026-11-25
-
-### 🔴 Palo Alto Networks patches Fragnesia flaw used to root firewalls
-`exploited`
-
-A China-linked hacking group chained PHP2Shell with the Fragnesia vulnerability in AI-assisted attacks targeting firewall servers.
-
-**Do:** Apply the latest patches from Palo Alto Networks immediately.
-
-[SecurityWeek](https://www.securityweek.com/palo-alto-networks-patches-fragnesia-flaw-used-to-root-firewalls/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/)
-
-### 🔴 US Treasury FinCEN takes systems offline after cyber incident
-`exploited`
-
-The U.S. Treasury Department's Financial Crimes Enforcement Network experienced unauthorized access to a subset of systems and took them offline.
-
-**Do:** Review reporting deadlines and follow FinCEN guidance for BSA filings.
-
-[The Record](https://therecord.media/treasury-fincen-takes-systems-offline-after-cyber-incident) · [The Hacker News](https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html) · [SecurityWeek](https://www.securityweek.com/us-treasurys-fincen-disconnects-systems-following-cyber-incident/)
-
-### 🔴 CISA adds Drupal flaw found by Anthropic scanner to KEV
-`exploited`
-
-A Drupal vulnerability discovered by an AI scanner is actively exploited in attacks, leading to a CISA emergency directive.
-
-**Do:** Patch Drupal installations per CISA KEV timeline.
-
-[SecurityWeek](https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/)
-
-### 🔴 Now exploited: GeoServer RCE flaws CVE-2026-120705 and CVE-2026-129243 exploited
-`CVE-2026-120705, CVE-2026-129243, CVE-2026-136716 · CISA KEV`
-
-Threat actors are actively exploiting arbitrary file read and RCE vulnerabilities in GeoServer (CVE-2026-120705 and CVE-2026-129243).
-
-**Do:** Upgrade GeoServer to patched versions immediately.
-
-[The Hacker News](https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html) · [SecurityWeek](https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-120705) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-129243) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-136716)
-
-### 🔴 npm:ruflo MCP bridge unauthenticated RCE vulnerability
-`CVE-2026-59726 · CVSS 10.0 · EPSS 0.06`
-
-The ruflo MCP bridge shipping in ruflo/docker-compose.yml exposes an unauthenticated POST /mcp endpoint, allowing remote attackers to achieve remote code execution and steal provider API keys.
-
-**Do:** Update ruflo and ensure Docker Compose configurations do not bind management ports to all network interfaces.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-c4hm-4h84-2cf3)
-
-### 🟠 Ransomware attack disrupts Guadeloupe hospital operations
-`exploited`
-
-A suspected ransomware attack impaired the University Hospital of Guadeloupe, forcing the postponement of surgeries and suspension of cancer treatments.
-
-**Do:** Ensure robust backup and incident response protocols are active.
-
-[The Record](https://therecord.media/guadeloupe-ransomware-hospital-cyber)
-
-### 🟠 Check Point and Hex.pm servers targeted in AI-driven attacks
-`exploited`
-
-Attackers compromised Check Point management servers and Hex.pm package registry servers using automated tooling and unauthenticated flaws.
-
-**Do:** Audit Check Point management servers and update dependencies securely.
-
-[The Hacker News](https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html) · [The Hacker News](https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html) · [SecurityWeek](https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/)
-
-### 🟠 WordPress blocks six backdoored WP Connect plugins
-`exploited`
-
-WordPress proactively removed six plugins developed by WP Connect after their developer accounts were compromised to inject RCE backdoors.
-
-**Do:** Verify plugin integrity and remove any unauthorized or compromised versions.
-
-[The Hacker News](https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html)
-
-### 🟠 Rackspace Shuts Down Spot Cloud After Security Breach
-`exploited`
-
-Rackspace is shutting down its Spot cloud platform after a security breach exposed customer Kubernetes clusters and secrets.
-
-**Do:** Migrate services and download data from Rackspace Spot before December 8.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach/)
-
-### 🟠 Unclassified CIA System Breached in Cyberattack
-`exploited`
-
-An unclassified CIA system was compromised in a cyberattack, though specific details on the compromised data or attribution remain unclear.
-
-[SecurityWeek](https://www.securityweek.com/an-unclassified-cia-system-was-breached-in-a-cyberattack-ap-source-says/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/)
-
-### 🟠 Com-affiliated threat actors execute vishing campaign for cloud access
-`exploited`
-
-Threat actors have used vishing attacks to hijack cloud accounts across financial, healthcare, and legal sectors for extortion.
-
-**Do:** Enforce phishing-resistant MFA across all cloud accounts.
-
-[The Hacker News](https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html)
-
-### 🟠 Colorado myColorado App Cyberattack Impacts 150,000
-`exploited`
-
-A cyberattack on the myColorado digital identification app resulted in data theft affecting 150,000 users.
-
-**Do:** Monitor accounts and follow guidance from Colorado state agencies.
-
-[The Record](https://therecord.media/mycolorado-app-down-data-breach)
-
-### 🟠 Turnitin Discloses Unauthorized Activity on Systems
-`exploited`
-
-Turnitin detected unauthorized activity involving certain customer-facing systems.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/) · [SecurityWeek](https://www.securityweek.com/plagiarism-checker-turnitin-investigating-cyberattack/)
-
-### 🟠 BusyBox tftpd path traversal vulnerability
-`CVE-2026-136411 · CVSS 9.8`
-
-BusyBox through 1.38.0 contains an absolute path traversal vulnerability in tftpd allowing unauthenticated remote attackers to read or overwrite sensitive files.
-
-**Do:** Update BusyBox to a patched version when available.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136411)
 
