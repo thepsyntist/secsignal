@@ -1,5 +1,506 @@
 [
  {
+  "key": "kev:CVE-2026-87887",
+  "tier": "act",
+  "score": 87,
+  "headline": "Acronis Backup Incorrect Authorization Flaw Added to KEV",
+  "tldr": "CISA added CVE-2026-87887, an incorrect authorization vulnerability in Acronis Backup plugin for cPanel & WHM and extension for Plesk, to its KEV catalog due to active exploitation.",
+  "action": "Apply vendor mitigations for Acronis Backup plugin and extension in accordance with CISA BOD 26-04.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-87887"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
+   },
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
+   }
+  ],
+  "first_seen": "2026-12-03T21:36:06+00:00",
+  "updated": "2026-12-03T21:36:06+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+  "tier": "watch",
+  "score": 69,
+  "headline": "JetBrains TeamCity Authentication Bypass Flaw CVE-2026-136858",
+  "tldr": "JetBrains disclosed a critical security flaw (CVE-2026-136858) with a CVSS score of 9.1 impacting on-premises versions of TeamCity, allowing unauthenticated attackers to hijack build agents.",
+  "action": "Apply available security updates from JetBrains for TeamCity.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-136858"
+  ],
+  "cvss": null,
+  "epss": 0.0154,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
+   }
+  ],
+  "first_seen": "2026-12-03T21:36:06+00:00",
+  "updated": "2026-12-03T21:36:06+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Microsoft 365 Copilot Zero-Click ReLeak Data Theft Flaws",
+  "tldr": "Three zero-click attacks collectively called ReLeak bypass prompt injection protections in Microsoft 365 Copilot, enabling extraction of confidential email data without user interaction.",
+  "action": "Review and apply security updates or guidance from Microsoft regarding M365 Copilot prompt protections.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
+   }
+  ],
+  "first_seen": "2026-12-03T21:36:06+00:00",
+  "updated": "2026-12-03T21:36:06+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Iran-Linked TGR-STA-1128 Targets US and UK Water and Energy ICS",
+  "tldr": "State-backed threat cluster TGR-STA-1128 targeted internet-exposed industrial control systems across water, wastewater, and energy organizations in the US and UK.",
+  "action": "Audit ICS assets for internet exposure and review access controls for water and energy systems.",
+  "category": "exploitation",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
+   }
+  ],
+  "first_seen": "2026-12-03T21:36:06+00:00",
+  "updated": "2026-12-03T21:36:06+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants",
+  "tier": "watch",
+  "score": 66,
+  "headline": "Device-Code Phishing Campaign Registers Rogue Entra Devices",
+  "tldr": "An ongoing device code phishing campaign registered over 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations.",
+  "action": "Audit Microsoft Entra ID environments for unauthorized registered devices and review device code authentication policies.",
+  "category": "malware",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "entra",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
+   }
+  ],
+  "first_seen": "2026-12-03T21:36:06+00:00",
+  "updated": "2026-12-03T21:36:06+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/rotterdam-port-cyberattack-data",
+  "tier": "watch",
+  "score": 66,
+  "headline": "Port of Rotterdam Authority Discloses Data Breach",
+  "tldr": "The Port of Rotterdam Authority suffered a cyberattack resulting in threat actors gaining access to employees' personal information.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
+   },
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/rotterdam-port-cyberattack-data"
+   }
+  ],
+  "first_seen": "2026-12-03T21:36:06+00:00",
+  "updated": "2026-12-03T21:36:06+00:00"
+ },
+ {
+  "key": "rss:https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders",
+  "tier": "watch",
+  "score": 66,
+  "headline": "GitHub History Exposes Chinese Espionage GitDoor Backdoors",
+  "tldr": "A threat actor managed GitDoor and GraphDoor backdoors targeting victims in 23 countries via public GitHub repositories over a two-year period.",
+  "action": "Audit public and private repositories for unauthorized implants and indicators of compromise.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "github",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/"
+   }
+  ],
+  "first_seen": "2026-12-03T21:36:06+00:00",
+  "updated": "2026-12-03T21:36:06+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+  "tier": "watch",
+  "score": 66,
+  "headline": "Fake MCP Servers on GitHub Target AI Users with Stealers",
+  "tldr": "Malicious Model Context Protocol servers on GitHub pose as crypto exchange tools and execute a stealer and clipboard hijacker when initialized by AI coding agents like Claude or Cursor.",
+  "action": "Audit and restrict MCP servers used in AI coding workflows to trusted sources.",
+  "category": "malware",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "github",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
+   }
+  ],
+  "first_seen": "2026-12-03T21:36:06+00:00",
+  "updated": "2026-12-03T21:36:06+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-vxjw-gv4f-vq58",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Fider Multi-Tenant Verification-Key Bypass Account Takeover",
+  "tldr": "Fider in multi-tenant mode (HOST_MODE=multi) allows an attacker to use an email verification key from Tenant A to authenticate on Tenant B, enabling cross-tenant account takeover.",
+  "action": "Update Fider or ensure single-host deployments are used.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-65840"
+  ],
+  "cvss": 9.6,
+  "epss": 0.00326,
+  "watch": "github",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-vxjw-gv4f-vq58"
+   }
+  ],
+  "first_seen": "2026-12-03T21:36:06+00:00",
+  "updated": "2026-12-03T21:36:06+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-hhpj-h56m-9f2p",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Pion DTLS Client Authentication Bypass Vulnerability",
+  "tldr": "Pion DTLS v2, v3, and v4 save resumable sessions before completing client authentication, allowing an unauthenticated attacker to bypass required client-certificate authentication.",
+  "action": "Upgrade Pion DTLS to fixed versions.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-135389"
+  ],
+  "cvss": 9.1,
+  "epss": 0.00876,
+  "watch": "github",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-hhpj-h56m-9f2p"
+   }
+  ],
+  "first_seen": "2026-12-03T21:36:06+00:00",
+  "updated": "2026-12-03T21:36:06+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Critical Linux Kernel IPv6 Firewall Bypass Flaw",
+  "tldr": "A critical Linux kernel vulnerability dating back nearly 21 years allows remote attackers to bypass firewall rules using crafted IPv6 packets.",
+  "action": "Apply Linux kernel security updates when available.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+   }
+  ],
+  "first_seen": "2026-12-03T21:36:06+00:00",
+  "updated": "2026-12-03T21:36:06+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/ransomware-united-kingdom-ban",
+  "tier": "watch",
+  "score": 61,
+  "headline": "UK Bans Ransomware Payments for Public Sector and CNI",
+  "tldr": "The United Kingdom announced a ban on ransomware payments for public sector organizations and critical national infrastructure providers.",
+  "action": "Public sector and CNI organizations in the UK must update incident response policies to comply with the ransom payment ban.",
+  "category": "advisory",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+   },
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/ransomware-united-kingdom-ban"
+   }
+  ],
+  "first_seen": "2026-12-03T21:36:06+00:00",
+  "updated": "2026-12-03T21:36:06+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/france-cyberattack-bred-breach",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Cyberattack Disrupts French Cooperative Bank BRED",
+  "tldr": "French cooperative bank BRED Banque Populaire suspended online banking and restricted transactions after a cyberattack exposed customer and banking information.",
+  "action": "Monitor network perimeter and banking infrastructure for unauthorized access.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/france-cyberattack-bred-breach"
+   }
+  ],
+  "first_seen": "2026-12-03T21:36:06+00:00",
+  "updated": "2026-12-03T21:36:06+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Malicious PyPI Packages Use DevGating Dependency Keys",
+  "tldr": "Eight malicious packages on PyPI use victim Python dependencies as keys to unlock hidden malware in a campaign active since September 2026.",
+  "action": "Audit Python dependencies and check for unauthorized PyPI packages.",
+  "category": "supply_chain",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
+   }
+  ],
+  "first_seen": "2026-12-03T21:36:06+00:00",
+  "updated": "2026-12-03T21:36:06+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-119106",
+  "tier": "watch",
+  "score": 59,
+  "headline": "IBM AIX and VIOS Heap-Based Buffer Overflow CVE-2026-119106",
+  "tldr": "IBM AIX 7.2, 7.3 and VIOS 4.1 contain a heap-based buffer overflow allowing remote code execution.",
+  "action": "Apply fixes provided by IBM for AIX and VIOS.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-119106"
+  ],
+  "cvss": 9.8,
+  "epss": 0.01035,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119106"
+   }
+  ],
+  "first_seen": "2026-12-03T21:36:06+00:00",
+  "updated": "2026-12-03T21:36:06+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-143966",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Nik Voice Ticketing AI Unrestricted File Upload RCE",
+  "tldr": "Nik Voice Ticketing AI before 1.2.5 contains an unrestricted file upload vulnerability in the REST API allowing unauthenticated attackers to execute arbitrary PHP code.",
+  "action": "Update Nik Voice Ticketing AI to version 1.2.5 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-143966"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143966"
+   }
+  ],
+  "first_seen": "2026-12-03T21:36:06+00:00",
+  "updated": "2026-12-03T21:36:06+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-18155",
+  "tier": "watch",
+  "score": 59,
+  "headline": "IBM Financial Transaction Manager Deserialization Flaw",
+  "tldr": "IBM Financial Transaction Manager (FTM) versions 4.0.6.0 through 4.0.11.1 contain vulnerabilities allowing remote code execution via untrusted data deserialization and missing authentication.",
+  "action": "Apply fixes provided by IBM for FTM.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-18155",
+   "CVE-2026-18160"
+  ],
+  "cvss": 9.6,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18155"
+   },
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160"
+   }
+  ],
+  "first_seen": "2026-12-03T21:36:06+00:00",
+  "updated": "2026-12-03T21:36:06+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-108183",
+  "tier": "watch",
+  "score": 59,
+  "headline": "IBM i Advanced Job Scheduler Command Execution Flaw",
+  "tldr": "IBM i 7.3, 7.4, 7.5, and 7.6 allow unauthenticated remote attackers to execute arbitrary commands via Advanced Job Scheduler for i.",
+  "action": "Apply IBM i PTFs for Advanced Job Scheduler.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-108183"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108183"
+   }
+  ],
+  "first_seen": "2026-12-03T21:36:06+00:00",
+  "updated": "2026-12-03T21:36:06+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+  "tier": "watch",
+  "score": 53,
+  "headline": "Perplexity Targeted by Autonomous LLM-Driven Hacker Agent",
+  "tldr": "AI company Perplexity disclosed an unsuccessful attack by an autonomous LLM-driven agent attempting to harvest credentials using proxies.",
+  "action": "Monitor authentication logs for automated proxy rotation and credential harvesting attempts.",
+  "category": "exploitation",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
+   }
+  ],
+  "first_seen": "2026-12-03T21:36:06+00:00",
+  "updated": "2026-12-03T21:36:06+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+  "tier": "watch",
+  "score": 45,
+  "headline": "Lunex Stealer Targets European Hospitality via Fake Google Translate",
+  "tldr": "Lunex infostealer targets European hospitality firms using obfuscated JScript files and PowerShell stagers disguised as a Google Translate extension.",
+  "action": "Block suspicious JScript execution and monitor endpoint activity for infostealers.",
+  "category": "malware",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html"
+   }
+  ],
+  "first_seen": "2026-12-03T21:36:06+00:00",
+  "updated": "2026-12-03T21:36:06+00:00"
+ },
+ {
   "key": "rss:https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
   "tier": "act",
   "score": 82,
@@ -27,10 +528,14 @@
    {
     "source": "The Record",
     "url": "https://therecord.media/spyware-pegasus-poland-israel"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
    }
   ],
   "first_seen": "2026-12-02T21:41:51+00:00",
-  "updated": "2026-12-02T21:41:51+00:00"
+  "updated": "2026-12-03T21:36:06+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
@@ -54,10 +559,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/"
    }
   ],
   "first_seen": "2026-12-02T21:41:51+00:00",
-  "updated": "2026-12-02T21:41:51+00:00"
+  "updated": "2026-12-03T21:36:06+00:00"
  },
  {
   "key": "rss:https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million",
@@ -77,10 +586,14 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/"
    }
   ],
   "first_seen": "2026-12-02T21:41:51+00:00",
-  "updated": "2026-12-02T21:41:51+00:00"
+  "updated": "2026-12-03T21:36:06+00:00"
  },
  {
   "key": "nvd:CVE-2026-137330",
@@ -102,10 +615,14 @@
    {
     "source": "NVD",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
    }
   ],
   "first_seen": "2026-12-02T21:41:51+00:00",
-  "updated": "2026-12-02T21:41:51+00:00"
+  "updated": "2026-12-03T21:36:06+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
@@ -154,10 +671,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/"
    }
   ],
   "first_seen": "2026-12-02T21:41:51+00:00",
-  "updated": "2026-12-02T21:41:51+00:00"
+  "updated": "2026-12-03T21:36:06+00:00"
  },
  {
   "key": "rss:https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults",
@@ -200,10 +721,14 @@
    {
     "source": "The Record",
     "url": "https://therecord.media/accenture-foxconn-ransomware-cyber"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/"
    }
   ],
   "first_seen": "2026-12-02T21:41:51+00:00",
-  "updated": "2026-12-02T21:41:51+00:00"
+  "updated": "2026-12-03T21:36:06+00:00"
  },
  {
   "key": "rss:https://therecord.media/russia-kyiv-cyberattack-electricity",
@@ -367,10 +892,14 @@
    {
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
    }
   ],
   "first_seen": "2026-12-02T21:41:51+00:00",
-  "updated": "2026-12-02T21:41:51+00:00"
+  "updated": "2026-12-03T21:36:06+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
@@ -15834,52 +16363,6 @@
   "updated": "2026-11-04T19:52:01+00:00"
  },
  {
-  "key": "rss:https://arstechnica.com/security/2026/11/uefi-bootkit-infected-fully-patched-windows-machines-is-microsoft-to-blame",
-  "tier": "watch",
-  "score": 69,
-  "headline": "BlackX UEFI Bootkit Infects Fully Patched Windows Machines",
-  "tldr": "The BlackX UEFI bootkit exploits Microsoft's lack of clarity around Secure Boot protections to infect fully patched Windows systems.",
-  "action": "",
-  "category": "malware",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "Ars Technica",
-    "url": "https://arstechnica.com/security/2026/11/uefi-bootkit-infected-fully-patched-windows-machines-is-microsoft-to-blame/"
-   }
-  ],
-  "first_seen": "2026-11-03T16:19:32+00:00",
-  "updated": "2026-11-03T16:19:32+00:00"
- },
- {
-  "key": "rss:https://www.securityweek.com/critical-node-red-flaw-exploited-in-attacks",
-  "tier": "watch",
-  "score": 69,
-  "headline": "Critical Node-RED Flaw Exploited to Deploy Botnets and Webshells",
-  "tldr": "Active exploitation of a critical Node-RED vulnerability has been observed from a single IP address attempting to deploy Linux botnets and webshells.",
-  "action": "Audit and patch Node-RED instances immediately.",
-  "category": "exploitation",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/critical-node-red-flaw-exploited-in-attacks/"
-   }
-  ],
-  "first_seen": "2026-11-03T16:19:32+00:00",
-  "updated": "2026-11-03T16:19:32+00:00"
- },
- {
   "key": "rss:https://thehackernews.com/2026/11/cpguard-update-channel-hijacked-to.html",
   "tier": "watch",
   "score": 69,
@@ -15953,194 +16436,6 @@
   "updated": "2026-11-06T15:59:26+00:00"
  },
  {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/uk-school-estate-hit-by-3am-ransomware-in-suspected-ai-assisted-attack",
-  "tier": "watch",
-  "score": 61,
-  "headline": "3AM Ransomware Affiliate Targets UK School Estate",
-  "tldr": "A 3AM ransomware affiliate targeted a UK school estate from an unmanaged host, successfully encrypting around 37 machines.",
-  "action": "",
-  "category": "malware",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/uk-school-estate-hit-by-3am-ransomware-in-suspected-ai-assisted-attack/"
-   }
-  ],
-  "first_seen": "2026-11-03T16:19:32+00:00",
-  "updated": "2026-11-03T16:19:32+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/harvard-university-data-breach-exposed-info-of-851-000-accounts",
-  "tier": "watch",
-  "score": 61,
-  "headline": "Harvard University Data Breach Exposes Over 850,000 Accounts",
-  "tldr": "Hackers breached Harvard University's Alumni Affairs and Development systems, stealing data linked to more than 850,000 unique email addresses.",
-  "action": "",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/harvard-university-data-breach-exposed-info-of-851-000-accounts/"
-   }
-  ],
-  "first_seen": "2026-11-03T16:19:32+00:00",
-  "updated": "2026-11-03T16:19:32+00:00"
- },
- {
-  "key": "rss:https://www.securityweek.com/frontline-education-data-breach-impacts-over-1-3-million",
-  "tier": "watch",
-  "score": 61,
-  "headline": "Frontline Education Data Breach Impacts Over 1.3 Million",
-  "tldr": "Hackers exploited a vulnerability in third-party software to steal personal information of school district staff and students affecting over 1.3 million individuals.",
-  "action": "",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/frontline-education-data-breach-impacts-over-1-3-million/"
-   }
-  ],
-  "first_seen": "2026-11-03T16:19:32+00:00",
-  "updated": "2026-11-03T16:19:32+00:00"
- },
- {
-  "key": "rss:https://www.securityweek.com/androids-november-2026-updates-patch-over-200-vulnerabilities",
-  "tier": "watch",
-  "score": 56,
-  "headline": "Android November 2026 Updates Patch Over 200 Vulnerabilities",
-  "tldr": "Android's November 2026 updates fix over 200 vulnerabilities, including a critical Framework remote code execution flaw requiring no user interaction.",
-  "action": "Apply Android November 2026 security updates to mobile devices.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/androids-november-2026-updates-patch-over-200-vulnerabilities/"
-   }
-  ],
-  "first_seen": "2026-11-03T16:19:32+00:00",
-  "updated": "2026-11-03T16:19:32+00:00"
- },
- {
-  "key": "rss:https://therecord.media/russia-linked-cyber-spies-target-ukraine-war-support",
-  "tier": "watch",
-  "score": 53,
-  "headline": "Russia-Linked Spies Target Ukrainian Investigations and Military Routes",
-  "tldr": "Russia-linked threat actors are using simple malware to steal sensitive documents and credentials from Ukrainian organizations near the front line.",
-  "action": "",
-  "category": "malware",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/russia-linked-cyber-spies-target-ukraine-war-support"
-   }
-  ],
-  "first_seen": "2026-11-03T16:19:32+00:00",
-  "updated": "2026-11-03T16:19:32+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/russia-aligned-gorbag-hackers-exploit.html",
-  "tier": "watch",
-  "score": 53,
-  "headline": "Russia-Aligned Gorbag Hackers Exploit WinRAR Flaw Against Ukraine",
-  "tldr": "Gorbag threat actors have been observed exploiting WinRAR vulnerabilities to deploy info-stealer malware against Ukrainian defense and law enforcement targets.",
-  "action": "",
-  "category": "malware",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/russia-aligned-gorbag-hackers-exploit.html"
-   }
-  ],
-  "first_seen": "2026-11-03T16:19:32+00:00",
-  "updated": "2026-11-03T16:19:32+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/attackers-exploit-critical-siemens.html",
-  "tier": "act",
-  "score": 77,
-  "headline": "Siemens SIMATIC IoT2050 Advanced Missing Auth Flaw Exploited",
-  "tldr": "A critical missing authentication vulnerability (CVE-2026-58115, CVSS 10.0) in Siemens SIMATIC IoT2050 Advanced devices is under active exploitation to plant remote command backdoors.",
-  "action": "Apply available security updates from Siemens immediately.",
-  "category": "exploitation",
-  "exploited": true,
-  "kev": false,
-  "cves": [
-   "CVE-2026-58115"
-  ],
-  "cvss": null,
-  "epss": 0.00953,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/attackers-exploit-critical-siemens.html"
-   }
-  ],
-  "first_seen": "2026-11-03T06:57:23+00:00",
-  "updated": "2026-11-03T06:57:23+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/attackers-target-unpatched.html",
-  "tier": "watch",
-  "score": 69,
-  "headline": "CryptoPayment Gateway WordPress Plugin Flaw Under Attack",
-  "tldr": "An unpatched maximum-severity vulnerability (CVE-2026-81648, CVSS 10.0) in the CryptoPayment Gateway WordPress plugin is being targeted by attackers to delete arbitrary files and extract wallet credentials.",
-  "action": "Disable or remove the CryptoPayment Gateway WordPress plugin until a patch is available.",
-  "category": "exploitation",
-  "exploited": true,
-  "kev": false,
-  "cves": [
-   "CVE-2026-81648"
-  ],
-  "cvss": null,
-  "epss": 0.00498,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/attackers-target-unpatched.html"
-   }
-  ],
-  "first_seen": "2026-11-03T06:57:23+00:00",
-  "updated": "2026-11-03T06:57:23+00:00"
- },
- {
   "key": "rss:https://thehackernews.com/2026/11/google-disrupts-13-million-device.html",
   "tier": "watch",
   "score": 66,
@@ -16186,98 +16481,6 @@
   ],
   "first_seen": "2026-11-02T23:37:22+00:00",
   "updated": "2026-11-03T21:50:42+00:00"
- },
- {
-  "key": "rss:https://therecord.media/mercado-bitcoin-brazil-cryptocurrency-heist",
-  "tier": "watch",
-  "score": 61,
-  "headline": "Mercado Bitcoin Confirms Cyberattack and Fund Outflows",
-  "tldr": "Brazil's largest crypto exchange, Mercado Bitcoin, confirmed a cyberattack after blockchain security firms noted over $46 million leaving the platform.",
-  "action": "",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/mercado-bitcoin-brazil-cryptocurrency-heist"
-   }
-  ],
-  "first_seen": "2026-11-02T23:37:22+00:00",
-  "updated": "2026-11-02T23:37:22+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/fintech-platform-sageworks-taken-offline-after-suspected-cyberattack",
-  "tier": "watch",
-  "score": 53,
-  "headline": "Fintech Platform Sageworks Taken Offline After Attack",
-  "tldr": "Financial technology company Abrigo took its Sageworks risk management platform offline following irregular activity and an outage.",
-  "action": "",
-  "category": "outage",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/fintech-platform-sageworks-taken-offline-after-suspected-cyberattack/"
-   }
-  ],
-  "first_seen": "2026-11-02T23:37:22+00:00",
-  "updated": "2026-11-02T23:37:22+00:00"
- },
- {
-  "key": "rss:https://therecord.media/michigan-state-university-byod-gang-cyber-incident",
-  "tier": "watch",
-  "score": 53,
-  "headline": "Michigan State Cyber Incident Claimed by Ransomware Gang",
-  "tldr": "The BYOD ransomware gang claimed responsibility for a security incident at Michigan State University that prompted campus-wide response actions.",
-  "action": "",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/michigan-state-university-byod-gang-cyber-incident"
-   }
-  ],
-  "first_seen": "2026-11-02T23:37:22+00:00",
-  "updated": "2026-11-02T23:37:22+00:00"
- },
- {
-  "key": "rss:https://therecord.media/hackers-ukraine-belarus-russia",
-  "tier": "watch",
-  "score": 53,
-  "headline": "Russia Statistics Agency Confirms Cyberattack",
-  "tldr": "Russia's federal statistics agency, Rosstat, confirmed a cyberattack claimed by Belarusian and pro-Ukrainian hackers who stole government data.",
-  "action": "",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/hackers-ukraine-belarus-russia"
-   }
-  ],
-  "first_seen": "2026-11-02T23:37:22+00:00",
-  "updated": "2026-11-02T23:37:22+00:00"
  },
  {
   "key": "rss:https://therecord.media/fbi-blames-tradertraitor-for-binance-hack",
@@ -16372,180 +16575,5 @@
   ],
   "first_seen": "2026-11-02T16:19:35+00:00",
   "updated": "2026-11-04T19:52:01+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/btcpay-server-warns-of-hot-wallet-thefts-targeting-outdated-instances",
-  "tier": "watch",
-  "score": 61,
-  "headline": "BTCPay Server Hot Wallet Crypto Thefts",
-  "tldr": "Maintainers of BTCPay Server warned users that hackers have been draining hot wallets on instances running outdated versions.",
-  "action": "Update BTCPay Server to the latest version immediately.",
-  "category": "exploitation",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/btcpay-server-warns-of-hot-wallet-thefts-targeting-outdated-instances/"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-btcpay-server-flaw-to.html"
-   }
-  ],
-  "first_seen": "2026-11-02T16:19:35+00:00",
-  "updated": "2026-11-03T16:19:32+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/synology-warns-customers-of-ongoing-c3rb3r-ransomware-attacks",
-  "tier": "watch",
-  "score": 61,
-  "headline": "Synology Warns of C3RB3R Ransomware NAS Attacks",
-  "tldr": "Synology warned customers to update NAS devices immediately due to a surge in active C3RB3r ransomware attacks.",
-  "action": "Update Synology NAS devices immediately.",
-  "category": "malware",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/synology-warns-customers-of-ongoing-c3rb3r-ransomware-attacks/"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/synology-nas-devices-targeted-in.html"
-   }
-  ],
-  "first_seen": "2026-11-02T16:19:35+00:00",
-  "updated": "2026-11-03T16:19:32+00:00"
- },
- {
-  "key": "rss:https://www.securityweek.com/polymarket-returns-3-9-million-to-traders-as-debugbear-cites-dns-hijack",
-  "tier": "watch",
-  "score": 53,
-  "headline": "Polymarket Funds Returned Following DNS Hijack",
-  "tldr": "Polymarket returned funds to traders after DebugBear suffered a DNS hijack via its domain registrar affecting a customer.",
-  "action": "Audit DNS registrar security and enable registry locks.",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/polymarket-returns-3-9-million-to-traders-as-debugbear-cites-dns-hijack/"
-   },
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/polymarket-returning-funds-to-customers-after-site-compromise"
-   }
-  ],
-  "first_seen": "2026-11-02T16:19:35+00:00",
-  "updated": "2026-11-02T23:37:22+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/10/chinese-hackers-use-ai-powered-artex-to.html",
-  "tier": "watch",
-  "score": 61,
-  "headline": "China-Linked Vapor Panda Uses AI-Powered ARTEX Against Over 200 Orgs",
-  "tldr": "Chinese state-sponsored threat group Vapor Panda used an AI-powered penetration testing framework called ARTEX to target over 200 organizations.",
-  "action": "Review environment for indicators associated with Vapor Panda and unauthorized penetration testing frameworks.",
-  "category": "malware",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/10/chinese-hackers-use-ai-powered-artex-to.html"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs/"
-   }
-  ],
-  "first_seen": "2026-10-30T22:27:36+00:00",
-  "updated": "2026-11-02T23:37:22+00:00"
- },
- {
-  "key": "kev:CVE-2026-76418",
-  "tier": "act",
-  "score": 86,
-  "headline": "Attacker Tried to Exploit Alpine Linux’s GitLab via CVSS 10.0 Flaw Its Ruby Left Open",
-  "tldr": "An attacker tried to exploit a critical GitLab vulnerability on the Alpine Linux project's own GitLab server a week after GitLab released a fix, Alpine Linux said on 28 October. The flaw, CVE-2026-97229 (CVSS score: 10.0), can let an attacker run code on a GitLab server through a crafted regular expression in a CI configuration.",
-  "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-  "category": "",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2026-76418",
-   "CVE-2026-97229",
-   "CVE-2026-98432"
-  ],
-  "cvss": null,
-  "epss": 0.18427,
-  "watch": "gitlab",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/10/attacker-tried-to-exploit-alpine-linuxs.html"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/10/cisco-patches-actively-exploited-asa.html"
-   },
-   {
-    "source": "CISA Advisories",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/10/29/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/10/linux-kernel-tcp-flaw-with-98-cvss.html"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/10/cisa-adds-actively-exploited-gitlab-rce.html"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/max-severity-gitlab-vulnerability-exploited-against-alpine-linux/"
-   },
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97229"
-   },
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76418"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-max-severity-gitlab-flaw-in-attacks/"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/alpine-linux-rebuilds-gitlab-after-attempted-rce-attack/"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/red-hat-patches-98-rated-linux-tcp-rce.html"
-   }
-  ],
-  "first_seen": "2026-10-30T12:15:34+00:00",
-  "updated": "2026-11-03T16:19:32+00:00"
  }
 ]

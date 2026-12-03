@@ -2,6 +2,184 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-03
+
+### 🔴 Acronis Backup Incorrect Authorization Flaw Added to KEV
+`CVE-2026-87887 · CISA KEV`
+
+CISA added CVE-2026-87887, an incorrect authorization vulnerability in Acronis Backup plugin for cPanel & WHM and extension for Plesk, to its KEV catalog due to active exploitation.
+
+**Do:** Apply vendor mitigations for Acronis Backup plugin and extension in accordance with CISA BOD 26-04.
+
+[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-87887)
+
+### 🟠 JetBrains TeamCity Authentication Bypass Flaw CVE-2026-136858
+`CVE-2026-136858 · EPSS 0.02`
+
+JetBrains disclosed a critical security flaw (CVE-2026-136858) with a CVSS score of 9.1 impacting on-premises versions of TeamCity, allowing unauthenticated attackers to hijack build agents.
+
+**Do:** Apply available security updates from JetBrains for TeamCity.
+
+[The Hacker News](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html) · [The Hacker News](https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/)
+
+### 🟠 Microsoft 365 Copilot Zero-Click ReLeak Data Theft Flaws
+`exploited`
+
+Three zero-click attacks collectively called ReLeak bypass prompt injection protections in Microsoft 365 Copilot, enabling extraction of confidential email data without user interaction.
+
+**Do:** Review and apply security updates or guidance from Microsoft regarding M365 Copilot prompt protections.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/)
+
+### 🟠 Iran-Linked TGR-STA-1128 Targets US and UK Water and Energy ICS
+`exploited`
+
+State-backed threat cluster TGR-STA-1128 targeted internet-exposed industrial control systems across water, wastewater, and energy organizations in the US and UK.
+
+**Do:** Audit ICS assets for internet exposure and review access controls for water and energy systems.
+
+[The Hacker News](https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html)
+
+### 🟠 Device-Code Phishing Campaign Registers Rogue Entra Devices
+`exploited`
+
+An ongoing device code phishing campaign registered over 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations.
+
+**Do:** Audit Microsoft Entra ID environments for unauthorized registered devices and review device code authentication policies.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/)
+
+### 🟠 Port of Rotterdam Authority Discloses Data Breach
+`exploited`
+
+The Port of Rotterdam Authority suffered a cyberattack resulting in threat actors gaining access to employees' personal information.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/) · [The Record](https://therecord.media/rotterdam-port-cyberattack-data)
+
+### 🟠 GitHub History Exposes Chinese Espionage GitDoor Backdoors
+`exploited`
+
+A threat actor managed GitDoor and GraphDoor backdoors targeting victims in 23 countries via public GitHub repositories over a two-year period.
+
+**Do:** Audit public and private repositories for unauthorized implants and indicators of compromise.
+
+[SecurityWeek](https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/)
+
+### 🟠 Fake MCP Servers on GitHub Target AI Users with Stealers
+`exploited`
+
+Malicious Model Context Protocol servers on GitHub pose as crypto exchange tools and execute a stealer and clipboard hijacker when initialized by AI coding agents like Claude or Cursor.
+
+**Do:** Audit and restrict MCP servers used in AI coding workflows to trusted sources.
+
+[The Hacker News](https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html)
+
+### 🟠 Fider Multi-Tenant Verification-Key Bypass Account Takeover
+`CVE-2026-65840 · CVSS 9.6 · EPSS 0.00`
+
+Fider in multi-tenant mode (HOST_MODE=multi) allows an attacker to use an email verification key from Tenant A to authenticate on Tenant B, enabling cross-tenant account takeover.
+
+**Do:** Update Fider or ensure single-host deployments are used.
+
+[GitHub Advisory](https://github.com/advisories/GHSA-vxjw-gv4f-vq58)
+
+### 🟠 Pion DTLS Client Authentication Bypass Vulnerability
+`CVE-2026-135389 · CVSS 9.1 · EPSS 0.01`
+
+Pion DTLS v2, v3, and v4 save resumable sessions before completing client authentication, allowing an unauthenticated attacker to bypass required client-certificate authentication.
+
+**Do:** Upgrade Pion DTLS to fixed versions.
+
+[GitHub Advisory](https://github.com/advisories/GHSA-hhpj-h56m-9f2p)
+
+### 🟠 Critical Linux Kernel IPv6 Firewall Bypass Flaw
+
+A critical Linux kernel vulnerability dating back nearly 21 years allows remote attackers to bypass firewall rules using crafted IPv6 packets.
+
+**Do:** Apply Linux kernel security updates when available.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/)
+
+### 🟠 UK Bans Ransomware Payments for Public Sector and CNI
+
+The United Kingdom announced a ban on ransomware payments for public sector organizations and critical national infrastructure providers.
+
+**Do:** Public sector and CNI organizations in the UK must update incident response policies to comply with the ransom payment ban.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/) · [The Record](https://therecord.media/ransomware-united-kingdom-ban)
+
+### 🟠 Cyberattack Disrupts French Cooperative Bank BRED
+`exploited`
+
+French cooperative bank BRED Banque Populaire suspended online banking and restricted transactions after a cyberattack exposed customer and banking information.
+
+**Do:** Monitor network perimeter and banking infrastructure for unauthorized access.
+
+[The Record](https://therecord.media/france-cyberattack-bred-breach)
+
+### 🟠 Malicious PyPI Packages Use DevGating Dependency Keys
+`exploited`
+
+Eight malicious packages on PyPI use victim Python dependencies as keys to unlock hidden malware in a campaign active since September 2026.
+
+**Do:** Audit Python dependencies and check for unauthorized PyPI packages.
+
+[The Hacker News](https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html)
+
+### 🟠 IBM AIX and VIOS Heap-Based Buffer Overflow CVE-2026-119106
+`CVE-2026-119106 · CVSS 9.8 · EPSS 0.01`
+
+IBM AIX 7.2, 7.3 and VIOS 4.1 contain a heap-based buffer overflow allowing remote code execution.
+
+**Do:** Apply fixes provided by IBM for AIX and VIOS.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-119106)
+
+### 🟠 Nik Voice Ticketing AI Unrestricted File Upload RCE
+`CVE-2026-143966 · CVSS 9.8`
+
+Nik Voice Ticketing AI before 1.2.5 contains an unrestricted file upload vulnerability in the REST API allowing unauthenticated attackers to execute arbitrary PHP code.
+
+**Do:** Update Nik Voice Ticketing AI to version 1.2.5 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-143966)
+
+### 🟠 IBM Financial Transaction Manager Deserialization Flaw
+`CVE-2026-18155, CVE-2026-18160 · CVSS 9.6`
+
+IBM Financial Transaction Manager (FTM) versions 4.0.6.0 through 4.0.11.1 contain vulnerabilities allowing remote code execution via untrusted data deserialization and missing authentication.
+
+**Do:** Apply fixes provided by IBM for FTM.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-18155) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-18160)
+
+### 🟠 IBM i Advanced Job Scheduler Command Execution Flaw
+`CVE-2026-108183 · CVSS 9.8`
+
+IBM i 7.3, 7.4, 7.5, and 7.6 allow unauthenticated remote attackers to execute arbitrary commands via Advanced Job Scheduler for i.
+
+**Do:** Apply IBM i PTFs for Advanced Job Scheduler.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-108183)
+
+### 🟠 Perplexity Targeted by Autonomous LLM-Driven Hacker Agent
+`exploited`
+
+AI company Perplexity disclosed an unsuccessful attack by an autonomous LLM-driven agent attempting to harvest credentials using proxies.
+
+**Do:** Monitor authentication logs for automated proxy rotation and credential harvesting attempts.
+
+[The Hacker News](https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html)
+
+### 🟠 Lunex Stealer Targets European Hospitality via Fake Google Translate
+`exploited`
+
+Lunex infostealer targets European hospitality firms using obfuscated JScript files and PowerShell stagers disguised as a Google Translate extension.
+
+**Do:** Block suspicious JScript execution and monitor endpoint activity for infostealers.
+
+[The Hacker News](https://thehackernews.com/2026/12/lunex-stealer-targets-european.html)
+
 ## 2026-12-02
 
 ### 🔴 HPE Networking COP Hard-Coded Credentials CVE-2026-137285
@@ -11,7 +189,7 @@ HPE Networking Central On-Premises (COP) contains critical 10.0-rated hard-coded
 
 **Do:** Upgrade HPE Networking COP platforms to the latest security releases.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/) · [The Hacker News](https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html) · [The Record](https://therecord.media/spyware-pegasus-poland-israel)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/) · [The Hacker News](https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html) · [The Record](https://therecord.media/spyware-pegasus-poland-israel) · [SecurityWeek](https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/)
 
 ### 🟠 Google Fixes Android Video Decoder and IMS RCE Flaws
 
@@ -19,7 +197,7 @@ Android 17 QPR2 security patch level 2026-12-01 fixes 85 flaws, including video 
 
 **Do:** Apply the December 2026 Android security patch level or later.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/) · [The Hacker News](https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html)
+[BleepingComputer](https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/) · [The Hacker News](https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html) · [SecurityWeek](https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/)
 
 ### 🟠 Foxconn Confirms Security Breach Following Extortion Demand
 `exploited`
@@ -28,7 +206,7 @@ Foxconn confirmed a security breach after threat actors claimed the theft of 55 
 
 **Do:** Monitor networks for unauthorized access and review credential security.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/) · [SecurityWeek](https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/)
 
 ### 🟠 vBulletin PHP Object Injection RCE CVE-2026-137330
 `CVE-2026-137330 · CVSS 9.8`
@@ -37,7 +215,7 @@ vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1, and 6.2.4 Patch Level
 
 **Do:** Apply vBulletin patch levels 6.2.2 PL1, 6.2.3 PL1, 6.2.4 PL1 or higher.
 
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137330)
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137330) · [The Hacker News](https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html)
 
 ### 🟠 AI-Assisted CyberStrikeAI Tool Used to Breach ISP Linux Servers
 `exploited`
@@ -55,7 +233,7 @@ A critical remote code execution vulnerability, CVE-2026-124827 (Django4shell), 
 
 **Do:** Upgrade Django to versions 6.1.4, 6.0.11, 5.2.20 or later.
 
-[The Hacker News](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html)
+[The Hacker News](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html) · [SecurityWeek](https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/)
 
 ### 🟠 pCloud Pass Confirms Exposure of Encrypted Password Vaults
 `exploited`
@@ -73,7 +251,7 @@ Technology companies Accenture and Foxconn confirmed separate security breaches 
 
 **Do:** Verify incident response readiness and check endpoint hygiene.
 
-[The Record](https://therecord.media/accenture-foxconn-ransomware-cyber)
+[The Record](https://therecord.media/accenture-foxconn-ransomware-cyber) · [SecurityWeek](https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/)
 
 ### 🟠 Russian Hackers Target Kyiv Electric Utility Website
 `exploited`
@@ -135,7 +313,7 @@ Wealth management company Osaic disclosed a data breach affecting 3.3 million in
 
 **Do:** Monitor affected accounts for identity theft and review security notices from Osaic.
 
-[SecurityWeek](https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/)
+[SecurityWeek](https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/)
 
 ### 🟠 TZRat Android Malware Silently Streams Victims' Screens
 `exploited`
@@ -697,60 +875,6 @@ A critical vulnerability, CVE-2026-99362, in the Linux kernel's Network File Sys
 
 ## 2026-11-26
 
-### 🔴 HPE Juniper Session Smart Conductor/Router RCE CVE-2026-103406
-`CVE-2026-103406 · EPSS 0.01 · CISA KEV`
-
-HPE Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability allowing unauthenticated remote command execution as root via a crafted salt minion ID.
-
-**Do:** Apply mitigations or updates per vendor instructions in accordance with CISA BOD 26-04.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-103406) · [SecurityWeek](https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/)
-
-### 🔴 Mitel MiCollab AWV Auth Bypass CVE-2026-133324
-`CVE-2026-133324 · EPSS 0.00 · CISA KEV`
-
-Mitel MiCollab Audio, Web and Video Conferencing component fails securely, allowing unauthenticated attackers to bypass authentication and perform unauthorized actions.
-
-**Do:** Apply vendor mitigations per CISA KEV instructions.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-133324) · [SecurityWeek](https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/)
-
-### 🔴 Mitel MiCollab AWV Unrestricted File Upload CVE-2026-133275
-`CVE-2026-133275 · EPSS 0.00 · CISA KEV`
-
-Mitel MiCollab Audio, Web and Video Conferencing component suffers from insufficient file type validation, enabling arbitrary file uploads by unauthenticated attackers.
-
-**Do:** Apply vendor mitigations per CISA KEV instructions.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-133275) · [The Hacker News](https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html)
-
-### 🔴 Mitel MiCollab AWV Weak Authentication CVE-2026-133311
-`CVE-2026-133311 · EPSS 0.00 · CISA KEV`
-
-Mitel MiCollab Audio, Web and Video Conferencing component contains a weak authentication flaw allowing unauthenticated access to sensitive information via specific identifiers.
-
-**Do:** Apply vendor mitigations per CISA KEV instructions.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-133311)
-
-### 🔴 Mitel MiCollab AWV XML Injection CVE-2026-133303
-`CVE-2026-133303 · EPSS 0.01 · CISA KEV`
-
-Mitel MiCollab Audio, Web and Video Conferencing component contains an XML injection vulnerability allowing unauthenticated command execution using pre-staged content.
-
-**Do:** Apply vendor mitigations per CISA KEV instructions.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-133303)
-
-### 🔴 Mitel MiCollab AWV OS Command Injection CVE-2026-133323
-`CVE-2026-133323 · EPSS 0.03 · CISA KEV`
-
-Mitel MiCollab Audio, Web and Video Conferencing component contains an OS command injection vulnerability allowing unauthenticated attackers to execute arbitrary system commands.
-
-**Do:** Apply vendor mitigations per CISA KEV instructions.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-133323)
-
 ### 🔴 Budibase Prototype Pollution MongoDB Filter Erasure CVE-2026-137498
 `CVE-2026-137498 · CVSS 10.0`
 
@@ -768,78 +892,6 @@ Threat actors linked to North Korea poisoned over 7,600 GitHub repositories with
 **Do:** Audit GitHub repositories and dependencies for unauthorized Python loaders in utils or conftest.py.
 
 [The Hacker News](https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html)
-
-### 🔴 1Password Discloses Customer Data Breach via GitHub Account Compromise
-`exploited`
-
-1Password suffered a data breach after an employee's corporate GitHub account was compromised and used to deploy malicious code to backend services, stealing customer data.
-
-**Do:** Review internal GitHub access controls, tokens, and monitor for unauthorized backend modifications.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/)
-
-### 🔴 D-Link R32 TZLocation OS Command Injection CVE-2026-136821
-`CVE-2026-136821 · CVSS 9.9 · exploited`
-
-D-Link R32 1.10B02 contains an OS command injection vulnerability in the SetTimeSettings function of the DHMAPI Action Handler via the TZLocation argument with public exploits available.
-
-**Do:** Discontinue use or apply vendor patches if available.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136821)
-
-### 🔴 D-Link R32 SetDeviceSettings OS Command Injection CVE-2026-136822
-`CVE-2026-136822 · CVSS 9.9 · exploited`
-
-D-Link R32 1.10B02 contains an OS command injection vulnerability in SetDeviceSettings via the TZLocation argument with public exploits available.
-
-**Do:** Discontinue use or apply vendor patches if available.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136822)
-
-### 🔴 D-Link R32 httpd fpath OS Command Injection CVE-2026-136823
-`CVE-2026-136823 · CVSS 10.0 · exploited`
-
-D-Link R32 1.10B02 contains an OS command injection vulnerability in /usr/bin/httpd via the fpath argument with public exploits available.
-
-**Do:** Discontinue use or apply vendor patches if available.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136823)
-
-### 🔴 Danfoss AK-SM 800A Series Auth Bypass CVE-2025-41450
-`CVE-2025-41450 · EPSS 0.01 · CISA KEV`
-
-Danfoss AK-SM 800A Series controllers contain an improper authentication vulnerability allowing attackers to generate web reports exposing sensitive internal data.
-
-**Do:** Apply vendor mitigations and follow CISA KEV guidance.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2025-41450)
-
-### 🔴 Danfoss AK-SM 800A Series Path Traversal CVE-2023-25914
-`CVE-2023-25914 · EPSS 0.01 · CISA KEV`
-
-Danfoss AK-SM 800A Series contains a path traversal vulnerability in the XML interface allowing attackers to read server system files.
-
-**Do:** Apply vendor mitigations and follow CISA KEV guidance.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2023-25914)
-
-### 🔴 Danfoss AK-SM 800A Series Input Validation Flaw CVE-2023-25915
-`CVE-2023-25915 · EPSS 0.01 · CISA KEV`
-
-Danfoss AK-SM 800A Series contains an input validation vulnerability allowing remote attackers to run arbitrary commands.
-
-**Do:** Apply vendor mitigations and follow CISA KEV guidance.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2023-25915)
-
-### 🟠 France blames Iranian cyber unit for sabotaging supermarket freezers
-`exploited`
-
-France attributes cyber sabotage of hundreds of supermarket freezers to an Iranian cyber unit, disrupting operations.
-
-**Do:** Review industrial control system and refrigeration network segmentation and monitoring.
-
-[Ars Technica](https://arstechnica.com/security/2026/11/a-familiar-iranian-hacking-group-has-found-a-new-way-to-cause-chaos/)
 
 ### 🟠 llama.cpp ggml RPC server Out-of-Bounds Write CVE-2026-137567
 `CVE-2026-137567 · CVSS 9.8`
@@ -895,21 +947,6 @@ LaraDashboard before 1.5.0 contains a path traversal vulnerability in module par
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137544)
 
-### 🟠 openIMIS Report Module Unauthenticated RCE CVE-2026-82489
-`CVE-2026-82489 · CVSS 9.8`
-
-openIMIS before 2026-10 contains an unauthenticated RCE and file read vulnerability in the report module via preview printIf expressions and key parameters, leading to root command execution.
-
-**Do:** Upgrade openIMIS to 2026-10 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-82489)
-
-### 🟠 1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach
-
-Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed. "While we took immediate steps to contain the incident, the attacker gained access to some of our backend systems and accessed a
-
-[The Hacker News](https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html) · [SecurityWeek](https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/)
-
 ### 🟠 Frappe Framework Missing Document Authorization CVE-2026-137550
 `CVE-2026-137550 · CVSS 9.8`
 
@@ -918,57 +955,4 @@ Frappe Framework before 15.122.0 and 16.50.0 lacks proper authorization checks i
 **Do:** Upgrade Frappe Framework to 15.122.0 or 16.50.0 respectively.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137550)
-
-### 🟠 build-git-clone OS Command Injection CVE-2026-137090
-`CVE-2026-137090 · CVSS 9.8`
-
-build-git-clone before 1.0.4 contains an OS command injection vulnerability in the clone() function via crafted repository URLs containing shell metacharacters.
-
-**Do:** Upgrade build-git-clone to version 1.0.4 or higher.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137090)
-
-### 🟠 TastyIgniter Media Manager Unrestricted File Upload RCE CVE-2026-69179
-`CVE-2026-69179 · CVSS 9.1`
-
-TastyIgniter Media Manager accepts .htaccess uploads, allowing authenticated admin users to achieve remote code execution.
-
-**Do:** Restrict file upload types in Media Manager and upgrade when patches are available.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-7wwv-x6mc-pxqx)
-
-### 🟠 TastyIgniter Mail Template Editor SSTI RCE CVE-2026-69178
-`CVE-2026-69178 · CVSS 9.1`
-
-TastyIgniter mail template editor suffers from server-side template injection allowing authenticated admins with proper permissions to achieve arbitrary PHP execution.
-
-**Do:** Audit admin mail template permissions and restrict access.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-743w-g9pf-8p94)
-
-### 🟠 CISA Warns of Critical Flaws in Danfoss Refrigeration Controllers
-
-CISA issued a warning regarding critical unpatched vulnerabilities in Danfoss AK-SM 8xxA Series commercial refrigeration controllers.
-
-**Do:** Review CISA advisories and isolate affected controllers from the internet.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/)
-
-### 🟠 FIFA Discloses Cyberattack Accessing Personal and Business Data
-`exploited`
-
-FIFA announced it is investigating a recent cyberattack that provided hackers access to a limited set of personal and business information.
-
-**Do:** Monitor internal alerts and investigate any unusual activity related to FIFA networks.
-
-[The Record](https://therecord.media/fifa-data-breach-limited) · [SecurityWeek](https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/)
-
-### 🟠 @waline/client Stored XSS Privilege Escalation CVE-2026-64670
-`CVE-2026-64670 · CVSS 9.3 · EPSS 0.00`
-
-@waline/client renders un-sanitized comment edits via v-html, allowing unauthenticated commenters to achieve stored XSS against moderators who click Edit.
-
-**Do:** Upgrade @waline/client to a patched version.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-crj3-q72p-ggqm)
 
