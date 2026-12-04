@@ -4,6 +4,15 @@
 
 ## 2026-12-04
 
+### 🔴 CISA KEV: Microsoft Azure API and Ping Identity PingIDM Flaws
+`CVE-2026-139934, CVE-2026-80325, CVE-2026-80326 · CVSS 9.9 · EPSS 0.01 · CISA KEV`
+
+CISA added CVE-2026-139934 in Microsoft Azure API Management and CVE-2026-80325, CVE-2026-80326 in Ping Identity PingIDM to its KEV catalog due to active exploitation.
+
+**Do:** Apply vendor mitigations and updates for Azure API Management and PingIDM per BOD 26-04.
+
+[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-139934) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-80325) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-80326)
+
 ### 🔴 Veeam Patched Flaws Under Active Exploitation
 `exploited`
 
@@ -13,12 +22,30 @@ Critical Veeam vulnerabilities patched in August are now being actively exploite
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/)
 
+### 🟠 OpenEMR Healthcare Software Flaws Exploited in the Wild
+`exploited`
+
+Threat actors actively exploited vulnerabilities in open-source OpenEMR electronic health records software within 24 hours of public disclosure.
+
+**Do:** Apply latest security patches to OpenEMR installations immediately.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/)
+
 ### 🟠 Woolworths Discloses Data Breach Affecting 14 Million Customers
 `exploited`
 
 Woolworths Group disclosed that attackers accessed a customer database containing personal information of up to 14 million Australians.
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)
+
+### 🟠 WWBN AVideo Blind SQL Injection RCE Flaw CVE-2026-145040
+`CVE-2026-145040 · CVSS 9.8`
+
+WWBN AVideo before 29.9.0 contains a blind SQL injection vulnerability allowing unauthenticated attackers to extract password reset tokens and take over accounts.
+
+**Do:** Upgrade WWBN AVideo to version 29.9.0 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145040)
 
 ### 🟠 Azure Center for SAP Solutions Authorization Bypass CVE-2026-133300
 `CVE-2026-133300 · CVSS 10.0`
@@ -28,6 +55,22 @@ An incorrect authorization vulnerability in Azure Center for SAP Solutions allow
 **Do:** Apply security updates for Azure Center for SAP Solutions.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133300)
+
+### 🟠 Texas Commission on Environmental Quality Investigates Cyberattack
+`exploited`
+
+A cyberattack caused office outages at the Texas Commission on Environmental Quality, prompting an active state investigation.
+
+[The Record](https://therecord.media/texas-cyberattack-environmental-outage)
+
+### 🟠 Acquia Data Breach Puts Customer Pipeline Credentials at Risk
+`exploited`
+
+Acquia disclosed a data breach and urged customers to revoke and reissue credentials stored in their environments and pipelines.
+
+**Do:** Revoke and reissue all credentials stored in Acquia environments.
+
+[SecurityWeek](https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/)
 
 ### 🟠 Zimbra Collaboration Suite Persistent Mailbox Access Flaws
 
@@ -42,7 +85,48 @@ Zimbra Collaboration Suite contains multiple vulnerabilities, including one allo
 
 DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach systems and steal customer information.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/) · [SecurityWeek](https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/) · [The Record](https://therecord.media/doordash-data-breach-used-ai-tools)
+
+### 🟠 PraisonAI Multiple Insecure Default Flaws CVE-2026-145055
+`CVE-2026-145055 · CVSS 9.8`
+
+PraisonAI tools before various versions contain insecure defaults allowing remote attackers to invoke agent tools, access files, or fetch internal addresses.
+
+**Do:** Update PraisonAI packages to fixed versions.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145055)
+
+### 🟠 YouTube Campaign Spreads Roblox-Themed Info-Stealers
+`exploited`
+
+Attackers used hundreds of YouTube videos promoting Roblox content to distribute malicious Chrome extensions containing information-stealing malware.
+
+**Do:** Audit and remove unauthorized browser extensions.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/)
+
+### 🟠 Poland National Public Health Institute Hit by Cyber Incident
+`exploited`
+
+Poland's National Public Health Institute restricted external IT access following a security incident on November 30.
+
+[The Record](https://therecord.media/polish-national-public-health-institute-cyber-disruption)
+
+### 🟠 EAGERBEE Backdoor Deploys HiveMind Spy Plugin Against Russia and Belarus
+`exploited`
+
+Researchers discovered the HiveMind plugin with over 50 commands used by the EAGERBEE backdoor against targets in Russia and Belarus.
+
+[The Hacker News](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html)
+
+### 🟠 ARTEX LLM-Driven Penetration Testing Framework Proliferates
+`exploited`
+
+Despite being pulled from GitHub, thousands of exposed consoles for the LLM-driven penetration testing framework ARTEX remain active.
+
+**Do:** Scan for and secure exposed ARTEX consoles.
+
+[The Hacker News](https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html)
 
 ## 2026-12-03
 
@@ -62,7 +146,7 @@ JetBrains disclosed a critical security flaw (CVE-2026-136858) with a CVSS score
 
 **Do:** Apply available security updates from JetBrains for TeamCity.
 
-[The Hacker News](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html) · [The Hacker News](https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/) · [SecurityWeek](https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/)
+[The Hacker News](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html) · [The Hacker News](https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/) · [SecurityWeek](https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/)
 
 ### 🟠 Microsoft 365 Copilot Zero-Click ReLeak Data Theft Flaws
 `exploited`
@@ -105,7 +189,7 @@ A threat actor managed GitDoor and GraphDoor backdoors targeting victims in 23 c
 
 **Do:** Audit public and private repositories for unauthorized implants and indicators of compromise.
 
-[SecurityWeek](https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/)
+[SecurityWeek](https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/) · [The Hacker News](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html)
 
 ### 🟠 Fake MCP Servers on GitHub Target AI Users with Stealers
 `exploited`
@@ -802,24 +886,6 @@ TRENDnet TEW-751DR version 1.03B01 contains an OS command injection vulnerabilit
 
 ## 2026-11-27
 
-### 🔴 SAP and British DWP Confirm Cyberattacks and Source Code Access
-`exploited`
-
-SAP and the UK Department for Work and Pensions experienced security incidents, with SAP detecting unauthorized access and source code modification via compromised employee GitHub tokens.
-
-**Do:** Audit employee GitHub tokens and review access controls for development environments.
-
-[The Record](https://therecord.media/uk-department-work-pensions-cyber-incident) · [SecurityWeek](https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/) · [The Record](https://therecord.media/sap-germany-cyberattack-github) · [SecurityWeek](https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/)
-
-### 🔴 Drupal Warns of Second Site Takeover Vulnerability Exploited in Attacks
-`exploited`
-
-The Drupal security team reported that attackers are actively exploiting a second critical vulnerability allowing site takeover on unpatched websites.
-
-**Do:** Apply available Drupal security updates immediately.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/)
-
 ### 🟠 pCloud Pass Confirms Password Manager Cyberattack
 `exploited`
 
@@ -838,24 +904,6 @@ Hackers have reportedly breached the US Air Force's Cloud One computing platform
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/) · [SecurityWeek](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/)
 
-### 🟠 SoftwareOK Official Site Trojanized to Deliver Malware via Q-Dir and DesktopOK
-`exploited`
-
-Attackers tampered with Q-Dir and DesktopOK installation files and update processes distributed via the official SoftwareOK website to distribute remote access malware.
-
-**Do:** Verify integrity of downloaded SoftwareOK utilities and monitor endpoints for unauthorized remote access tools.
-
-[The Hacker News](https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/)
-
-### 🟠 Switzerland Confirms AI-Assisted Cyberattacks Breach Critical Infrastructure
-`exploited`
-
-Switzerland's cybersecurity agency reported that AI agents were used in cyberattacks that successfully breached computer systems at two critical infrastructure operators.
-
-**Do:** Review defensive postures against automated and AI-assisted credential access and lateral movement.
-
-[The Hacker News](https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html)
-
 ### 🟠 ToolJet Release Workflow Command Injection Vulnerability
 `CVE-2026-137964 · CVSS 9.8`
 
@@ -864,14 +912,6 @@ ToolJet before 3.21.96-LTS contains a command injection vulnerability in its Git
 **Do:** Upgrade ToolJet to 3.21.96-LTS or later.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137964)
-
-### 🟠 Cacti Unauthenticated RCE Zero-Day Vulnerability Disclosed
-
-An unpatched zero-day vulnerability in the open-source network monitoring tool Cacti enables remote code execution via guest access in four HTTP requests.
-
-**Do:** Restrict public access to Cacti installations and monitor for unauthorized command execution.
-
-[The Hacker News](https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/) · [SecurityWeek](https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/)
 
 ### 🟠 Boston Scientific Data Breach Exposes Personal and Medical Info
 `exploited`
@@ -890,20 +930,4 @@ Japan's education ministry disclosed a cyberattack on its government procurement
 **Do:** Audit procurement system access logs and monitor for compromised credentials.
 
 [The Record](https://therecord.media/japan-education-ministry-cyberattack)
-
-### 🟠 French News Agency AFP Takes Platform Offline Following Cyberattack
-`exploited`
-
-Agence France-Presse was hit by a cyberattack forcing the offline transition of one of its primary news distribution platforms.
-
-[The Record](https://therecord.media/france-afp-hit-by-cyberattack)
-
-### 🟠 Linux Kernel NFS Server CVE-2026-99362 Remote Root Privilege Escalation
-`CVE-2026-99362 · EPSS 0.01`
-
-A critical vulnerability, CVE-2026-99362, in the Linux kernel's Network File System (NFS) server allows remote attackers to gain root privileges.
-
-**Do:** Apply the latest Linux kernel patches addressing CVE-2026-99362.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/)
 
