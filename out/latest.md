@@ -2,6 +2,48 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-04
+
+### 🔴 Veeam Patched Flaws Under Active Exploitation
+`exploited`
+
+Critical Veeam vulnerabilities patched in August are now being actively exploited in the wild, according to the Canadian Centre for Cyber Security.
+
+**Do:** Ensure all Veeam installations are fully patched and audit systems for indicators of compromise.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/)
+
+### 🟠 Woolworths Discloses Data Breach Affecting 14 Million Customers
+`exploited`
+
+Woolworths Group disclosed that attackers accessed a customer database containing personal information of up to 14 million Australians.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)
+
+### 🟠 Azure Center for SAP Solutions Authorization Bypass CVE-2026-133300
+`CVE-2026-133300 · CVSS 10.0`
+
+An incorrect authorization vulnerability in Azure Center for SAP Solutions allows unauthorized attackers to execute code over a network.
+
+**Do:** Apply security updates for Azure Center for SAP Solutions.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133300)
+
+### 🟠 Zimbra Collaboration Suite Persistent Mailbox Access Flaws
+
+Zimbra Collaboration Suite contains multiple vulnerabilities, including one allowing attackers to retain mailbox access after password resets, with several unpatched.
+
+**Do:** Upgrade Zimbra Collaboration Suite to version 10.1.22 and monitor mailboxes for unauthorized access.
+
+[The Hacker News](https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html)
+
+### 🟠 DoorDash Discloses Breach Caused by AI-Powered Attack
+`exploited`
+
+DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach systems and steal customer information.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)
+
 ## 2026-12-03
 
 ### 🔴 Acronis Backup Incorrect Authorization Flaw Added to KEV
@@ -11,7 +53,7 @@ CISA added CVE-2026-87887, an incorrect authorization vulnerability in Acronis B
 
 **Do:** Apply vendor mitigations for Acronis Backup plugin and extension in accordance with CISA BOD 26-04.
 
-[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-87887)
+[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-87887) · [The Hacker News](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/) · [SecurityWeek](https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/)
 
 ### 🟠 JetBrains TeamCity Authentication Bypass Flaw CVE-2026-136858
 `CVE-2026-136858 · EPSS 0.02`
@@ -20,7 +62,7 @@ JetBrains disclosed a critical security flaw (CVE-2026-136858) with a CVSS score
 
 **Do:** Apply available security updates from JetBrains for TeamCity.
 
-[The Hacker News](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html) · [The Hacker News](https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/)
+[The Hacker News](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html) · [The Hacker News](https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/) · [SecurityWeek](https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/)
 
 ### 🟠 Microsoft 365 Copilot Zero-Click ReLeak Data Theft Flaws
 `exploited`
@@ -93,12 +135,13 @@ Pion DTLS v2, v3, and v4 save resumable sessions before completing client authen
 [GitHub Advisory](https://github.com/advisories/GHSA-hhpj-h56m-9f2p)
 
 ### 🟠 Critical Linux Kernel IPv6 Firewall Bypass Flaw
+`CVE-2026-139281`
 
 A critical Linux kernel vulnerability dating back nearly 21 years allows remote attackers to bypass firewall rules using crafted IPv6 packets.
 
 **Do:** Apply Linux kernel security updates when available.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/) · [The Hacker News](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html)
 
 ### 🟠 UK Bans Ransomware Payments for Public Sector and CNI
 
@@ -106,7 +149,7 @@ The United Kingdom announced a ban on ransomware payments for public sector orga
 
 **Do:** Public sector and CNI organizations in the UK must update incident response policies to comply with the ransom payment ban.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/) · [The Record](https://therecord.media/ransomware-united-kingdom-ban)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/) · [The Record](https://therecord.media/ransomware-united-kingdom-ban) · [SecurityWeek](https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/) · [The Hacker News](https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html)
 
 ### 🟠 Cyberattack Disrupts French Cooperative Bank BRED
 `exploited`
@@ -768,15 +811,6 @@ SAP and the UK Department for Work and Pensions experienced security incidents, 
 
 [The Record](https://therecord.media/uk-department-work-pensions-cyber-incident) · [SecurityWeek](https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/) · [The Record](https://therecord.media/sap-germany-cyberattack-github) · [SecurityWeek](https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/)
 
-### 🔴 Direk Tech Smart Portal Missing Authorization Active Directory Privilege Escalation
-`CVE-2026-137706 · CVSS 9.9`
-
-Direk Tech Smart Portal contains a missing authorization vulnerability (CVE-2026-137706) with a CVSS score of 9.9. Authenticated remote attackers can exploit this flaw to add specified accounts to the Active Directory Domain Admins group, achieving domain administrator privileges.
-
-**Do:** Apply vendor patches or restrict access to Direk Tech Smart Portal immediately.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137706)
-
 ### 🔴 Drupal Warns of Second Site Takeover Vulnerability Exploited in Attacks
 `exploited`
 
@@ -872,87 +906,4 @@ A critical vulnerability, CVE-2026-99362, in the Linux kernel's Network File Sys
 **Do:** Apply the latest Linux kernel patches addressing CVE-2026-99362.
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/)
-
-## 2026-11-26
-
-### 🔴 Budibase Prototype Pollution MongoDB Filter Erasure CVE-2026-137498
-`CVE-2026-137498 · CVSS 10.0`
-
-Budibase Server from 3.39.18 to 4.0.0 contains a prototype pollution vulnerability allowing unauthenticated attackers to erase MongoDB query filters and access all collection documents.
-
-**Do:** Upgrade Budibase Server to version 4.0.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137498)
-
-### 🔴 North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories
-`exploited`
-
-Threat actors linked to North Korea poisoned over 7,600 GitHub repositories with a Python loader in a supply chain campaign dating back to February 2025.
-
-**Do:** Audit GitHub repositories and dependencies for unauthorized Python loaders in utils or conftest.py.
-
-[The Hacker News](https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html)
-
-### 🟠 llama.cpp ggml RPC server Out-of-Bounds Write CVE-2026-137567
-`CVE-2026-137567 · CVSS 9.8`
-
-llama.cpp versions b11450 to b12658 contain an out-of-bounds write vulnerability in the ggml RPC server that allows unauthenticated attackers to crash the server or execute code.
-
-**Do:** Upgrade llama.cpp to b12658 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137567)
-
-### 🟠 Traefik Path Traversal Auth Bypass CVE-2026-137481
-`CVE-2026-137481 · CVSS 9.3`
-
-Traefik before 2.11.62, 3.x before 3.7.18, and 3.8.0-rc.1 contain an auth bypass via unresolved dot-segments in the sanitizePath option, allowing unauthenticated attackers to reach protected resources.
-
-**Do:** Upgrade Traefik to 2.11.62, 3.7.18, or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137481)
-
-### 🟠 Budibase Attachment Key Object Authorization Flaw CVE-2026-137494
-`CVE-2026-137494 · CVSS 9.9`
-
-Budibase before 4.0.0 contains a broken object-level authorization vulnerability allowing authenticated users with table write access to read, update, or delete other tenants' files.
-
-**Do:** Upgrade Budibase to version 4.0.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137494)
-
-### 🟠 Budibase OIDC Account Linking Auth Bypass CVE-2026-137499
-`CVE-2026-137499 · CVSS 9.8`
-
-Budibase from 3.41.0 to 4.0.0 contains an authentication bypass via unverified-email OIDC/SSO account linking, allowing attackers to take over global Builder accounts.
-
-**Do:** Upgrade Budibase to version 4.0.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137499)
-
-### 🟠 ToolJet OAuth SSO Email Verification Auth Bypass CVE-2026-137536
-`CVE-2026-137536 · CVSS 9.8`
-
-ToolJet before 3.21.94-beta contains an authentication bypass in its OAuth SSO sign-in module, allowing unauthenticated attackers to hijack user sessions using unverified emails.
-
-**Do:** Upgrade ToolJet to 3.21.94-beta or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137536)
-
-### 🟠 LaraDashboard Module Path Traversal RCE CVE-2026-137544
-`CVE-2026-137544 · CVSS 9.4`
-
-LaraDashboard before 1.5.0 contains a path traversal vulnerability in module parsing, allowing attackers with module.create permission to achieve unauthenticated remote code execution.
-
-**Do:** Upgrade LaraDashboard to 1.5.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137544)
-
-### 🟠 Frappe Framework Missing Document Authorization CVE-2026-137550
-`CVE-2026-137550 · CVSS 9.8`
-
-Frappe Framework before 15.122.0 and 16.50.0 lacks proper authorization checks in Document.update(), allowing unauthorized document modification or submission.
-
-**Do:** Upgrade Frappe Framework to 15.122.0 or 16.50.0 respectively.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137550)
 
