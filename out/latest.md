@@ -31,6 +31,23 @@ An Italian spyware vendor named Robco SpA placed the UltraMob spyware on the App
 
 [The Hacker News](https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html)
 
+### 🟠 Mixpanel Discloses Security Breach Impacting Customers
+`exploited`
+
+Analytics platform Mixpanel disclosed a security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems.
+
+**Do:** Review Mixpanel integration security and monitor for unauthorized access.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/)
+
+### 🟠 GL.iNet Used Reverse Shells on Customer Routers During Breach Response
+
+Router vendor GL.iNet confirmed it initiated reverse-shell connections to customer routers during the response to a November security breach.
+
+**Do:** Review router access logs and network connections associated with GL.iNet devices.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/)
+
 ## 2026-12-04
 
 ### 🔴 CISA KEV: Microsoft Azure API and Ping Identity PingIDM Flaws
@@ -903,13 +920,4 @@ College Board confirmed a data breach impacting account registration and financi
 **Do:** Monitor accounts for suspicious activity and review access controls for registration systems.
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/) · [The Record](https://therecord.media/cyberattack-college-board-ai) · [SecurityWeek](https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/)
-
-### 🟠 TRENDnet TEW-751DR UPnP gena.php OS Command Injection
-`CVE-2026-138005 · CVSS 10.0 · EPSS 0.03`
-
-TRENDnet TEW-751DR version 1.03B01 contains an OS command injection vulnerability in the UPnP Event Handler via the uri argument in gena.php. The exploit is publicly available.
-
-**Do:** Disconnect affected TRENDnet routers from the network or apply vendor patches if available.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138005)
 
