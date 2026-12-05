@@ -2,6 +2,26 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-05
+
+### 🟠 G.SKILL Official Website Compromised to Distribute Backdoor
+`exploited`
+
+The official G.SKILL website was hacked, and threat actors modified software download links to distribute malware acting as a backdoor on Windows devices.
+
+**Do:** Avoid downloading software from the G.SKILL website until the compromise is resolved and files are verified.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)
+
+### 🟠 Algernon Authorization Bypass on Case-Insensitive Filesystems
+`CVE-2026-68548 · CVSS 9.4 · EPSS 0.01`
+
+Algernon web server contains an authorization bypass vulnerability (CVE-2026-68548) due to case-sensitive prefix checks when serving files on case-insensitive filesystems like Windows NTFS or macOS APFS, allowing unauthenticated access to protected paths.
+
+**Do:** Upgrade Algernon to a patched version or deploy behind a case-normalizing reverse proxy.
+
+[GitHub Advisory](https://github.com/advisories/GHSA-vm84-8c4p-64hx)
+
 ## 2026-12-04
 
 ### 🔴 CISA KEV: Microsoft Azure API and Ping Identity PingIDM Flaws
@@ -883,51 +903,4 @@ TRENDnet TEW-751DR version 1.03B01 contains an OS command injection vulnerabilit
 **Do:** Disconnect affected TRENDnet routers from the network or apply vendor patches if available.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138005)
-
-## 2026-11-27
-
-### 🟠 pCloud Pass Confirms Password Manager Cyberattack
-`exploited`
-
-The pCloud Pass password manager suffered a cyberattack where unknown devices connected to user accounts despite 2FA being enabled.
-
-**Do:** Review account access logs, rotate master passwords, and monitor accounts for unauthorized activity.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/) · [The Hacker News](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html) · [SecurityWeek](https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/)
-
-### 🟠 US Air Force Cloud One Platform Reported Breached
-`exploited`
-
-Hackers have reportedly breached the US Air Force's Cloud One computing platform amid a wave of recent federal agency cyberattacks.
-
-**Do:** Review federal threat intelligence and harden cloud infrastructure access controls.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/) · [SecurityWeek](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/)
-
-### 🟠 ToolJet Release Workflow Command Injection Vulnerability
-`CVE-2026-137964 · CVSS 9.8`
-
-ToolJet before 3.21.96-LTS contains a command injection vulnerability in its GitHub Actions release workflow via pull request titles, allowing unauthorized merges into enterprise repositories. A fix is available.
-
-**Do:** Upgrade ToolJet to 3.21.96-LTS or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137964)
-
-### 🟠 Boston Scientific Data Breach Exposes Personal and Medical Info
-`exploited`
-
-Medical technology company Boston Scientific is sending breach notices to individuals affected by a cyberattack.
-
-**Do:** Monitor affected individuals for identity theft and watch for official guidance.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/) · [SecurityWeek](https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/)
-
-### 🟠 Japan Education Ministry Procurement System Breached
-`exploited`
-
-Japan's education ministry disclosed a cyberattack on its government procurement system, potentially exposing business information and email addresses.
-
-**Do:** Audit procurement system access logs and monitor for compromised credentials.
-
-[The Record](https://therecord.media/japan-education-ministry-cyberattack)
 
