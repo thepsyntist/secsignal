@@ -22,6 +22,15 @@ Algernon web server contains an authorization bypass vulnerability (CVE-2026-685
 
 [GitHub Advisory](https://github.com/advisories/GHSA-vm84-8c4p-64hx)
 
+### 🟠 UltraMob iOS Spyware Discovered on Apple App Store
+`exploited`
+
+An Italian spyware vendor named Robco SpA placed the UltraMob spyware on the Apple App Store under the name MySupport, evading detection for six months.
+
+**Do:** Audit iOS devices for unauthorized or suspicious support applications.
+
+[The Hacker News](https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html)
+
 ## 2026-12-04
 
 ### 🔴 CISA KEV: Microsoft Azure API and Ping Identity PingIDM Flaws
@@ -31,16 +40,16 @@ CISA added CVE-2026-139934 in Microsoft Azure API Management and CVE-2026-80325,
 
 **Do:** Apply vendor mitigations and updates for Azure API Management and PingIDM per BOD 26-04.
 
-[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-139934) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-80325) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-80326)
+[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-139934) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-80325) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-80326) · [The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
 
 ### 🔴 Veeam Patched Flaws Under Active Exploitation
-`exploited`
+`CVE-2026-58072 · exploited`
 
 Critical Veeam vulnerabilities patched in August are now being actively exploited in the wild, according to the Canadian Centre for Cyber Security.
 
 **Do:** Ensure all Veeam installations are fully patched and audit systems for indicators of compromise.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/) · [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)
 
 ### 🟠 OpenEMR Healthcare Software Flaws Exploited in the Wild
 `exploited`
