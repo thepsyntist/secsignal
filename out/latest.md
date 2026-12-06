@@ -13,6 +13,33 @@ BerriAI LiteLLM Enterprise-licensed proxies contain an unauthenticated file read
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145672)
 
+### 🟠 Principal Financial Group Takes Systems Offline Following Cyberattack
+`exploited`
+
+Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing customer service disruptions.
+
+**Do:** Monitor internal services integrated with Principal Financial Group for outages.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/)
+
+### 🟠 NebulaGraph Missing Authentication Vulnerability CVE-2026-145810
+`CVE-2026-145810 · CVSS 9.8`
+
+NebulaGraph through 3.8.0 contains a missing authentication flaw in the metad Thrift MetaService, allowing unauthenticated attackers to invoke user and role management RPCs, list password hashes, and create accounts with GOD roles.
+
+**Do:** Restrict network access to the NebulaGraph metad port and check for vendor patches.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145810)
+
+### 🟠 Memphis Hardcoded Default Root Password Flaw CVE-2026-145825
+`CVE-2026-145825 · CVSS 9.8`
+
+Memphis through 1.4.4 contains a hardcoded default root password vulnerability when ROOT_PASSWORD is unset, allowing unauthenticated attackers to gain administrative access via the management API.
+
+**Do:** Ensure ROOT_PASSWORD is explicitly set and restrict management API access.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145825)
+
 ### 🟠 pnpm Path Traversal Vulnerability CVE-2026-145650
 `CVE-2026-145650 · CVSS 10.0`
 
@@ -30,6 +57,24 @@ Obot 0.21.1 through 0.28.1 contains an authorization bypass allowing authenticat
 **Do:** Upgrade Obot to version 0.28.2 or later.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145654)
+
+### 🟠 Liberty Mutual Investigates Data Breach via Third-Party Vendor
+`exploited`
+
+Liberty Mutual is investigating a data breach after an extortion group began emailing customers claiming to have stolen personal information through a third-party vendor.
+
+**Do:** Monitor vendor risk and watch for communications regarding impacted data.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/)
+
+### 🟠 Monash IVF Discloses Data Breach Impacting Patient Information
+`exploited`
+
+Australian healthcare company Monash IVF Group announced that hackers breached its network and stole health and fertility treatment data belonging to patients.
+
+**Do:** Review patient data security and monitor for data leaks.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/)
 
 ### 🟠 ARTEX IP Pinning Bypass Vulnerability CVE-2026-145659
 `CVE-2026-145659 · CVSS 9.8`
@@ -882,60 +927,4 @@ Umami through 3.5.0 contains an SQL injection vulnerability in the Reports API o
 **Do:** Upgrade Umami beyond version 3.5.0.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138445)
-
-## 2026-11-29
-
-### 🟠 D-Link R95 SetQoSHostInfo OS Command Injection CVE-2026-138225
-`CVE-2026-138225 · CVSS 10.0 · exploited`
-
-D-Link R95 version 1.04B04Beta contains an OS command injection vulnerability in the SetQoSHostInfo function of /bin/ssi via the Hostname argument. An exploit has been published.
-
-**Do:** Upgrade or apply patches for D-Link R95 when available, and restrict access to the web interface.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138225)
-
-### 🟠 D-Link R95 SetSecureDNSSettings OS Command Injection CVE-2026-138226
-`CVE-2026-138226 · CVSS 10.0 · exploited`
-
-D-Link R95 version 1.04B04Beta contains an OS command injection vulnerability in the SetSecureDNSSettings function via the URI argument. An exploit is publicly available.
-
-**Do:** Upgrade or apply patches for D-Link R95 when available, and restrict access to the web interface.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138226)
-
-### 🟠 D-Link R95 SetTimeSettings OS Command Injection CVE-2026-138227
-`CVE-2026-138227 · CVSS 10.0 · exploited`
-
-D-Link R95 version 1.04B04Beta contains an OS command injection vulnerability in the SetTimeSettings function via the TZLocation argument. An exploit has been made public.
-
-**Do:** Upgrade or apply patches for D-Link R95 when available, and restrict access to the web interface.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138227)
-
-### 🟠 D-Link DIR-X1860Z routerd Buffer Overflow CVE-2026-138278
-`CVE-2026-138278 · CVSS 10.0 · exploited`
-
-D-Link DIR-X1860Z version 1.0.7.260821.161908 contains a stack-based buffer overflow in the hexString2bin function of liblubus.so via key_index. An exploit has been published.
-
-**Do:** Upgrade D-Link DIR-X1860Z firmware or restrict remote administrative access.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138278)
-
-### 🟠 D-Link DIR-X1860Z telnet CGI OS Command Injection CVE-2026-138279
-`CVE-2026-138279 · CVSS 10.0 · exploited`
-
-D-Link DIR-X1860Z version 1.0.7.260821.161908 contains an OS command injection vulnerability in /www/cgi-bin/telnet via the x argument. An exploit has been disclosed.
-
-**Do:** Upgrade D-Link DIR-X1860Z firmware or restrict remote administrative access.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138279)
-
-### 🟠 New Balance Japan Suffers Breach Exposing 3.7 Million Records
-`exploited`
-
-New Balance Japan disclosed a third-party data breach exposing 3.74 million customer records from its online store.
-
-**Do:** Review third-party integrations and monitor impacted systems for unauthorized activity.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/)
 

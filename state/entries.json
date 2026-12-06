@@ -1,5 +1,124 @@
 [
  {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Principal Financial Group Takes Systems Offline Following Cyberattack",
+  "tldr": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing customer service disruptions.",
+  "action": "Monitor internal services integrated with Principal Financial Group for outages.",
+  "category": "outage",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
+   }
+  ],
+  "first_seen": "2026-12-06T21:56:27+00:00",
+  "updated": "2026-12-06T21:56:27+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-145810",
+  "tier": "watch",
+  "score": 67,
+  "headline": "NebulaGraph Missing Authentication Vulnerability CVE-2026-145810",
+  "tldr": "NebulaGraph through 3.8.0 contains a missing authentication flaw in the metad Thrift MetaService, allowing unauthenticated attackers to invoke user and role management RPCs, list password hashes, and create accounts with GOD roles.",
+  "action": "Restrict network access to the NebulaGraph metad port and check for vendor patches.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-145810"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145810"
+   }
+  ],
+  "first_seen": "2026-12-06T21:56:27+00:00",
+  "updated": "2026-12-06T21:56:27+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-145825",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Memphis Hardcoded Default Root Password Flaw CVE-2026-145825",
+  "tldr": "Memphis through 1.4.4 contains a hardcoded default root password vulnerability when ROOT_PASSWORD is unset, allowing unauthenticated attackers to gain administrative access via the management API.",
+  "action": "Ensure ROOT_PASSWORD is explicitly set and restrict management API access.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-145825"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145825"
+   }
+  ],
+  "first_seen": "2026-12-06T21:56:27+00:00",
+  "updated": "2026-12-06T21:56:27+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Liberty Mutual Investigates Data Breach via Third-Party Vendor",
+  "tldr": "Liberty Mutual is investigating a data breach after an extortion group began emailing customers claiming to have stolen personal information through a third-party vendor.",
+  "action": "Monitor vendor risk and watch for communications regarding impacted data.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+   }
+  ],
+  "first_seen": "2026-12-06T21:56:27+00:00",
+  "updated": "2026-12-06T21:56:27+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Monash IVF Discloses Data Breach Impacting Patient Information",
+  "tldr": "Australian healthcare company Monash IVF Group announced that hackers breached its network and stole health and fertility treatment data belonging to patients.",
+  "action": "Review patient data security and monitor for data leaks.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
+   }
+  ],
+  "first_seen": "2026-12-06T21:56:27+00:00",
+  "updated": "2026-12-06T21:56:27+00:00"
+ },
+ {
   "key": "nvd:CVE-2026-145672",
   "tier": "act",
   "score": 75,
@@ -15536,286 +15655,6 @@
   "updated": "2026-11-09T09:54:45+00:00"
  },
  {
-  "key": "ghsa:GHSA-47w9-6r3f-938g",
-  "tier": "act",
-  "score": 72,
-  "headline": "Canonical LXD Restricted Project Bypass RCE Flaw",
-  "tldr": "Canonical LXD contains a vulnerability where instance snapshots ignore lowlevel restriction settings, leading to arbitrary command execution via raw hooks.",
-  "action": "Upgrade LXD to the latest patched version.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": 9.9,
-  "epss": null,
-  "watch": "github",
-  "links": [
-   {
-    "source": "GitHub Advisory",
-    "url": "https://github.com/advisories/GHSA-47w9-6r3f-938g"
-   }
-  ],
-  "first_seen": "2026-11-06T21:35:27+00:00",
-  "updated": "2026-11-06T21:35:27+00:00"
- },
- {
-  "key": "ghsa:GHSA-pjff-c2wc-f6jm",
-  "tier": "act",
-  "score": 72,
-  "headline": "Canonical LXD Arbitrary File Write via Image Hash",
-  "tldr": "An arbitrary file write exists in the LXD client when a malicious image server returns a crafted image hash header, leading to potential root RCE.",
-  "action": "Upgrade LXD to the latest patched version.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": 9.9,
-  "epss": null,
-  "watch": "github",
-  "links": [
-   {
-    "source": "GitHub Advisory",
-    "url": "https://github.com/advisories/GHSA-pjff-c2wc-f6jm"
-   }
-  ],
-  "first_seen": "2026-11-06T21:35:27+00:00",
-  "updated": "2026-11-06T21:35:27+00:00"
- },
- {
-  "key": "ghsa:GHSA-fmc8-p6q7-75cc",
-  "tier": "act",
-  "score": 72,
-  "headline": "Canonical LXD Backup Compression Argument Injection Flaw",
-  "tldr": "Improper validation of user-provided backup compression algorithms in LXD leads to argument injection, arbitrary file write, and potential RCE.",
-  "action": "Upgrade LXD to the latest patched version.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": 9.9,
-  "epss": null,
-  "watch": "github",
-  "links": [
-   {
-    "source": "GitHub Advisory",
-    "url": "https://github.com/advisories/GHSA-fmc8-p6q7-75cc"
-   }
-  ],
-  "first_seen": "2026-11-06T21:35:27+00:00",
-  "updated": "2026-11-06T21:35:27+00:00"
- },
- {
-  "key": "ghsa:GHSA-vghh-5rfx-xhq8",
-  "tier": "act",
-  "score": 72,
-  "headline": "Canonical LXD Host File Read/Write via Rootfs Symlink",
-  "tldr": "A specially crafted image can exploit symlink handling in LXD to read or write arbitrary files on the host system.",
-  "action": "Upgrade LXD to the latest patched version.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": 9.9,
-  "epss": null,
-  "watch": "github",
-  "links": [
-   {
-    "source": "GitHub Advisory",
-    "url": "https://github.com/advisories/GHSA-vghh-5rfx-xhq8"
-   }
-  ],
-  "first_seen": "2026-11-06T21:35:27+00:00",
-  "updated": "2026-11-06T21:35:27+00:00"
- },
- {
-  "key": "ghsa:GHSA-jpf8-86f3-wp38",
-  "tier": "act",
-  "score": 72,
-  "headline": "Canonical LXD Host File Read/Write via Templates Symlink",
-  "tldr": "Container image extraction in LXD fails to reject top-level templates symlinks, allowing arbitrary file read and write on the host.",
-  "action": "Upgrade LXD to the latest patched version.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": 9.9,
-  "epss": null,
-  "watch": "github",
-  "links": [
-   {
-    "source": "GitHub Advisory",
-    "url": "https://github.com/advisories/GHSA-jpf8-86f3-wp38"
-   }
-  ],
-  "first_seen": "2026-11-06T21:35:27+00:00",
-  "updated": "2026-11-06T21:35:27+00:00"
- },
- {
-  "key": "ghsa:GHSA-9j25-mm2h-2f76",
-  "tier": "act",
-  "score": 72,
-  "headline": "Canonical LXD Arbitrary File Write via Exec-Output Symlink",
-  "tldr": "Improper handling of the exec-output parameter in LXD endpoints allows writing stdout/stderr files to arbitrary locations, leading to RCE.",
-  "action": "Upgrade LXD to the latest patched version.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": 9.9,
-  "epss": null,
-  "watch": "github",
-  "links": [
-   {
-    "source": "GitHub Advisory",
-    "url": "https://github.com/advisories/GHSA-9j25-mm2h-2f76"
-   }
-  ],
-  "first_seen": "2026-11-06T21:35:27+00:00",
-  "updated": "2026-11-06T21:35:27+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/qnap-says-hackers-breaching-nas-devices-in-plex2shell-attacks",
-  "tier": "watch",
-  "score": 69,
-  "headline": "QNAP NAS Devices Targeted in Plex2Shell Attacks",
-  "tldr": "Hackers are actively exploiting vulnerabilities via Plex Media Server on QNAP NAS devices in Plex2Shell attack chains.",
-  "action": "Update Plex Media Server to the latest version via the QNAP App Center.",
-  "category": "exploitation",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/qnap-says-hackers-breaching-nas-devices-in-plex2shell-attacks/"
-   }
-  ],
-  "first_seen": "2026-11-06T21:35:27+00:00",
-  "updated": "2026-11-06T21:35:27+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/fake-security-tools-on-github-push-backdoors-and-infostealers",
-  "tier": "watch",
-  "score": 66,
-  "headline": "Fake Security Tools on GitHub Deliver Backdoors and Infostealers",
-  "tldr": "Cybersecurity professionals are being targeted by malicious GitHub repositories posing as security tools that deploy backdoors and infostealers.",
-  "action": "Audit third-party security repositories and check endpoints for unauthorized infostealers.",
-  "category": "supply_chain",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "github",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/fake-security-tools-on-github-push-backdoors-and-infostealers/"
-   }
-  ],
-  "first_seen": "2026-11-06T21:35:27+00:00",
-  "updated": "2026-11-06T21:35:27+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/installing-fix-for-exploited-wordpress.html",
-  "tier": "watch",
-  "score": 53,
-  "headline": "WordPress Flaw Update Vulnerability During Installation",
-  "tldr": "Some WordPress sites remain vulnerable to code execution while installing updates for an actively exploited flaw because files are unpacked using unpatched code.",
-  "action": "Temporarily block web access to vulnerable installation files during update procedures.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/installing-fix-for-exploited-wordpress.html"
-   }
-  ],
-  "first_seen": "2026-11-06T21:35:27+00:00",
-  "updated": "2026-11-06T21:35:27+00:00"
- },
- {
-  "key": "nvd:CVE-2026-123488",
-  "tier": "watch",
-  "score": 67,
-  "headline": "Craft CMS Unauthenticated SQL Injection Vulnerability",
-  "tldr": "Craft CMS versions 4.0.0 through 4.18.8 and 5.0.0 through 5.11.1 contain an unauthenticated SQL injection vulnerability in the element search endpoint, allowing remote attackers to read and write the database and gain administrator access.",
-  "action": "Upgrade Craft CMS to version 4.18.9 or 5.11.2 and above.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-123488"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123488"
-   }
-  ],
-  "first_seen": "2026-11-06T15:59:26+00:00",
-  "updated": "2026-11-06T15:59:26+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/d-link-warns-of-multiple-zero-days-in-dgs-3130-series-switches",
-  "tier": "watch",
-  "score": 61,
-  "headline": "D-Link Warns of Zero-Day Vulnerabilities in DGS-3130 Series Switches",
-  "tldr": "D-Link shared mitigation measures for unpatched security flaws affecting DGS-3130 series managed Gigabit stackable switches.",
-  "action": "Apply vendor mitigations for D-Link DGS-3130 series switches.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/d-link-warns-of-multiple-zero-days-in-dgs-3130-series-switches/"
-   }
-  ],
-  "first_seen": "2026-11-06T15:59:26+00:00",
-  "updated": "2026-11-06T15:59:26+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/microsoft-paint-rce-fix-now-available.html",
-  "tier": "watch",
-  "score": 56,
-  "headline": "Microsoft Paint Remote Code Execution Flaw Fixed in Microsoft Store",
-  "tldr": "An out-of-bounds read RCE vulnerability in Microsoft Paint (CVE-2026-83844) can be fixed by updating to build 11.2609.401.0 via the Microsoft Store.",
-  "action": "Update Microsoft Paint via the Microsoft Store to build 11.2609.401.0 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-83844"
-  ],
-  "cvss": null,
-  "epss": 0.00734,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/microsoft-paint-rce-fix-now-available.html"
-   }
-  ],
-  "first_seen": "2026-11-06T15:59:26+00:00",
-  "updated": "2026-11-06T15:59:26+00:00"
- },
- {
   "key": "rss:https://arstechnica.com/security/2026/11/vulnerability-allows-attackers-to-log-into-some-linux-devices-sans-password",
   "tier": "act",
   "score": 82,
@@ -15863,175 +15702,5 @@
   ],
   "first_seen": "2026-11-05T23:42:31+00:00",
   "updated": "2026-11-09T20:50:26+00:00"
- },
- {
-  "key": "rss:https://therecord.media/cyberattacks-refrigeration-cisa-fbi",
-  "tier": "act",
-  "score": 74,
-  "headline": "US Agencies Warn of Global Cyber Activity Targeting Industrial Refrigeration",
-  "tldr": "CISA, FBI, HHS, USDA, and DoT issued an advisory regarding malicious cyber activity targeting industrial refrigeration and cold chain monitoring systems globally.",
-  "action": "Harden industrial refrigeration and cold chain monitoring systems against unauthorized access.",
-  "category": "advisory",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "CISA Advisories",
-    "url": "https://www.cisa.gov/resources-tools/resources/us-government-partners-urge-hardening-industrial-refrigeration-and-cold-chain-monitoring-systems"
-   },
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/cyberattacks-refrigeration-cisa-fbi"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/fbi-cisa-warn-of-cyberattacks-targeting-refrigeration-systems/"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/us-agencies-urge-organizations-to-harden-refrigeration-controllers/"
-   }
-  ],
-  "first_seen": "2026-11-05T23:42:31+00:00",
-  "updated": "2026-11-06T15:59:26+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/hackers-backdoor-linux-servers-using-trojanized-cwp-web-server",
-  "tier": "watch",
-  "score": 48,
-  "headline": "Hackers backdoor Linux servers using trojanized CWP web server",
-  "tldr": "A new Linux malware called CWPdoor is being distributed through a trojanized version of cwpsrv, the web server behind the Control Web Panel (CWP) management interface. [...]",
-  "action": "",
-  "category": "",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-backdoor-linux-servers-using-trojanized-cwp-web-server/"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/hackers-hide-linux-backdoor-in-control.html"
-   }
-  ],
-  "first_seen": "2026-11-05T18:05:40+00:00",
-  "updated": "2026-11-06T15:59:26+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/digicert-data-breach-exposes-customer-information-identity-documents",
-  "tier": "watch",
-  "score": 48,
-  "headline": "DigiCert data breach exposes customer information, identity documents",
-  "tldr": "DigiCert warns it suffered a data breach after a server migration mistakenly exposed an internal business system to the internet, allowing unauthorized access to customer information and identity documents. [...]",
-  "action": "",
-  "category": "",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/digicert-data-breach-exposes-customer-information-identity-documents/"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/digicert-data-breach-impacts-business-customer-information/"
-   },
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/digicert-certificate-authority-reports-data-breach"
-   }
-  ],
-  "first_seen": "2026-11-05T18:05:40+00:00",
-  "updated": "2026-11-06T21:35:27+00:00"
- },
- {
-  "key": "rss:https://therecord.media/chainalysis-all-users-hit-by-agentic-cyberattack",
-  "tier": "watch",
-  "score": 48,
-  "headline": "Chainalysis warns all users hit in cyber breach involving ‘agentic’ techniques",
-  "tldr": "Chainalysis, the blockchain analytics company, said Wednesday night that some information belonging to all its users — which its website says include those in the law enforcement and national security sectors — had been exposed in a cyberattack.",
-  "action": "",
-  "category": "",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/chainalysis-all-users-hit-by-agentic-cyberattack"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/chainalysis-breach-exposes-all-users.html"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/chainalysis-says-breach-exposed-credentials-for-all-customers/"
-   },
-   {
-    "source": "Ars Technica",
-    "url": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/"
-   }
-  ],
-  "first_seen": "2026-11-05T18:05:40+00:00",
-  "updated": "2026-11-06T21:35:27+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/barracuda-warns-of-critical-flaws-allowing-root-access-to-devices",
-  "tier": "watch",
-  "score": 64,
-  "headline": "Barracuda Warns of Critical Root Command Injection Vulnerabilities",
-  "tldr": "Barracuda Networks warned customers to patch two vulnerabilities that allow attackers to run commands with root privileges on affected devices.",
-  "action": "Apply the latest security patches provided by Barracuda immediately.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-111560",
-   "CVE-2026-116606"
-  ],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/barracuda-warns-of-critical-flaws-allowing-root-access-to-devices/"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/barracuda-flaws-could-be-chained-to.html"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/barracuda-email-security-gateway-authentication-bypass-opens-path-to-root/"
-   },
-   {
-    "source": "watchTowr Labs",
-    "url": "https://labs.watchtowr.com/barracuda-networks-is-your-new-best-friend-barracuda-email-security-gateway-pre-auth-remote-root-rce-cve-2026-116606-cve-2026-111560/"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/experts-demonstrate-barracuda-email.html"
-   }
-  ],
-  "first_seen": "2026-11-03T16:19:32+00:00",
-  "updated": "2026-11-06T15:59:26+00:00"
  }
 ]
