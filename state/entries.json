@@ -1,5 +1,105 @@
 [
  {
+  "key": "nvd:CVE-2026-145672",
+  "tier": "act",
+  "score": 75,
+  "headline": "BerriAI LiteLLM Unauthenticated File Read CVE-2026-145672",
+  "tldr": "BerriAI LiteLLM Enterprise-licensed proxies contain an unauthenticated file read vulnerability allowing remote attackers to exfiltrate sensitive environment variables and gain full admin access.",
+  "action": "Upgrade BerriAI LiteLLM to patched versions 1.103.10, 1.104.8, 1.105.6, 1.106.5, or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-145672"
+  ],
+  "cvss": 10.0,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672"
+   }
+  ],
+  "first_seen": "2026-12-06T03:18:40+00:00",
+  "updated": "2026-12-06T03:18:40+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-145650",
+  "tier": "watch",
+  "score": 67,
+  "headline": "pnpm Path Traversal Vulnerability CVE-2026-145650",
+  "tldr": "pnpm 12.0.0 through 12.10.0 contains a path traversal vulnerability via crafted manifest versions, allowing malicious dependencies to overwrite files such as git hooks when enable-global-virtual-store is enabled.",
+  "action": "Upgrade pnpm to version 12.10.0 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-145650"
+  ],
+  "cvss": 10.0,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650"
+   }
+  ],
+  "first_seen": "2026-12-06T03:18:40+00:00",
+  "updated": "2026-12-06T03:18:40+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-145654",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Obot Authorization Bypass Vulnerability CVE-2026-145654",
+  "tldr": "Obot 0.21.1 through 0.28.1 contains an authorization bypass allowing authenticated users to skip MCP server access checks by renaming themselves to anonymous.",
+  "action": "Upgrade Obot to version 0.28.2 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-145654"
+  ],
+  "cvss": 9.6,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654"
+   }
+  ],
+  "first_seen": "2026-12-06T03:18:40+00:00",
+  "updated": "2026-12-06T03:18:40+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-145659",
+  "tier": "watch",
+  "score": 51,
+  "headline": "ARTEX IP Pinning Bypass Vulnerability CVE-2026-145659",
+  "tldr": "ARTEX 0.6.0 through 0.6.x contains an IP pinning bypass vulnerability allowing proxy-routed requests to skip approved-address checks.",
+  "action": "Upgrade ARTEX to version 0.7.0 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-145659"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145659"
+   }
+  ],
+  "first_seen": "2026-12-06T03:18:40+00:00",
+  "updated": "2026-12-06T03:18:40+00:00"
+ },
+ {
   "key": "rss:https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers",
   "tier": "watch",
   "score": 53,
@@ -15800,77 +15900,6 @@
   "updated": "2026-11-06T15:59:26+00:00"
  },
  {
-  "key": "nvd:CVE-2026-119757",
-  "tier": "watch",
-  "score": 67,
-  "headline": "BTCPay Server Information Disclosure Exposes LND Macaroon Credentials",
-  "tldr": "BTCPay Server before 2.4.2 contains an information disclosure vulnerability allowing unauthenticated remote attackers to retrieve LND node .macaroon files and gain full control of funds.",
-  "action": "Upgrade BTCPay Server to version 2.4.2 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-119757"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119757"
-   }
-  ],
-  "first_seen": "2026-11-05T23:42:31+00:00",
-  "updated": "2026-11-05T23:42:31+00:00"
- },
- {
-  "key": "rss:https://therecord.media/queens-library-ransomware-causes-disruptions",
-  "tier": "watch",
-  "score": 61,
-  "headline": "Queens Public Library Suffers Ransomware Attack Disrupting Services",
-  "tldr": "A ransomware attack disrupted Wi-Fi and on-site computers across the Queens Public Library system's 66 branches.",
-  "action": "",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/queens-library-ransomware-causes-disruptions"
-   }
-  ],
-  "first_seen": "2026-11-05T23:42:31+00:00",
-  "updated": "2026-11-05T23:42:31+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/researchers-bypass-chatgpt-lockdown.html",
-  "tier": "watch",
-  "score": 48,
-  "headline": "OpenAI ChatGPT Lockdown Mode Bypass Vulnerability",
-  "tldr": "A patched vulnerability in OpenAI ChatGPT allowed attackers to bypass Lockdown Mode protections and exfiltrate chat data without user interaction.",
-  "action": "Ensure ChatGPT instances are updated to the latest patched version.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/researchers-bypass-chatgpt-lockdown.html"
-   }
-  ],
-  "first_seen": "2026-11-05T23:42:31+00:00",
-  "updated": "2026-11-05T23:42:31+00:00"
- },
- {
   "key": "rss:https://www.bleepingcomputer.com/news/security/hackers-backdoor-linux-servers-using-trojanized-cwp-web-server",
   "tier": "watch",
   "score": 48,
@@ -15962,39 +15991,6 @@
   ],
   "first_seen": "2026-11-05T18:05:40+00:00",
   "updated": "2026-11-06T21:35:27+00:00"
- },
- {
-  "key": "kev:CVE-2024-27834",
-  "tier": "act",
-  "score": 87,
-  "headline": "Apple Multiple Products Authentication Flaw Added to KEV",
-  "tldr": "Apple iOS, iPadOS, macOS, Safari, tvOS and watchOS contain an improper authentication vulnerability (CVE-2024-27834) allowing pointer authentication bypass. The flaw is actively tracked in CISA's KEV.",
-  "action": "Apply mitigations or updates in accordance with vendor instructions.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2024-27834"
-  ],
-  "cvss": null,
-  "epss": 0.00598,
-  "watch": "",
-  "links": [
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-27834"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-patched-apple-flaw-to.html"
-   },
-   {
-    "source": "CISA Advisories",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/04/cisa-adds-one-known-exploited-vulnerability-catalog"
-   }
-  ],
-  "first_seen": "2026-11-05T00:55:54+00:00",
-  "updated": "2026-11-05T23:42:31+00:00"
  },
  {
   "key": "rss:https://www.bleepingcomputer.com/news/security/barracuda-warns-of-critical-flaws-allowing-root-access-to-devices",

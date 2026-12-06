@@ -2,6 +2,44 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-06
+
+### 🔴 BerriAI LiteLLM Unauthenticated File Read CVE-2026-145672
+`CVE-2026-145672 · CVSS 10.0`
+
+BerriAI LiteLLM Enterprise-licensed proxies contain an unauthenticated file read vulnerability allowing remote attackers to exfiltrate sensitive environment variables and gain full admin access.
+
+**Do:** Upgrade BerriAI LiteLLM to patched versions 1.103.10, 1.104.8, 1.105.6, 1.106.5, or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145672)
+
+### 🟠 pnpm Path Traversal Vulnerability CVE-2026-145650
+`CVE-2026-145650 · CVSS 10.0`
+
+pnpm 12.0.0 through 12.10.0 contains a path traversal vulnerability via crafted manifest versions, allowing malicious dependencies to overwrite files such as git hooks when enable-global-virtual-store is enabled.
+
+**Do:** Upgrade pnpm to version 12.10.0 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145650)
+
+### 🟠 Obot Authorization Bypass Vulnerability CVE-2026-145654
+`CVE-2026-145654 · CVSS 9.6`
+
+Obot 0.21.1 through 0.28.1 contains an authorization bypass allowing authenticated users to skip MCP server access checks by renaming themselves to anonymous.
+
+**Do:** Upgrade Obot to version 0.28.2 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145654)
+
+### 🟠 ARTEX IP Pinning Bypass Vulnerability CVE-2026-145659
+`CVE-2026-145659 · CVSS 9.8`
+
+ARTEX 0.6.0 through 0.6.x contains an IP pinning bypass vulnerability allowing proxy-routed requests to skip approved-address checks.
+
+**Do:** Upgrade ARTEX to version 0.7.0 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145659)
+
 ## 2026-12-05
 
 ### 🟠 G.SKILL Official Website Compromised to Distribute Backdoor
@@ -909,15 +947,4 @@ New Balance Japan disclosed a third-party data breach exposing 3.74 million cust
 **Do:** Review third-party integrations and monitor impacted systems for unauthorized activity.
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/)
-
-## 2026-11-28
-
-### 🟠 College Board Confirms Data Breach Affecting Account Systems
-`exploited`
-
-College Board confirmed a data breach impacting account registration and financial aid application systems following student reports of unexpected password changes.
-
-**Do:** Monitor accounts for suspicious activity and review access controls for registration systems.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/) · [The Record](https://therecord.media/cyberattack-college-board-ai) · [SecurityWeek](https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/)
 
