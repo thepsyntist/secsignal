@@ -2,6 +2,60 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-07
+
+### 🔴 Microsoft Warns of Exchange Server Zero-Day Exploited in XSS Attacks
+`exploited`
+
+Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting attacks targeting Outlook Web Access users.
+
+**Do:** Apply Microsoft's recommended mitigations for Exchange Server immediately.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/)
+
+### 🟠 TeamViewer Urges Patches for Max Severity RCE Vulnerability Chain
+`CVE-2026-125690`
+
+TeamViewer warned customers to immediately patch a critical vulnerability chain allowing remote code execution on unpatched systems.
+
+**Do:** Update TeamViewer across all supported platforms immediately.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/) · [The Hacker News](https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html)
+
+### 🟠 NRG Energy Discloses Customer Data Breach Following Cyberattack
+`exploited`
+
+Fortune 500 energy company NRG Energy disclosed a data breach after attackers stole customer personal information, with the LockBit ransomware group claiming the attack.
+
+**Do:** Monitor accounts for suspicious activity and follow guidance from NRG Energy or subsidiary Direct Energy.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/) · [SecurityWeek](https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/)
+
+### 🟠 LG Energy Solution Restarts Factories After Cyberattack Halts Production
+`exploited`
+
+South Korean battery maker LG Energy Solution is resuming production at factories worldwide following a cyberattack that halted manufacturing operations.
+
+[The Record](https://therecord.media/lg-energy-cyberattack-factories)
+
+### 🟠 Apache Discloses Unpatched CVSS 9.8 Submarine Authentication Flaw
+`CVE-2026-129817 · EPSS 0.02`
+
+Apache disclosed an unpatched CVSS 9.8 authorization bypass vulnerability in Submarine machine learning platform with no fix planned.
+
+**Do:** Restrict network access to Apache Submarine APIs.
+
+[The Hacker News](https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html)
+
+### 🟠 Patchwork APT Targets Government and Telecoms with BADNEWS Backdoor
+`exploited`
+
+The Patchwork threat group targeted 123 organizations across Pakistan, China, and Sri Lanka with spear-phishing campaigns using the BADNEWS backdoor.
+
+**Do:** Audit email gateways for spear-phishing indicators associated with Patchwork campaigns.
+
+[The Hacker News](https://thehackernews.com/2026/12/patchwork-hackers-target-123.html)
+
 ## 2026-12-06
 
 ### 🔴 BerriAI LiteLLM Unauthenticated File Read CVE-2026-145672
@@ -121,7 +175,7 @@ Analytics platform Mixpanel disclosed a security incident after threat actors ex
 
 **Do:** Review Mixpanel integration security and monitor for unauthorized access.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/) · [SecurityWeek](https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/)
 
 ### 🟠 GL.iNet Used Reverse Shells on Customer Routers During Breach Response
 
@@ -134,13 +188,13 @@ Router vendor GL.iNet confirmed it initiated reverse-shell connections to custom
 ## 2026-12-04
 
 ### 🔴 CISA KEV: Microsoft Azure API and Ping Identity PingIDM Flaws
-`CVE-2026-139934, CVE-2026-80325, CVE-2026-80326 · CVSS 9.9 · EPSS 0.01 · CISA KEV`
+`CVE-2026-139934, CVE-2026-145693, CVE-2026-80325, CVE-2026-80326 · CVSS 9.9 · EPSS 0.01 · CISA KEV`
 
 CISA added CVE-2026-139934 in Microsoft Azure API Management and CVE-2026-80325, CVE-2026-80326 in Ping Identity PingIDM to its KEV catalog due to active exploitation.
 
 **Do:** Apply vendor mitigations and updates for Azure API Management and PingIDM per BOD 26-04.
 
-[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-139934) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-80325) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-80326) · [The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
+[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-139934) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-80325) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-80326) · [The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html) · [The Hacker News](https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html) · [SecurityWeek](https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/) · [SecurityWeek](https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/) · [SecurityWeek](https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/)
 
 ### 🔴 Veeam Patched Flaws Under Active Exploitation
 `CVE-2026-58072 · exploited`
@@ -214,7 +268,7 @@ Zimbra Collaboration Suite contains multiple vulnerabilities, including one allo
 
 DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach systems and steal customer information.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/) · [SecurityWeek](https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/) · [The Record](https://therecord.media/doordash-data-breach-used-ai-tools)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/) · [SecurityWeek](https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/) · [The Record](https://therecord.media/doordash-data-breach-used-ai-tools) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/)
 
 ### 🟠 PraisonAI Multiple Insecure Default Flaws CVE-2026-145055
 `CVE-2026-145055 · CVSS 9.8`
@@ -872,50 +926,4 @@ An HTML parser differential in NukeViet's input filter allows unauthenticated us
 **Do:** Update NukeViet CMS to the latest patched version.
 
 [GitHub Advisory](https://github.com/advisories/GHSA-662q-v5rm-78gm)
-
-## 2026-11-30
-
-### 🟠 RubyGems Metadata Regular Expression RCE Flaw
-
-RubyGems.org fixed a critical flaw allowing gem publishers to supply malicious regular expressions in metadata that, when combined with a memory corruption bug in Ruby's regexp compiler, could achieve remote code execution.
-
-**Do:** Update Ruby and monitor RubyGems publishing pipelines.
-
-[The Hacker News](https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html)
-
-### 🟠 easyDNS Data Breach Exposes Customer Info and AWS Keys
-`exploited`
-
-Canadian domain name registrar easyDNS suffered a breach of its AWS account, resulting in the theft of customer personal information and AWS keys.
-
-**Do:** Audit and rotate AWS keys exposed in the easyDNS breach.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/) · [The Hacker News](https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html) · [SecurityWeek](https://www.securityweek.com/easydns-data-breach-impacts-customer-information/)
-
-### 🟠 CODESYS Control Runtime System Out-of-Bounds Write RCE
-`CVE-2026-127148 · CVSS 9.8`
-
-An out-of-bounds write vulnerability in the CmpChannelMgr and CmpChannelMgrEmbedded components of CODESYS Control runtime system allows unauthenticated remote attackers to execute arbitrary code.
-
-**Do:** Apply available security updates from CODESYS for affected Control runtime systems.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127148)
-
-### 🟠 Erlang/OTP TLS Client Impersonation Vulnerability CVE-2026-124286
-`CVE-2026-124286 · EPSS 0.00`
-
-A critical vulnerability (CVE-2026-124286) in the Erlang/OTP TLS client implementation allows an attacker to impersonate TLS servers and intercept encrypted communications.
-
-**Do:** Upgrade Erlang/OTP to patched versions addressing CVE-2026-124286.
-
-[The Hacker News](https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html)
-
-### 🟠 Jagex RuneScape Discloses Security Breach
-`exploited`
-
-Video game developer Jagex disclosed that attackers breached its systems and stole player data, prompting password reset warnings.
-
-**Do:** Change passwords for RuneScape and Old School RuneScape accounts.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/)
 
