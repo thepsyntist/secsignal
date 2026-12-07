@@ -919,12 +919,3 @@ Video game developer Jagex disclosed that attackers breached its systems and sto
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/)
 
-### 🟠 Umami Reports API SQL Injection Vulnerability
-`CVE-2026-138445 · CVSS 9.9`
-
-Umami through 3.5.0 contains an SQL injection vulnerability in the Reports API object filters via the prefix field. Authenticated users or share token holders can exploit this to read or modify data.
-
-**Do:** Upgrade Umami beyond version 3.5.0.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138445)
-
