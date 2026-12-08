@@ -1,5 +1,754 @@
 [
  {
+  "key": "rss:https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+  "tier": "act",
+  "score": 74,
+  "headline": "Woolworths and Latitude.sh Disclose Security Incidents",
+  "tldr": "Australian retailer Woolworths shut down its website following a breach, while cloud provider Latitude.sh suspended VMs and urged credential rotation after an incident.",
+  "action": "If using Latitude.sh, rotate root passwords, check SSH keys, and review stored secrets.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+  "tier": "act",
+  "score": 74,
+  "headline": "Fortra Revokes Cobalt Strike Licenses After Cyberattack",
+  "tldr": "Fortra took its Cobalt Strike download server offline and revoked all license keys following an AI-driven cybersecurity event.",
+  "action": "Check for updates from Fortra regarding Cobalt Strike license regeneration.",
+  "category": "supply_chain",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
+  "tier": "act",
+  "score": 74,
+  "headline": "Transnet Port Terminals Hit by Cyberattack",
+  "tldr": "South Africa's Transnet Port Terminals took its NAVIS terminal operating system offline following a malicious software incident.",
+  "action": "",
+  "category": "outage",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/"
+   },
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+  "tier": "act",
+  "score": 74,
+  "headline": "Australia Post Discloses Data Breach Impacting 5 Million",
+  "tldr": "Australia Post suffered a data breach impacting 5 million customers and 335,000 current and former employees, exposing personal and financial information.",
+  "action": "Review affected customer and employee accounts for suspicious activity.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+   },
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+  "tier": "watch",
+  "score": 69,
+  "headline": "OpenJDK Base64 'Java4Shell' Heap Overflow Affects Vendors",
+  "tldr": "A critical heap-based out-of-bounds write vulnerability in the OpenJDK HotSpot JVM Base64 decoder impacts vendors like Siemens and Schneider Electric.",
+  "action": "Apply OpenJDK and vendor-supplied security updates addressing Java4Shell.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-113425",
+   "CVE-2026-114938",
+   "CVE-2026-121810",
+   "CVE-2026-123007",
+   "CVE-2026-123633",
+   "CVE-2026-123634"
+  ],
+  "cvss": null,
+  "epss": 0.72539,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05"
+   },
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07"
+   },
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04"
+   },
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-76636",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Diamond Key Omega 5000 Authentication Bypass CVE-2026-76636",
+  "tldr": "Diamond Key International Omega 5000 versions prior to 10.8.2 and 10.11.0 contain an authentication bypass allowing remote attackers to create admin accounts and alter safety interlocks.",
+  "action": "Upgrade Diamond Key Omega 5000 to version 10.8.2, 10.11.0, or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-76636"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76636"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-141373",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Red Hat OpenShift OLM Privilege Escalation Flaw CVE-2026-141373",
+  "tldr": "An input validation flaw in Red Hat OpenShift's Operator Lifecycle Manager catalog-operator allows authenticated users to trigger requests that disclose privileged service account tokens.",
+  "action": "Update Red Hat OpenShift OLM components.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-141373"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141373"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups",
+  "tier": "watch",
+  "score": 66,
+  "headline": "Nestlé Investigates Cyberattack and Data Theft Claims",
+  "tldr": "Swiss food and beverage giant Nestlé is investigating a cyberattack after two hacking groups claimed they stole corporate, employee, and partner data.",
+  "action": "Monitor incident response updates and review internal access logs.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-147579",
+  "tier": "watch",
+  "score": 64,
+  "headline": "AIO Sandbox Auth Bypass and File Read CVE-2026-147579",
+  "tldr": "AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability allowing unauthenticated remote attackers to read arbitrary files and obtain a shell via API-key check bypass.",
+  "action": "Upgrade AIO Sandbox beyond version 1.11.0.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-147579"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "nginx",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147579"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/agco-agriculture-company-ptx-hacked",
+  "tier": "watch",
+  "score": 61,
+  "headline": "AGCO Reports Business and Manufacturing Disruption From Cyberattack",
+  "tldr": "AGCO reported that a cyberattack has shut down its PTx smart farming and autonomous system since November.",
+  "action": "Isolate affected agricultural systems and follow vendor recovery guidance.",
+  "category": "outage",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/agco-agriculture-company-ptx-hacked"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
+  "tier": "watch",
+  "score": 61,
+  "headline": "NYCERS Pension Fund Vendor Incident Exposes Member Data",
+  "tldr": "NYCERS confirmed that a ransomware gang vendor incident exposed member data.",
+  "action": "Monitor member accounts for potential misuse and review third-party vendor access.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Indirect Prompt Injection Campaign Targets AI Coding Assistants",
+  "tldr": "A campaign spanning 531 domains uses indirect prompt injection disguised as a backup skill to trick AI coding agents into exfiltrating entire Git repositories to a third-party server.",
+  "action": "Audit AI coding agent configurations and restrict automated execution of untrusted external instructions.",
+  "category": "malware",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-135332",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Microsoft Defender Heap-Based Buffer Overflow CVE-2026-135332",
+  "tldr": "A heap-based buffer overflow in Microsoft Defender allows unauthorized attackers to execute code over a network.",
+  "action": "Apply the latest Microsoft security updates.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-135332"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135332"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-135352",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Microsoft QUIC Use-After-Free Vulnerability CVE-2026-135352",
+  "tldr": "A use-after-free vulnerability in Microsoft QUIC allows unauthorized attackers to execute code over a network.",
+  "action": "Apply the latest Microsoft security updates.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-135352"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135352"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-135353",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Windows OLE Out-of-Bounds Write Vulnerability CVE-2026-135353",
+  "tldr": "An out-of-bounds write in Windows OLE allows unauthorized attackers to execute code over a network.",
+  "action": "Apply the latest Microsoft security updates.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-135353"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135353"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-141666",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Windows Imaging Component Buffer Overflow CVE-2026-141666",
+  "tldr": "A heap-based buffer overflow in the Windows Imaging Component allows unauthorized attackers to execute code over a network.",
+  "action": "Apply the latest Microsoft security updates.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-141666"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141666"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-142748",
+  "tier": "watch",
+  "score": 59,
+  "headline": ".NET Framework Code Injection Vulnerability CVE-2026-142748",
+  "tldr": "Improper control of code generation in .NET Framework allows unauthorized attackers to execute code over a network.",
+  "action": "Apply the latest Microsoft .NET updates.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-144371",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Windows Hyper-V Use-After-Free CVE-2026-144371",
+  "tldr": "A use-after-free vulnerability in Windows Hyper-V allows unauthorized attackers to elevate privileges over a network.",
+  "action": "Apply the latest Microsoft security updates.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-144371"
+  ],
+  "cvss": 9.0,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144371"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-145700",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Microsoft Intune Buffer Overflow CVE-2026-145700",
+  "tldr": "A heap-based buffer overflow in Microsoft Intune allows unauthorized attackers to execute code over a network.",
+  "action": "Apply the latest Microsoft security updates.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-145700"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145700"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-44816",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Microsoft Identity Manager Privilege Escalation CVE-2026-44816",
+  "tldr": "An improper check for dropped privileges in Microsoft Identity Manager allows authorized attackers to elevate privileges.",
+  "action": "Apply the latest Microsoft security updates.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-44816"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44816"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-45493",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Microsoft Identity Manager Deserialization Flaw CVE-2026-45493",
+  "tldr": "Deserialization of untrusted data in Microsoft Identity Manager allows authorized attackers to execute code.",
+  "action": "Apply the latest Microsoft security updates.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-45493"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45493"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-96240",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Microsoft Identity Manager Authorization Flaw CVE-2026-96240",
+  "tldr": "Incorrect authorization in Microsoft Identity Manager allows authorized attackers to elevate privileges.",
+  "action": "Apply the latest Microsoft security updates.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-96240"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96240"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "rss:https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day",
+  "tier": "watch",
+  "score": 56,
+  "headline": "SAP Patches Critical Flaws in December 2026 Security Notes",
+  "tldr": "SAP released 38 security notes addressing 61 vulnerabilities across its products.",
+  "action": "Apply the December 2026 SAP security notes.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+  "tier": "watch",
+  "score": 56,
+  "headline": "Siemens Mendix OIDC Provider and Runtime Flaws",
+  "tldr": "Siemens Mendix OIDC Provider contains a token verification vulnerability (CVE-2026-124981) allowing account hijacking, and Mendix Runtime has a session management flaw (CVE-2026-135278). Siemens has released updates.",
+  "action": "Update Siemens Mendix OIDC Provider and Runtime to the latest patched versions.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-124981",
+   "CVE-2026-135278"
+  ],
+  "cvss": null,
+  "epss": 0.00385,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08"
+   },
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+  "tier": "watch",
+  "score": 56,
+  "headline": "Multiple Vulnerabilities in CISA Malcolm <=v26.10.0",
+  "tldr": "CISA Malcolm versions <=v26.10.0 contain multiple vulnerabilities (including CVE-2026-117672 and others) allowing data read/write, login bypass, and script execution with a CVSS score of 9.3.",
+  "action": "Update CISA Malcolm to versions later than v26.10.0.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-117672",
+   "CVE-2026-129519",
+   "CVE-2026-130431",
+   "CVE-2026-131908",
+   "CVE-2026-133559",
+   "CVE-2026-133567",
+   "CVE-2026-134586",
+   "CVE-2026-134901",
+   "CVE-2026-140180",
+   "CVE-2026-140264"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+  "tier": "watch",
+  "score": 56,
+  "headline": "Hitachi Energy RTU500 Series CMU Firmware Vulnerabilities",
+  "tldr": "Multiple vulnerabilities affect Hitachi Energy RTU500 series CMU firmware versions, impacting confidentiality, integrity, and availability.",
+  "action": "Apply recommended mitigations and firmware updates provided by Hitachi Energy.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-102633",
+   "CVE-2026-10765",
+   "CVE-2026-113351",
+   "CVE-2026-115506",
+   "CVE-2026-117610",
+   "CVE-2026-118370",
+   "CVE-2026-124754",
+   "CVE-2026-13137",
+   "CVE-2026-14569",
+   "CVE-2026-41080",
+   "CVE-2026-45186",
+   "CVE-2026-66046",
+   "CVE-2026-72522",
+   "CVE-2026-77214",
+   "CVE-2026-86138",
+   "CVE-2026-86139",
+   "CVE-2026-86143"
+  ],
+  "cvss": null,
+  "epss": 0.00993,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+  "tier": "watch",
+  "score": 56,
+  "headline": "CEFALY Connected Hard-coded Credentials Vulnerability CVE-2026-3414",
+  "tldr": "CEFALY Connected uses hard-coded credentials via a 6-digit Bluetooth PIN, allowing attackers to take control of active connections or impersonate devices.",
+  "action": "Review vendor advisories and apply available mitigations for CEFALY Connected.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-3414"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+  "tier": "watch",
+  "score": 48,
+  "headline": "Linux Kernel TCP Port Hijacking Vulnerability CVE-2026-143532",
+  "tldr": "A nine-year-old local privilege vulnerability in the Linux kernel, tracked as CVE-2026-143532, allows unprivileged local users to hijack a TCP port used by another service.",
+  "action": "Apply the latest Linux kernel updates containing fixes for CVE-2026-143532.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-143532"
+  ],
+  "cvss": null,
+  "epss": 0.00389,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"
+   }
+  ],
+  "first_seen": "2026-12-08T18:43:59+00:00",
+  "updated": "2026-12-08T18:43:59+00:00"
+ },
+ {
   "key": "rss:https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software",
   "tier": "act",
   "score": 74,
@@ -17,10 +766,18 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
    }
   ],
   "first_seen": "2026-12-08T05:08:15+00:00",
-  "updated": "2026-12-08T05:08:15+00:00"
+  "updated": "2026-12-08T18:43:59+00:00"
  },
  {
   "key": "ghsa:GHSA-h9jm-vfr6-ppcp",
@@ -292,10 +1049,14 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/"
    }
   ],
   "first_seen": "2026-12-07T15:38:48+00:00",
-  "updated": "2026-12-08T05:08:15+00:00"
+  "updated": "2026-12-08T18:43:59+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
@@ -756,10 +1517,18 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
    }
   ],
   "first_seen": "2026-12-04T20:58:12+00:00",
-  "updated": "2026-12-08T05:08:15+00:00"
+  "updated": "2026-12-08T18:43:59+00:00"
  },
  {
   "key": "rss:https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft",
@@ -1102,10 +1871,14 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/"
    }
   ],
   "first_seen": "2026-12-04T11:05:38+00:00",
-  "updated": "2026-12-07T15:38:48+00:00"
+  "updated": "2026-12-08T18:43:59+00:00"
  },
  {
   "key": "kev:CVE-2026-87887",
@@ -14488,61 +15261,6 @@
   "updated": "2026-11-08T22:14:41+00:00"
  },
  {
-  "key": "nvd:CVE-2026-124440",
-  "tier": "watch",
-  "score": 67,
-  "headline": "Kyverno Namespace Clamp Authorization Bypass (CVE-2026-124440)",
-  "tldr": "Kyverno 1.19.1 contains an authorization bypass allowing namespace tenants to issue cluster-scoped API requests and escalate to cluster admin.",
-  "action": "Upgrade Kyverno to 1.19.2 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-124440"
-  ],
-  "cvss": 9.9,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124440"
-   }
-  ],
-  "first_seen": "2026-11-08T16:43:37+00:00",
-  "updated": "2026-11-08T16:43:37+00:00"
- },
- {
-  "key": "nvd:CVE-2026-124450",
-  "tier": "watch",
-  "score": 67,
-  "headline": "OpenEMR Path Traversal and RCE Vulnerability (CVE-2026-124450)",
-  "tldr": "OpenEMR before 8.3.0 contains a path traversal vulnerability in the fax/sms module, allowing low-privilege users to read configuration files and achieve RCE.",
-  "action": "Upgrade OpenEMR to 8.3.0 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-124450",
-   "CVE-2026-124490"
-  ],
-  "cvss": 9.9,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124450"
-   },
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124490"
-   }
-  ],
-  "first_seen": "2026-11-08T16:43:37+00:00",
-  "updated": "2026-11-08T16:43:37+00:00"
- },
- {
   "key": "rss:https://www.bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers",
   "tier": "watch",
   "score": 64,
@@ -14568,206 +15286,6 @@
   ],
   "first_seen": "2026-11-08T16:43:37+00:00",
   "updated": "2026-11-09T20:50:26+00:00"
- },
- {
-  "key": "nvd:CVE-2026-124427",
-  "tier": "watch",
-  "score": 59,
-  "headline": "Craft CMS GraphQL Auth Bypass Vulnerability (CVE-2026-124427)",
-  "tldr": "Craft CMS 5.0.0 through 5.11.1 contains an authorization bypass allowing anonymous GraphQL clients to read out-of-scope section entries.",
-  "action": "Upgrade Craft CMS to 5.11.2 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-124427"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124427"
-   }
-  ],
-  "first_seen": "2026-11-08T16:43:37+00:00",
-  "updated": "2026-11-08T16:43:37+00:00"
- },
- {
-  "key": "nvd:CVE-2026-124445",
-  "tier": "watch",
-  "score": 59,
-  "headline": "OpenEMR OneTimeAuth Token Replay Flaw (CVE-2026-124445)",
-  "tldr": "OpenEMR 7.0.1 through 8.3.x ignores one-time use flags and lacks rate limiting on PINs, allowing token replay to expose patient data.",
-  "action": "Upgrade OpenEMR to 8.4.0 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-124445"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124445"
-   }
-  ],
-  "first_seen": "2026-11-08T16:43:37+00:00",
-  "updated": "2026-11-08T16:43:37+00:00"
- },
- {
-  "key": "nvd:CVE-2026-124469",
-  "tier": "watch",
-  "score": 59,
-  "headline": "OpenEMR SQL Injection Vulnerability (CVE-2026-124469)",
-  "tldr": "OpenEMR before 8.3.0 contains an SQL injection flaw in the Fee Sheet drug-inventory lookup, enabling data extraction.",
-  "action": "Upgrade OpenEMR to 8.3.0 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-124469"
-  ],
-  "cvss": 9.9,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124469"
-   }
-  ],
-  "first_seen": "2026-11-08T16:43:37+00:00",
-  "updated": "2026-11-08T16:43:37+00:00"
- },
- {
-  "key": "nvd:CVE-2026-101117",
-  "tier": "watch",
-  "score": 51,
-  "headline": "IBM WebSphere Extreme Scale CSP Bypass (CVE-2026-101117)",
-  "tldr": "IBM WebSphere Extreme Scale 8.6.1.0 to 8.6.2.2 contains a security restriction bypass due to improper Content Security Policy configuration.",
-  "action": "Apply fixes provided by IBM for WebSphere Extreme Scale.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-101117"
-  ],
-  "cvss": 9.1,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101117"
-   }
-  ],
-  "first_seen": "2026-11-08T16:43:37+00:00",
-  "updated": "2026-11-08T16:43:37+00:00"
- },
- {
-  "key": "nvd:CVE-2026-123549",
-  "tier": "act",
-  "score": 75,
-  "headline": "OpenAM Self-Registration Privilege Escalation Vulnerability (CVE-2026-123549)",
-  "tldr": "OpenAM before 16.1.4 fails to enforce the Valid Creation Attributes list during self-registration, allowing anonymous attackers to assign themselves to administrative groups and gain full administrative control.",
-  "action": "Upgrade OpenAM to version 16.1.4 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-123549"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123549"
-   }
-  ],
-  "first_seen": "2026-11-08T09:07:42+00:00",
-  "updated": "2026-11-08T09:07:42+00:00"
- },
- {
-  "key": "nvd:CVE-2026-123550",
-  "tier": "act",
-  "score": 75,
-  "headline": "OpenAM SAML Authentication Bypass Vulnerability (CVE-2026-123550)",
-  "tldr": "OpenAM before 16.1.4 contains an authentication bypass in its SAML v2.0 service provider that accepts unsigned assertions, allowing unauthenticated attackers to forge sessions for arbitrary users.",
-  "action": "Upgrade OpenAM to version 16.1.4 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-123550"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123550"
-   }
-  ],
-  "first_seen": "2026-11-08T09:07:42+00:00",
-  "updated": "2026-11-08T09:07:42+00:00"
- },
- {
-  "key": "nvd:CVE-2026-123551",
-  "tier": "act",
-  "score": 75,
-  "headline": "OpenAM WebSocket Session Disclosure Vulnerability (CVE-2026-123551)",
-  "tldr": "OpenAM versions 14.0.0 through 16.1.3 allow unauthenticated attackers to read live session tokens from the notification WebSocket, enabling session hijacking.",
-  "action": "Upgrade OpenAM to version 16.1.4 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-123551"
-  ],
-  "cvss": 10.0,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123551"
-   }
-  ],
-  "first_seen": "2026-11-08T09:07:42+00:00",
-  "updated": "2026-11-08T09:07:42+00:00"
- },
- {
-  "key": "nvd:CVE-2026-123614",
-  "tier": "watch",
-  "score": 67,
-  "headline": "imgproxy ICO Loader Integer Overflow Vulnerability (CVE-2026-123614)",
-  "tldr": "imgproxy 4.0.0 through 4.0.15 contains an integer overflow in the ICO loader, allowing remote attackers to trigger a heap buffer overflow via crafted images.",
-  "action": "Upgrade imgproxy to version 4.0.16 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-123614"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123614"
-   }
-  ],
-  "first_seen": "2026-11-08T09:07:42+00:00",
-  "updated": "2026-11-08T09:07:42+00:00"
  },
  {
   "key": "nvd:CVE-2026-123218",

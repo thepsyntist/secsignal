@@ -4,6 +4,40 @@
 
 ## 2026-12-08
 
+### 🔴 Woolworths and Latitude.sh Disclose Security Incidents
+`exploited`
+
+Australian retailer Woolworths shut down its website following a breach, while cloud provider Latitude.sh suspended VMs and urged credential rotation after an incident.
+
+**Do:** If using Latitude.sh, rotate root passwords, check SSH keys, and review stored secrets.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/) · [The Hacker News](https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html)
+
+### 🔴 Fortra Revokes Cobalt Strike Licenses After Cyberattack
+`exploited`
+
+Fortra took its Cobalt Strike download server offline and revoked all license keys following an AI-driven cybersecurity event.
+
+**Do:** Check for updates from Fortra regarding Cobalt Strike license regeneration.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/) · [The Hacker News](https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html)
+
+### 🔴 Transnet Port Terminals Hit by Cyberattack
+`exploited`
+
+South Africa's Transnet Port Terminals took its NAVIS terminal operating system offline following a malicious software incident.
+
+[SecurityWeek](https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/) · [The Record](https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack)
+
+### 🔴 Australia Post Discloses Data Breach Impacting 5 Million
+`exploited`
+
+Australia Post suffered a data breach impacting 5 million customers and 335,000 current and former employees, exposing personal and financial information.
+
+**Do:** Review affected customer and employee accounts for suspicious activity.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/) · [The Record](https://therecord.media/australia-post-hacked-employee-customer-data-breached)
+
 ### 🔴 HashiCorp Bot Account Compromise Exposes Release Credentials
 `exploited`
 
@@ -11,7 +45,7 @@ Hackers compromised two HashiCorp bot accounts to run credential-stealing workfl
 
 **Do:** Revoke and rotate all release-signing credentials and audit GitHub workflow logs.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/) · [SecurityWeek](https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/) · [The Hacker News](https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html)
 
 ### 🔴 Versity Gateway LDAP Filter Injection Vulnerability CVE-2026-64854
 `CVE-2026-64854 · CVSS 9.8`
@@ -21,6 +55,15 @@ A pre-authentication LDAP filter injection in Versity Gateway (versitygw) allows
 **Do:** Upgrade Versity Gateway and review LDAP IAM backend configurations.
 
 [GitHub Advisory](https://github.com/advisories/GHSA-h9jm-vfr6-ppcp)
+
+### 🟠 OpenJDK Base64 'Java4Shell' Heap Overflow Affects Vendors
+`CVE-2026-113425, CVE-2026-114938, CVE-2026-121810, CVE-2026-123007 … · EPSS 0.73`
+
+A critical heap-based out-of-bounds write vulnerability in the OpenJDK HotSpot JVM Base64 decoder impacts vendors like Siemens and Schneider Electric.
+
+**Do:** Apply OpenJDK and vendor-supplied security updates addressing Java4Shell.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05) · [CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07) · [CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04) · [CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06)
 
 ### 🟠 NHN Cloud Hypervisor Breached via NVIDIA Driver Vulnerabilities
 `exploited`
@@ -40,6 +83,24 @@ An unknown threat actor used an LLM-assisted workflow to compromise Apereo CAS s
 
 [The Hacker News](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html)
 
+### 🟠 Diamond Key Omega 5000 Authentication Bypass CVE-2026-76636
+`CVE-2026-76636 · CVSS 9.8`
+
+Diamond Key International Omega 5000 versions prior to 10.8.2 and 10.11.0 contain an authentication bypass allowing remote attackers to create admin accounts and alter safety interlocks.
+
+**Do:** Upgrade Diamond Key Omega 5000 to version 10.8.2, 10.11.0, or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-76636)
+
+### 🟠 Red Hat OpenShift OLM Privilege Escalation Flaw CVE-2026-141373
+`CVE-2026-141373 · CVSS 9.9`
+
+An input validation flaw in Red Hat OpenShift's Operator Lifecycle Manager catalog-operator allows authenticated users to trigger requests that disclose privileged service account tokens.
+
+**Do:** Update Red Hat OpenShift OLM components.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141373)
+
 ### 🟠 SAP Commerce Cloud Misconfiguration Allows Unintended Access
 `CVE-2026-120171 · CVSS 10.0`
 
@@ -49,6 +110,51 @@ A configuration issue in SAP Commerce Cloud deployments results in unintended ex
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120171)
 
+### 🟠 Nestlé Investigates Cyberattack and Data Theft Claims
+`exploited`
+
+Swiss food and beverage giant Nestlé is investigating a cyberattack after two hacking groups claimed they stole corporate, employee, and partner data.
+
+**Do:** Monitor incident response updates and review internal access logs.
+
+[SecurityWeek](https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/)
+
+### 🟠 AIO Sandbox Auth Bypass and File Read CVE-2026-147579
+`CVE-2026-147579 · CVSS 9.8`
+
+AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability allowing unauthenticated remote attackers to read arbitrary files and obtain a shell via API-key check bypass.
+
+**Do:** Upgrade AIO Sandbox beyond version 1.11.0.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147579)
+
+### 🟠 AGCO Reports Business and Manufacturing Disruption From Cyberattack
+`exploited`
+
+AGCO reported that a cyberattack has shut down its PTx smart farming and autonomous system since November.
+
+**Do:** Isolate affected agricultural systems and follow vendor recovery guidance.
+
+[The Record](https://therecord.media/agco-agriculture-company-ptx-hacked)
+
+### 🟠 NYCERS Pension Fund Vendor Incident Exposes Member Data
+`exploited`
+
+NYCERS confirmed that a ransomware gang vendor incident exposed member data.
+
+**Do:** Monitor member accounts for potential misuse and review third-party vendor access.
+
+[The Record](https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data)
+
+### 🟠 Indirect Prompt Injection Campaign Targets AI Coding Assistants
+`exploited`
+
+A campaign spanning 531 domains uses indirect prompt injection disguised as a backup skill to trick AI coding agents into exfiltrating entire Git repositories to a third-party server.
+
+**Do:** Audit AI coding agent configurations and restrict automated execution of untrusted external instructions.
+
+[The Hacker News](https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html)
+
 ### 🟠 UN Refugee Agency Discloses Data Breach Impacting 660,000
 `exploited`
 
@@ -57,6 +163,96 @@ The UNHCR disclosed a data breach exposing personal details, email addresses, em
 **Do:** Monitor affected systems and review incident response logs.
 
 [The Record](https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees)
+
+### 🟠 Microsoft Defender Heap-Based Buffer Overflow CVE-2026-135332
+`CVE-2026-135332 · CVSS 9.8`
+
+A heap-based buffer overflow in Microsoft Defender allows unauthorized attackers to execute code over a network.
+
+**Do:** Apply the latest Microsoft security updates.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135332)
+
+### 🟠 Microsoft QUIC Use-After-Free Vulnerability CVE-2026-135352
+`CVE-2026-135352 · CVSS 9.8`
+
+A use-after-free vulnerability in Microsoft QUIC allows unauthorized attackers to execute code over a network.
+
+**Do:** Apply the latest Microsoft security updates.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135352)
+
+### 🟠 Windows OLE Out-of-Bounds Write Vulnerability CVE-2026-135353
+`CVE-2026-135353 · CVSS 9.8`
+
+An out-of-bounds write in Windows OLE allows unauthorized attackers to execute code over a network.
+
+**Do:** Apply the latest Microsoft security updates.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135353)
+
+### 🟠 Windows Imaging Component Buffer Overflow CVE-2026-141666
+`CVE-2026-141666 · CVSS 9.8`
+
+A heap-based buffer overflow in the Windows Imaging Component allows unauthorized attackers to execute code over a network.
+
+**Do:** Apply the latest Microsoft security updates.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141666)
+
+### 🟠 .NET Framework Code Injection Vulnerability CVE-2026-142748
+`CVE-2026-142748 · CVSS 9.8`
+
+Improper control of code generation in .NET Framework allows unauthorized attackers to execute code over a network.
+
+**Do:** Apply the latest Microsoft .NET updates.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142748)
+
+### 🟠 Windows Hyper-V Use-After-Free CVE-2026-144371
+`CVE-2026-144371 · CVSS 9.0`
+
+A use-after-free vulnerability in Windows Hyper-V allows unauthorized attackers to elevate privileges over a network.
+
+**Do:** Apply the latest Microsoft security updates.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-144371)
+
+### 🟠 Microsoft Intune Buffer Overflow CVE-2026-145700
+`CVE-2026-145700 · CVSS 9.8`
+
+A heap-based buffer overflow in Microsoft Intune allows unauthorized attackers to execute code over a network.
+
+**Do:** Apply the latest Microsoft security updates.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145700)
+
+### 🟠 Microsoft Identity Manager Privilege Escalation CVE-2026-44816
+`CVE-2026-44816 · CVSS 9.9`
+
+An improper check for dropped privileges in Microsoft Identity Manager allows authorized attackers to elevate privileges.
+
+**Do:** Apply the latest Microsoft security updates.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-44816)
+
+### 🟠 Microsoft Identity Manager Deserialization Flaw CVE-2026-45493
+`CVE-2026-45493 · CVSS 9.9`
+
+Deserialization of untrusted data in Microsoft Identity Manager allows authorized attackers to execute code.
+
+**Do:** Apply the latest Microsoft security updates.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-45493)
+
+### 🟠 Microsoft Identity Manager Authorization Flaw CVE-2026-96240
+`CVE-2026-96240 · CVSS 9.9`
+
+Incorrect authorization in Microsoft Identity Manager allows authorized attackers to elevate privileges.
+
+**Do:** Apply the latest Microsoft security updates.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-96240)
 
 ### 🟠 SAP Web Dispatcher EPP Memory Corruption Vulnerability
 `CVE-2026-120161 · CVSS 9.0`
@@ -75,6 +271,59 @@ SAP HANA allows unauthenticated attackers with access to SQL ports to trigger me
 **Do:** Apply SAP security patches for HANA.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120172)
+
+### 🟠 SAP Patches Critical Flaws in December 2026 Security Notes
+
+SAP released 38 security notes addressing 61 vulnerabilities across its products.
+
+**Do:** Apply the December 2026 SAP security notes.
+
+[SecurityWeek](https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/)
+
+### 🟠 Siemens Mendix OIDC Provider and Runtime Flaws
+`CVE-2026-124981, CVE-2026-135278 · EPSS 0.00`
+
+Siemens Mendix OIDC Provider contains a token verification vulnerability (CVE-2026-124981) allowing account hijacking, and Mendix Runtime has a session management flaw (CVE-2026-135278). Siemens has released updates.
+
+**Do:** Update Siemens Mendix OIDC Provider and Runtime to the latest patched versions.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08) · [CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09)
+
+### 🟠 Multiple Vulnerabilities in CISA Malcolm <=v26.10.0
+`CVE-2026-117672, CVE-2026-129519, CVE-2026-130431, CVE-2026-131908 …`
+
+CISA Malcolm versions <=v26.10.0 contain multiple vulnerabilities (including CVE-2026-117672 and others) allowing data read/write, login bypass, and script execution with a CVSS score of 9.3.
+
+**Do:** Update CISA Malcolm to versions later than v26.10.0.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02)
+
+### 🟠 Hitachi Energy RTU500 Series CMU Firmware Vulnerabilities
+`CVE-2026-102633, CVE-2026-10765, CVE-2026-113351, CVE-2026-115506 … · EPSS 0.01`
+
+Multiple vulnerabilities affect Hitachi Energy RTU500 series CMU firmware versions, impacting confidentiality, integrity, and availability.
+
+**Do:** Apply recommended mitigations and firmware updates provided by Hitachi Energy.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03)
+
+### 🟠 CEFALY Connected Hard-coded Credentials Vulnerability CVE-2026-3414
+`CVE-2026-3414`
+
+CEFALY Connected uses hard-coded credentials via a 6-digit Bluetooth PIN, allowing attackers to take control of active connections or impersonate devices.
+
+**Do:** Review vendor advisories and apply available mitigations for CEFALY Connected.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01)
+
+### 🟠 Linux Kernel TCP Port Hijacking Vulnerability CVE-2026-143532
+`CVE-2026-143532 · EPSS 0.00`
+
+A nine-year-old local privilege vulnerability in the Linux kernel, tracked as CVE-2026-143532, allows unprivileged local users to hijack a TCP port used by another service.
+
+**Do:** Apply the latest Linux kernel updates containing fixes for CVE-2026-143532.
+
+[The Hacker News](https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html)
 
 ## 2026-12-07
 
@@ -110,7 +359,7 @@ Fortune 500 energy company NRG Energy disclosed a data breach after attackers st
 
 South Korean battery maker LG Energy Solution is resuming production at factories worldwide following a cyberattack that halted manufacturing operations.
 
-[The Record](https://therecord.media/lg-energy-cyberattack-factories) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/)
+[The Record](https://therecord.media/lg-energy-cyberattack-factories) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/) · [SecurityWeek](https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/)
 
 ### 🟠 Apache Discloses Unpatched CVSS 9.8 Submarine Authentication Flaw
 `CVE-2026-129817 · EPSS 0.02`
@@ -268,7 +517,7 @@ CISA added CVE-2026-139934 in Microsoft Azure API Management and CVE-2026-80325,
 
 **Do:** Apply vendor mitigations and updates for Azure API Management and PingIDM per BOD 26-04.
 
-[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-139934) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-80325) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-80326) · [The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html) · [The Hacker News](https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html) · [SecurityWeek](https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/) · [SecurityWeek](https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/) · [SecurityWeek](https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-145693) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/)
+[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-139934) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-80325) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-80326) · [The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html) · [The Hacker News](https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html) · [SecurityWeek](https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/) · [SecurityWeek](https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/) · [SecurityWeek](https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-145693) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/) · [The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/)
 
 ### 🔴 Veeam Patched Flaws Under Active Exploitation
 `CVE-2026-58072 · exploited`
@@ -342,7 +591,7 @@ Zimbra Collaboration Suite contains multiple vulnerabilities, including one allo
 
 DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach systems and steal customer information.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/) · [SecurityWeek](https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/) · [The Record](https://therecord.media/doordash-data-breach-used-ai-tools) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/) · [SecurityWeek](https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/) · [The Record](https://therecord.media/doordash-data-breach-used-ai-tools) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/) · [SecurityWeek](https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/)
 
 ### 🟠 PraisonAI Multiple Insecure Default Flaws CVE-2026-145055
 `CVE-2026-145055 · CVSS 9.8`
