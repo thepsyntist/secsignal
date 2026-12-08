@@ -1,5 +1,197 @@
 [
  {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software",
+  "tier": "act",
+  "score": 74,
+  "headline": "HashiCorp Bot Account Compromise Exposes Release Credentials",
+  "tldr": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and Terraform providers, potentially exposing release-signing keys.",
+  "action": "Revoke and rotate all release-signing credentials and audit GitHub workflow logs.",
+  "category": "supply_chain",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "github",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+   }
+  ],
+  "first_seen": "2026-12-08T05:08:15+00:00",
+  "updated": "2026-12-08T05:08:15+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-h9jm-vfr6-ppcp",
+  "tier": "act",
+  "score": 72,
+  "headline": "Versity Gateway LDAP Filter Injection Vulnerability CVE-2026-64854",
+  "tldr": "A pre-authentication LDAP filter injection in Versity Gateway (versitygw) allows unauthenticated attackers to extract S3 secret keys via a blind boolean oracle when configured with the LDAP IAM backend.",
+  "action": "Upgrade Versity Gateway and review LDAP IAM backend configurations.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-64854"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "github",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-h9jm-vfr6-ppcp"
+   }
+  ],
+  "first_seen": "2026-12-08T05:08:15+00:00",
+  "updated": "2026-12-08T05:08:15+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach",
+  "tier": "watch",
+  "score": 69,
+  "headline": "NHN Cloud Hypervisor Breached via NVIDIA Driver Vulnerabilities",
+  "tldr": "Cloud provider NHN Cloud confirmed a compromise of its infrastructure after threat actors exploited vulnerabilities in NVIDIA GPU drivers.",
+  "action": "Upgrade NVIDIA GPU drivers across virtualization hosts.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+   }
+  ],
+  "first_seen": "2026-12-08T05:08:15+00:00",
+  "updated": "2026-12-08T05:08:15+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+  "tier": "watch",
+  "score": 69,
+  "headline": "AI-Assisted Attack Compromises Apereo CAS Servers",
+  "tldr": "An unknown threat actor used an LLM-assisted workflow to compromise Apereo CAS servers across multiple entities, stealing approximately 9,000 MFA secrets.",
+  "action": "Audit Apereo CAS deployments for unauthorized access and rotate MFA secrets.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+   }
+  ],
+  "first_seen": "2026-12-08T05:08:15+00:00",
+  "updated": "2026-12-08T05:08:15+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-120171",
+  "tier": "watch",
+  "score": 67,
+  "headline": "SAP Commerce Cloud Misconfiguration Allows Unintended Access",
+  "tldr": "A configuration issue in SAP Commerce Cloud deployments results in unintended external access to an internal component, allowing unauthenticated attackers to perform unauthorized operations.",
+  "action": "Audit SAP Commerce Cloud deployments for exposed components and correct access controls.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-120171"
+  ],
+  "cvss": 10.0,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171"
+   }
+  ],
+  "first_seen": "2026-12-08T05:08:15+00:00",
+  "updated": "2026-12-08T05:08:15+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+  "tier": "watch",
+  "score": 61,
+  "headline": "UN Refugee Agency Discloses Data Breach Impacting 660,000",
+  "tldr": "The UNHCR disclosed a data breach exposing personal details, email addresses, employment info, and health care data for 660,000 individuals.",
+  "action": "Monitor affected systems and review incident response logs.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees"
+   }
+  ],
+  "first_seen": "2026-12-08T05:08:15+00:00",
+  "updated": "2026-12-08T05:08:15+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-120161",
+  "tier": "watch",
+  "score": 59,
+  "headline": "SAP Web Dispatcher EPP Memory Corruption Vulnerability",
+  "tldr": "A memory corruption vulnerability exists in the Extended Passport Protocol processing library in SAP Web Dispatcher, allowing unauthenticated attackers under specific configurations to crash the application.",
+  "action": "Apply the relevant SAP security notes for Web Dispatcher.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-120161"
+  ],
+  "cvss": 9.0,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120161"
+   }
+  ],
+  "first_seen": "2026-12-08T05:08:15+00:00",
+  "updated": "2026-12-08T05:08:15+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-120172",
+  "tier": "watch",
+  "score": 59,
+  "headline": "SAP HANA Memory Management Vulnerability CVE-2026-120172",
+  "tldr": "SAP HANA allows unauthenticated attackers with access to SQL ports to trigger memory corruption via logical errors, causing indexserver crashes and potential memory disclosure.",
+  "action": "Apply SAP security patches for HANA.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-120172"
+  ],
+  "cvss": 9.1,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120172"
+   }
+  ],
+  "first_seen": "2026-12-08T05:08:15+00:00",
+  "updated": "2026-12-08T05:08:15+00:00"
+ },
+ {
   "key": "rss:https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks",
   "tier": "act",
   "score": 82,
@@ -96,10 +288,14 @@
    {
     "source": "The Record",
     "url": "https://therecord.media/lg-energy-cyberattack-factories"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
    }
   ],
   "first_seen": "2026-12-07T15:38:48+00:00",
-  "updated": "2026-12-07T15:38:48+00:00"
+  "updated": "2026-12-08T05:08:15+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
@@ -548,10 +744,22 @@
    {
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/"
+   },
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
+   },
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
    }
   ],
   "first_seen": "2026-12-04T20:58:12+00:00",
-  "updated": "2026-12-07T15:38:48+00:00"
+  "updated": "2026-12-08T05:08:15+00:00"
  },
  {
   "key": "rss:https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft",
@@ -14560,54 +14768,6 @@
   ],
   "first_seen": "2026-11-08T09:07:42+00:00",
   "updated": "2026-11-08T09:07:42+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/hackers-pull-off-133-million-french-bank-heist-via-service-provider",
-  "tier": "watch",
-  "score": 69,
-  "headline": "Crédit Mutuel Arkéa Hit by $133 Million Cyberattack via Service Provider",
-  "tldr": "French cooperative bank Crédit Mutuel Arkéa suffered a cyberattack via a service provider resulting in $133 million in fraudulent transactions, prompting system suspensions.",
-  "action": "",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-pull-off-133-million-french-bank-heist-via-service-provider/"
-   }
-  ],
-  "first_seen": "2026-11-07T16:30:17+00:00",
-  "updated": "2026-11-07T16:30:17+00:00"
- },
- {
-  "key": "nvd:CVE-2026-120984",
-  "tier": "watch",
-  "score": 67,
-  "headline": "Keycloak Client Management RCE Vulnerability (CVE-2026-120984)",
-  "tldr": "A vulnerability in Keycloak's client management component allows authenticated attackers with client management permissions to upload and execute malicious JavaScript policies, leading to remote code execution.",
-  "action": "Apply the latest vendor patches for Keycloak to address CVE-2026-120984.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-120984"
-  ],
-  "cvss": 9.1,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120984"
-   }
-  ],
-  "first_seen": "2026-11-07T16:30:17+00:00",
-  "updated": "2026-11-07T16:30:17+00:00"
  },
  {
   "key": "nvd:CVE-2026-123218",

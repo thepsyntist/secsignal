@@ -2,6 +2,80 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-08
+
+### 🔴 HashiCorp Bot Account Compromise Exposes Release Credentials
+`exploited`
+
+Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and Terraform providers, potentially exposing release-signing keys.
+
+**Do:** Revoke and rotate all release-signing credentials and audit GitHub workflow logs.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/)
+
+### 🔴 Versity Gateway LDAP Filter Injection Vulnerability CVE-2026-64854
+`CVE-2026-64854 · CVSS 9.8`
+
+A pre-authentication LDAP filter injection in Versity Gateway (versitygw) allows unauthenticated attackers to extract S3 secret keys via a blind boolean oracle when configured with the LDAP IAM backend.
+
+**Do:** Upgrade Versity Gateway and review LDAP IAM backend configurations.
+
+[GitHub Advisory](https://github.com/advisories/GHSA-h9jm-vfr6-ppcp)
+
+### 🟠 NHN Cloud Hypervisor Breached via NVIDIA Driver Vulnerabilities
+`exploited`
+
+Cloud provider NHN Cloud confirmed a compromise of its infrastructure after threat actors exploited vulnerabilities in NVIDIA GPU drivers.
+
+**Do:** Upgrade NVIDIA GPU drivers across virtualization hosts.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/)
+
+### 🟠 AI-Assisted Attack Compromises Apereo CAS Servers
+`exploited`
+
+An unknown threat actor used an LLM-assisted workflow to compromise Apereo CAS servers across multiple entities, stealing approximately 9,000 MFA secrets.
+
+**Do:** Audit Apereo CAS deployments for unauthorized access and rotate MFA secrets.
+
+[The Hacker News](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html)
+
+### 🟠 SAP Commerce Cloud Misconfiguration Allows Unintended Access
+`CVE-2026-120171 · CVSS 10.0`
+
+A configuration issue in SAP Commerce Cloud deployments results in unintended external access to an internal component, allowing unauthenticated attackers to perform unauthorized operations.
+
+**Do:** Audit SAP Commerce Cloud deployments for exposed components and correct access controls.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120171)
+
+### 🟠 UN Refugee Agency Discloses Data Breach Impacting 660,000
+`exploited`
+
+The UNHCR disclosed a data breach exposing personal details, email addresses, employment info, and health care data for 660,000 individuals.
+
+**Do:** Monitor affected systems and review incident response logs.
+
+[The Record](https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees)
+
+### 🟠 SAP Web Dispatcher EPP Memory Corruption Vulnerability
+`CVE-2026-120161 · CVSS 9.0`
+
+A memory corruption vulnerability exists in the Extended Passport Protocol processing library in SAP Web Dispatcher, allowing unauthenticated attackers under specific configurations to crash the application.
+
+**Do:** Apply the relevant SAP security notes for Web Dispatcher.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120161)
+
+### 🟠 SAP HANA Memory Management Vulnerability CVE-2026-120172
+`CVE-2026-120172 · CVSS 9.1`
+
+SAP HANA allows unauthenticated attackers with access to SQL ports to trigger memory corruption via logical errors, causing indexserver crashes and potential memory disclosure.
+
+**Do:** Apply SAP security patches for HANA.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120172)
+
 ## 2026-12-07
 
 ### 🔴 Microsoft Warns of Exchange Server Zero-Day Exploited in XSS Attacks
@@ -36,7 +110,7 @@ Fortune 500 energy company NRG Energy disclosed a data breach after attackers st
 
 South Korean battery maker LG Energy Solution is resuming production at factories worldwide following a cyberattack that halted manufacturing operations.
 
-[The Record](https://therecord.media/lg-energy-cyberattack-factories)
+[The Record](https://therecord.media/lg-energy-cyberattack-factories) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/)
 
 ### 🟠 Apache Discloses Unpatched CVSS 9.8 Submarine Authentication Flaw
 `CVE-2026-129817 · EPSS 0.02`
@@ -194,7 +268,7 @@ CISA added CVE-2026-139934 in Microsoft Azure API Management and CVE-2026-80325,
 
 **Do:** Apply vendor mitigations and updates for Azure API Management and PingIDM per BOD 26-04.
 
-[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-139934) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-80325) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-80326) · [The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html) · [The Hacker News](https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html) · [SecurityWeek](https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/) · [SecurityWeek](https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/) · [SecurityWeek](https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/)
+[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-139934) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-80325) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-80326) · [The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html) · [The Hacker News](https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html) · [SecurityWeek](https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/) · [SecurityWeek](https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/) · [SecurityWeek](https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-145693) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/)
 
 ### 🔴 Veeam Patched Flaws Under Active Exploitation
 `CVE-2026-58072 · exploited`
@@ -636,24 +710,6 @@ A new Android RAT called TZRat can livestream device screens without triggering 
 
 ## 2026-12-01
 
-### 🔴 CISA Adds TYPO3 CMS and Rejetto HFS Flaws to KEV
-`CVE-2026-125160, CVE-2026-61500 · EPSS 0.02 · CISA KEV`
-
-CISA added TYPO3 CMS CVE-2026-125160 (info disclosure) and Rejetto HTTP File Server CVE-2026-61500 (PRNG weakness leading to RCE) to its KEV catalog based on active exploitation.
-
-**Do:** Apply vendor mitigations for CVE-2026-125160 and CVE-2026-61500 per CISA BOD 26-04.
-
-[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-125160) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-61500) · [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/) · [The Record](https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs) · [SecurityWeek](https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/)
-
-### 🔴 Kedacom Phoenix Streaming Media Server Unrestricted File Upload RCE
-`CVE-2023-54425 · CVSS 9.8 · exploited`
-
-Kedacom Phoenix surveillance platform streaming media server through 1R2SP8Fix5L contains an unrestricted file upload vulnerability in the upload_fcgi endpoint exploited in the wild.
-
-**Do:** Apply vendor patches or restrict access to the upload endpoint.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2023-54425)
-
 ### 🔴 Canada NEXCOL Export Permit System Breached
 `exploited`
 
@@ -669,51 +725,6 @@ WhatsApp urges iOS users to update their devices following the discovery of malw
 **Do:** Update Apple iOS to the latest version immediately.
 
 [The Hacker News](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html) · [SecurityWeek](https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/)
-
-### 🟠 Active Exploitation of WordPress WP Rocket RCE Flaw CVE-2026-125812
-`CVE-2026-125812 · EPSS 0.01 · exploited`
-
-Threat actors are actively exploiting a critical remote code execution vulnerability, CVE-2026-125812, in the WP Rocket caching plugin for WordPress.
-
-**Do:** Update WP Rocket immediately to the latest patched version.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/) · [The Hacker News](https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html) · [SecurityWeek](https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/)
-
-### 🟠 FreeIPA krbPrincipalMatch Whitespace Privilege Escalation Flaw
-`CVE-2026-107934 · CVSS 9.1`
-
-FreeIPA contains a privilege escalation vulnerability where insignificant whitespace in principal names allows service principals to impersonate protected accounts like admin.
-
-**Do:** Apply FreeIPA security updates as provided by your vendor.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-107934)
-
-### 🟠 FreeIPA Predictable NT Hash Generation Authentication Flaw
-`CVE-2026-108122 · CVSS 9.8`
-
-FreeIPA assigns a predictable all-zero value to the ipaNTHash attribute when NT hash generation is disabled, allowing Samba NTLM pass-the-hash authentication without a password.
-
-**Do:** Apply FreeIPA patches addressing the NTHash behavior.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-108122)
-
-### 🟠 OpenShift-apiserver TemplateInstance Authorization Flaw
-`CVE-2026-140094 · CVSS 9.9`
-
-Incomplete authorization checks in openshift-apiserver TemplateInstance instantiation allow authenticated users with standard roles to specify arbitrary privileged group memberships.
-
-**Do:** Upgrade openshift-apiserver to patched versions.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-140094)
-
-### 🟠 PyTables Remote Code Execution via Auto-Unpickled HDF5 Attributes
-`CVE-2026-134019 · CVSS 9.8 · EPSS 0.01`
-
-PyTables <= 3.12 automatically unpickles certain HDF5 metadata attributes without allowlists, enabling remote code execution when opening malicious .h5 files.
-
-**Do:** Upgrade PyTables beyond version 3.12 and avoid opening untrusted HDF5 files.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-3r7g-mq96-7hhc)
 
 ### 🟠 Linux Kernel USB2Shell Local Root Vulnerability
 
@@ -731,46 +742,6 @@ Nextgen Healthcare Mirth Connect BridgeLink versions prior to 26.3.1 contain def
 **Do:** Upgrade Mirth Connect BridgeLink to version 26.3.1 or later.
 
 [CISA Advisories](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01)
-
-### 🟠 Pion DTLS Signature Scheme Confusion Peer Impersonation Vulnerability
-`CVE-2026-135388 · CVSS 9.1 · EPSS 0.00`
-
-Pion DTLS v2 and v3 fail to validate that a handshake signature scheme matches the certificate's public key type, allowing an attacker to bypass private key proof of possession and impersonate peers.
-
-**Do:** Upgrade github.com/pion/dtls/v2 and v3 to patched versions.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-7c2r-jhm9-43vf)
-
-### 🟠 Tinyauth Nginx Authentication Bypass via X-Original-URL Header
-`CVE-2026-137182 · CVSS 9.1`
-
-Tinyauth's Nginx forward-auth endpoint trusts the client-supplied X-Original-URL header, allowing attackers to bypass authentication or access restrictions.
-
-**Do:** Configure Nginx or Nginx Proxy Manager to overwrite or remove the client-supplied X-Original-URL header.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-vx8c-f5hh-c8pf)
-
-### 🟠 RabbitMQ OAuth2 Management Plugin Authentication Bypass Flaw
-
-A critical vulnerability in RabbitMQ allows unauthenticated users with access to the management port to mint privileged access tokens on deployments using the OAuth2 login. Fixed in versions 4.4.1 and 4.3.8.
-
-**Do:** Upgrade RabbitMQ to version 4.4.1 or 4.3.8 and restrict management port access.
-
-[The Hacker News](https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html)
-
-### 🟠 React2Keys Campaign Steals Credentials Across 400 Organizations
-`exploited`
-
-An automated AI-powered credential theft campaign dubbed React2Keys has stolen over 50,000 credentials from 19,000 hosts across 400 organizations.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/) · [SecurityWeek](https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/)
-
-### 🟠 Ghana Central Bank Warns of Cyberattacks Impacting Financial System
-`exploited`
-
-Ghana's central bank issued warnings regarding multiple cybersecurity incidents impacting dozens of banks and causing banking disruptions.
-
-[The Record](https://therecord.media/ghana-cyberattack-financial-system)
 
 ### 🟠 WAVLINK WL-WN530BE1-A Buffer Overflow CVE-2026-140042
 `CVE-2026-140042 · CVSS 9.9 · EPSS 0.01`
@@ -797,24 +768,6 @@ cross-spawn on Windows improperly escapes arguments when spawning batch files ot
 
 [GitHub Advisory](https://github.com/advisories/GHSA-ghv9-86vm-4v8m)
 
-### 🟠 MY ERP SQL Injection Vulnerability CVE-2026-137903
-`CVE-2026-137903 · CVSS 9.8`
-
-Yirmibeş Yazılım MY ERP before 1.204 contains an SQL injection vulnerability allowing unauthenticated or authenticated database manipulation.
-
-**Do:** Upgrade MY ERP to version 1.204 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137903)
-
-### 🟠 Jupyter MCP Server Host-Header Spoof Authentication Bypass
-`CVE-2026-137189 · CVSS 9.3`
-
-Jupyter MCP Server relies on the client-supplied Host header rather than TCP peer addresses for localhost checks, allowing request forgery bypasses on management routes.
-
-**Do:** Update jupyter-mcp-server to the latest patched version.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-f8rf-rcrx-h6r9)
-
 ### 🟠 Japanese Power Company JERA Discloses Data Breach
 `exploited`
 
@@ -828,13 +781,6 @@ Japan's JERA suffered a data breach where hackers stole 400 records containing e
 Attackers flooded Hugging Face Spaces and GitHub with over 5,000 fake game-cheat pages distributing credential-stealing malware.
 
 [The Hacker News](https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html)
-
-### 🟠 Turnitin and BilimClass Platforms Confirm Cyberattacks and Data Exposure
-`exploited`
-
-Education technology company Turnitin confirmed unauthorized access to systems between October 1 and November 23 exposing student data, alongside a breach at Kazakh software BilimClass.
-
-[The Record](https://therecord.media/kazakhstan-bilimclass-second-breach) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/)
 
 ### 🟠 EDK II Network-Boot UEFI Secure Boot Bypass Flaw
 `CVE-2026-97631 · EPSS 0.01`
@@ -876,54 +822,4 @@ Fake applications disguised as 2FA tools and AI image upscalers on the Microsoft
 Cook County Illinois Circuit Court and Alabama's state pension system experienced cybersecurity incidents and outages.
 
 [The Record](https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site)
-
-### 🟠 German Drugstore dm Discloses Bazaarvoice Third-Party Data Breach
-`exploited`
-
-German retailer dm informed customers that personal information was exposed following a data breach at third-party review provider Bazaarvoice.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/)
-
-### 🟠 Pacific Blue Cross Investigates Cyberattack and Outage
-`exploited`
-
-Canadian insurance provider Pacific Blue Cross took its website offline while investigating a major cyber incident affecting internal systems.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/)
-
-### 🟠 389 Directory Server VLV Information Disclosure Vulnerability
-`CVE-2026-115422 · CVSS 9.8`
-
-389 Directory Server evaluates LDAP search filters during Virtual List View construction without enforcing attribute access controls, disclosing protected values via contentCount changes.
-
-**Do:** Apply updates to 389 Directory Server.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-115422)
-
-### 🟠 FreeIPA SMB NTLM Authentication Lockout Bypass Flaw
-`CVE-2026-90958 · CVSS 9.1`
-
-FreeIPA fails to increment account-lockout failure counters during SMB/NTLM authentication attempts, permitting unlimited password-guessing attacks over SMB.
-
-**Do:** Apply FreeIPA patches for account lockout enforcement.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-90958)
-
-### 🟠 NukeViet CMS Stored XSS via Internal DTD Entities in SVG Uploads
-`CVE-2026-94567 · CVSS 9.3 · EPSS 0.01`
-
-NukeViet CMS contains a stored XSS vulnerability where uploaded SVG files containing hidden script elements inside internal DTD entities bypass sanitization.
-
-**Do:** Update NukeViet CMS to the latest patched version.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-cp55-wmv6-wxpp)
-
-### 🟠 NukeViet CMS Unauthenticated Stored XSS in Contact Module
-`CVE-2026-94565 · CVSS 9.3 · EPSS 0.01`
-
-An HTML parser differential in NukeViet's input filter allows unauthenticated users to inject malicious JavaScript via the Contact module.
-
-**Do:** Update NukeViet CMS to the latest patched version.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-662q-v5rm-78gm)
 
