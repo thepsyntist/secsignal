@@ -1,5 +1,740 @@
 [
  {
+  "key": "kev:CVE-2026-145717",
+  "tier": "act",
+  "score": 92,
+  "headline": "F5 BIG-IP APM Eval Injection Vulnerability CVE-2026-145717",
+  "tldr": "F5 BIG-IP Access Policy Manager contains an eval injection flaw when VDI profiles are configured, allowing unauthenticated remote attackers to execute arbitrary code via crafted requests. It is actively exploited.",
+  "action": "Apply the vendor patch immediately.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-145717"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "f5",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-131530",
+  "tier": "act",
+  "score": 92,
+  "headline": "Cisco Secure Email Gateway Eval Injection CVE-2026-131530",
+  "tldr": "Cisco AsyncOS for Secure Email Gateway contains an eval injection vulnerability in email-header parsing logic, allowing unauthenticated remote attackers to achieve root-level command execution via crafted emails.",
+  "action": "Apply the latest Cisco AsyncOS updates.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-131530"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "cisco",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw",
+  "tier": "act",
+  "score": 87,
+  "headline": "Ivanti ITSM Remote Code Execution Vulnerability",
+  "tldr": "Ivanti patched a maximum-severity remote code execution flaw in its IT Service Management platforms, which has already seen active exploit attempts in the wild.",
+  "action": "Upgrade Ivanti ITSM platforms immediately.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "ivanti",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-52910",
+  "tier": "act",
+  "score": 84,
+  "headline": "Linux Kernel BPF Reuseport Use-After-Free CVE-2026-52910",
+  "tldr": "A race condition in the Linux Kernel BPF reuseport mechanism leads to use-after-free and memory corruption, allowing local attackers to escalate privileges to root. The vulnerability is actively exploited.",
+  "action": "Apply kernel updates provided by your Linux distributor.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-52910"
+  ],
+  "cvss": null,
+  "epss": 0.00157,
+  "watch": "linux kernel",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-144435",
+  "tier": "act",
+  "score": 76,
+  "headline": "F5 AI Guardrails and Red Team SSRF Vulnerability CVE-2026-144435",
+  "tldr": "F5 AI Guardrails and Red Team contain a server-side request forgery vulnerability when non-default settings are enabled, allowing authenticated administrators to target local network services.",
+  "action": "Update F5 AI Guardrails and review non-default settings.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-144435"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "f5",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-45f2-5q3r-xgg6",
+  "tier": "act",
+  "score": 72,
+  "headline": "ZITADEL Unauthenticated Passkey Enrollment CVE-2026-110796",
+  "tldr": "ZITADEL hosted login UIs allowed unauthenticated attackers knowing a valid login name to register an attacker-controlled passkey before primary factor verification, leading to account takeover.",
+  "action": "Update ZITADEL to patched versions.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-110796"
+  ],
+  "cvss": 9.3,
+  "epss": 0.00935,
+  "watch": "github",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-45f2-5q3r-xgg6"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-738m-7888-jfv8",
+  "tier": "act",
+  "score": 72,
+  "headline": "ZITADEL External IdP Callback Pre-Hijacking CVE-2026-110801",
+  "tldr": "ZITADEL Login V1 UI allowed unauthenticated attackers to pre-create accounts bound to external IdPs using forged identity fields, resulting in account pre-hijacking.",
+  "action": "Update ZITADEL and review external authentication flows.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-110801"
+  ],
+  "cvss": 9.1,
+  "epss": 0.01105,
+  "watch": "github",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-738m-7888-jfv8"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-6mpw-63xj-mghh",
+  "tier": "act",
+  "score": 72,
+  "headline": "enclave-vm Sandbox Escape via value-sanitizer CVE-2026-85283",
+  "tldr": "The enclave-vm package for Node.js contains a sandbox escape vulnerability in value-sanitizer where array mapping leaks host callbacks, allowing arbitrary code execution.",
+  "action": "Upgrade npm:enclave-vm to a patched release.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-103934",
+   "CVE-2026-85283"
+  ],
+  "cvss": 10.0,
+  "epss": 0.00825,
+  "watch": "github",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-6mpw-63xj-mghh"
+   },
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-r2vf-x7cg-3g52"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-grmc-r8vw-226r",
+  "tier": "act",
+  "score": 72,
+  "headline": "enclave-vm Sandbox Escape via callTool Promise CVE-2026-85282",
+  "tldr": "enclave-vm fails to wrap function-call results in its secure proxy, allowing leaked unwrapped host promises and sandbox escape.",
+  "action": "Upgrade npm:enclave-vm to a patched version.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-85282"
+  ],
+  "cvss": 10.0,
+  "epss": 0.00597,
+  "watch": "github",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-grmc-r8vw-226r"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-23871",
+  "tier": "act",
+  "score": 71,
+  "headline": "Meta WhatsApp Input Validation Flaw CVE-2026-23871",
+  "tldr": "WhatsApp contained an improper input validation vulnerability allowing targets' devices to leak IP information to an attacker via crafted Click to WhatsApp ad-reply messages.",
+  "action": "Update WhatsApp to the latest version.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-23871"
+  ],
+  "cvss": null,
+  "epss": 0.0048,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Ivanti, SAP, and WatchGuard Critical Patches",
+  "tldr": "Ivanti, SAP, and WatchGuard released patches for critical enterprise software flaws, including multiple CVSS 10.0 vulnerabilities requiring no authentication.",
+  "action": "Apply vendor patches for Ivanti, SAP, and WatchGuard products.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "ivanti",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Latitude.sh Breach Affects Customer Servers",
+  "tldr": "",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+  "tier": "watch",
+  "score": 69,
+  "headline": "TURNTAG Malware Modifies Settings on Internet-Exposed Rockwell PLCs",
+  "tldr": "TURNTAG ICS malware has been deployed against internet-exposed Rockwell Automation PLCs in water, wastewater, oil and gas, and manufacturing sectors.",
+  "action": "Ensure industrial control systems and PLCs are not directly exposed to the internet.",
+  "category": "malware",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-147482",
+  "tier": "watch",
+  "score": 67,
+  "headline": "ABUS Secvest Integrated Web Server Buffer Overflow CVE-2026-147482",
+  "tldr": "ABUS Secvest up to version 3.01.31 contains a stack-based buffer overflow in its integrated web server, with a public exploit available.",
+  "action": "Upgrade ABUS Secvest to version 3.01.32.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-147482"
+  ],
+  "cvss": 10.0,
+  "epss": 0.01147,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147482"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-135499",
+  "tier": "watch",
+  "score": 67,
+  "headline": "JSONPath Plus Sandbox Escape Vulnerability CVE-2026-135499",
+  "tldr": "JSONPath Plus before 11.0.1 contains a sandbox escape in its safe evaluator allowing arbitrary JavaScript execution in Node.js processes.",
+  "action": "Upgrade jsonpath-plus to version 11.0.1 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-135499"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135499"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-147791",
+  "tier": "watch",
+  "score": 67,
+  "headline": "OpenL Studio Expression Language Injection CVE-2026-147791",
+  "tldr": "OpenL Studio before 7.0.0 contains an expression language injection flaw allowing unauthenticated remote attackers to execute arbitrary OS commands.",
+  "action": "Upgrade OpenL Studio to version 7.0.0 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-147791"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147791"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-147792",
+  "tier": "watch",
+  "score": 67,
+  "headline": "OpenL Studio Code Injection via Excel Comparison CVE-2026-147792",
+  "tldr": "OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in its anonymous Excel comparison endpoint, allowing OS command execution.",
+  "action": "Upgrade OpenL Studio to version 7.0.0 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-147792"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147792"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Windows IIS2Bleed Memory Disclosure CVE-2026-145705",
+  "tldr": "A vulnerability dubbed IIS2Bleed in Windows IIS allows unauthenticated remote attackers to read server memory and steal ASP.NET keys, potentially leading to RCE.",
+  "action": "Apply Microsoft security updates for IIS2Bleed.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-145705"
+  ],
+  "cvss": null,
+  "epss": 0.01317,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Researchers Chain Four gVisor Flaws for Container Escape and Root Access",
+  "tldr": "A chain of four vulnerabilities in Google's gVisor sandbox allows malicious container images to break out and execute code as root on the host machine in default configurations.",
+  "action": "Update gVisor to the latest version containing patches for the sandbox escape vulnerabilities.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+  "tier": "watch",
+  "score": 61,
+  "headline": "glibc Local Privilege Escalation Flaw CVE-2026-136270",
+  "tldr": "A long-standing flaw in the GNU C Library (glibc) affecting versions 2.2 and above allows local attackers to gain elevated privileges through setuid programs.",
+  "action": "Update glibc via Ubuntu or Debian package managers.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-136270"
+  ],
+  "cvss": null,
+  "epss": 0.00144,
+  "watch": "glibc",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Emperador Ransomware Uses SystemKiller to Disable Security Products",
+  "tldr": "The Emperador ransomware group is utilizing a custom, Microsoft-signed tool called SystemKiller to disable security products from 30 vendors prior to encrypting files.",
+  "action": "Monitor for and block SystemKiller tool execution and unauthorized use of Microsoft-signed helper binaries.",
+  "category": "malware",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/texas-bank-cyberattack-ransomware",
+  "tier": "watch",
+  "score": 61,
+  "headline": "International Bank of Commerce Discloses Customer Data Theft",
+  "tldr": "International Bank of Commerce reported that hackers stole Social Security numbers and account details of customers during a November cybersecurity incident.",
+  "action": "Monitor accounts for potential fraudulent activity if affected by the breach.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/texas-bank-cyberattack-ransomware"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "rss:https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Munich Re Group Companies Hit by Cyberattacks",
+  "tldr": "Reinsurance giant Munich Re took internet-facing systems offline globally following cyberattacks and is investigating potential customer data compromise.",
+  "action": "Audit exposed perimeter systems and review incident response readiness.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Caspian Raven Hackers Target 36 Entities in Espionage Campaign",
+  "tldr": "A Russia-linked threat group tracked as Caspian Raven targeted energy, defense, government, and aviation organizations across Central Asia and the Caucasus.",
+  "action": "Review indicators of compromise associated with Caspian Raven espionage campaigns.",
+  "category": "malware",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-148486",
+  "tier": "watch",
+  "score": 59,
+  "headline": "AREC CI-T10 Camera Insecure Default Settings CVE-2026-148486",
+  "tldr": "AREC CI-T10 Auto-Tracking PTZ Conferencing Camera has insecure default settings allowing unauthenticated remote attackers to modify settings and reboot the system.",
+  "action": "Apply configuration hardening or vendor firmware updates.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-148486"
+  ],
+  "cvss": 9.8,
+  "epss": 0.00689,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148486"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-148948",
+  "tier": "watch",
+  "score": 59,
+  "headline": "C-COM iNetVu 7715 Firmware Missing Auth CVE-2026-148948",
+  "tldr": "C-COM Satellite Systems iNetVu 7715 Firmware before 9.11.1.1 lacks authentication for web management antenna control functions, enabling remote disruption.",
+  "action": "Update C-COM iNetVu firmware to version 9.11.1.1 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-148948"
+  ],
+  "cvss": 9.1,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148948"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-hw87-7mx2-47cw",
+  "tier": "watch",
+  "score": 59,
+  "headline": "GeoServer ImageMosaic REST API RCE CVE-2024-35233",
+  "tldr": "GeoServer REST API allows administrators to create ImageMosaic stores with arbitrary file locations, enabling remote code execution via JSP file uploads.",
+  "action": "Upgrade GeoServer and restrict REST API access.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2024-35233"
+  ],
+  "cvss": 9.1,
+  "epss": 0.01682,
+  "watch": "",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-hw87-7mx2-47cw"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data",
+  "tier": "watch",
+  "score": 53,
+  "headline": "ClickFix Campaign Delivers OpenCode AI Agent Malware",
+  "tldr": "A ClickFix campaign targeting crypto users abuses the legitimate OpenCode app to install malicious scripts and steal data via AI agents on Windows.",
+  "action": "Audit endpoints for unauthorized OpenCode installations and scripts.",
+  "category": "malware",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/japan-cyberattack-political-party",
+  "tier": "watch",
+  "score": 53,
+  "headline": "Japan's DPP Discloses Member Data Breach via Management System Flaw",
+  "tldr": "Japan's Democratic Party for the People (DPP) suffered a data breach affecting nearly 900 members after attackers exploited a vulnerability in its membership management system.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/japan-cyberattack-political-party"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
+  "key": "rss:https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year",
+  "tier": "watch",
+  "score": 48,
+  "headline": "Siemens and Schneider Electric Release December ICS Patches",
+  "tldr": "Siemens and Schneider Electric published advisories for December Patch Tuesday, addressing multiple vulnerabilities in industrial control systems.",
+  "action": "Apply available firmware and software patches for Siemens and Schneider Electric products.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/"
+   }
+  ],
+  "first_seen": "2026-12-09T21:18:27+00:00",
+  "updated": "2026-12-09T21:18:27+00:00"
+ },
+ {
   "key": "rss:https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day",
   "tier": "act",
   "score": 79,
@@ -48,10 +783,14 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html"
    }
   ],
   "first_seen": "2026-12-09T04:51:54+00:00",
-  "updated": "2026-12-09T04:51:54+00:00"
+  "updated": "2026-12-09T21:18:27+00:00"
  },
  {
   "key": "rss:https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports",
@@ -303,10 +1042,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/"
    }
   ],
   "first_seen": "2026-12-08T18:43:59+00:00",
-  "updated": "2026-12-08T18:43:59+00:00"
+  "updated": "2026-12-09T21:18:27+00:00"
  },
  {
   "key": "rss:https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
@@ -357,10 +1100,14 @@
    {
     "source": "The Record",
     "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/"
    }
   ],
   "first_seen": "2026-12-08T18:43:59+00:00",
-  "updated": "2026-12-08T18:43:59+00:00"
+  "updated": "2026-12-09T21:18:27+00:00"
  },
  {
   "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
@@ -681,14 +1428,14 @@
  },
  {
   "key": "nvd:CVE-2026-142748",
-  "tier": "watch",
+  "tier": "act",
   "score": 59,
-  "headline": ".NET Framework Code Injection Vulnerability CVE-2026-142748",
+  "headline": "Now exploited: .NET Framework Code Injection Vulnerability CVE-2026-142748",
   "tldr": "Improper control of code generation in .NET Framework allows unauthorized attackers to execute code over a network.",
   "action": "Apply the latest Microsoft .NET updates.",
   "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
+  "exploited": true,
+  "kev": true,
   "cves": [
    "CVE-2026-142748"
   ],
@@ -699,10 +1446,38 @@
    {
     "source": "NVD",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
+   },
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record"
    }
   ],
   "first_seen": "2026-12-08T18:43:59+00:00",
-  "updated": "2026-12-08T18:43:59+00:00"
+  "updated": "2026-12-09T21:18:27+00:00"
  },
  {
   "key": "nvd:CVE-2026-144371",
@@ -847,10 +1622,14 @@
    {
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/"
    }
   ],
   "first_seen": "2026-12-08T18:43:59+00:00",
-  "updated": "2026-12-08T18:43:59+00:00"
+  "updated": "2026-12-09T21:18:27+00:00"
  },
  {
   "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
@@ -14946,31 +15725,6 @@
   "updated": "2026-11-10T20:53:39+00:00"
  },
  {
-  "key": "kev:CVE-2026-116779",
-  "tier": "act",
-  "score": 87,
-  "headline": "SignalWire FreeSwitch Code Injection Vulnerability (CVE-2026-116779)",
-  "tldr": "SignalWire FreeSwitch contains a code injection vulnerability enabling configuration/credential disclosure, call control, and command execution. The flaw is actively exploited and listed in CISA KEV.",
-  "action": "Apply vendor mitigations immediately or discontinue use of the product per CISA KEV guidelines.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2026-116779"
-  ],
-  "cvss": null,
-  "epss": 0.01299,
-  "watch": "",
-  "links": [
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116779"
-   }
-  ],
-  "first_seen": "2026-11-09T20:50:26+00:00",
-  "updated": "2026-11-09T20:50:26+00:00"
- },
- {
   "key": "rss:https://thehackernews.com/2026/11/hackers-exploit-quboles-trusted-aws.html",
   "tier": "act",
   "score": 77,
@@ -15002,315 +15756,6 @@
   "updated": "2026-11-10T20:53:39+00:00"
  },
  {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/russian-cloud-firm-beget-rebuilds-from-scratch-after-data-wiper-attack",
-  "tier": "watch",
-  "score": 69,
-  "headline": "Russian Cloud Provider Beget Rebuilds After Wiper Attack",
-  "tldr": "Russian cloud services provider Beget was forced to rebuild its cloud infrastructure from scratch following a data-wiping malware attack.",
-  "action": "",
-  "category": "outage",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/russian-cloud-firm-beget-rebuilds-from-scratch-after-data-wiper-attack/"
-   }
-  ],
-  "first_seen": "2026-11-09T20:50:26+00:00",
-  "updated": "2026-11-09T20:50:26+00:00"
- },
- {
-  "key": "rss:https://www.securityweek.com/plex2shell-exploited-against-qnap-nas-users",
-  "tier": "watch",
-  "score": 69,
-  "headline": "Plex2Shell Exploit Chain Targeted Against QNAP NAS Users",
-  "tldr": "Threat actors are actively exploiting a four-flaw exploit chain targeting the Plex Media Server application on QNAP NAS devices.",
-  "action": "Audit QNAP NAS devices and update Plex Media Server applications.",
-  "category": "exploitation",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/plex2shell-exploited-against-qnap-nas-users/"
-   }
-  ],
-  "first_seen": "2026-11-09T20:50:26+00:00",
-  "updated": "2026-11-09T20:50:26+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/hackers-compromise-etherspheres-bee-js.html",
-  "tier": "watch",
-  "score": 69,
-  "headline": "Ethersphere bee-js and Swarm Desktop Compromised for Malware",
-  "tldr": "Attackers compromised release automation to publish malicious versions bee-js 13.3.0 and Swarm Desktop 0.56.2, which steal wallet keys and install backdoors.",
-  "action": "Downgrade or remove affected versions of bee-js and Swarm Desktop and check for compromised crypto wallets.",
-  "category": "supply_chain",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/hackers-compromise-etherspheres-bee-js.html"
-   }
-  ],
-  "first_seen": "2026-11-09T20:50:26+00:00",
-  "updated": "2026-11-09T20:50:26+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/web3auth-flaw-exploited-to-steal-keplr.html",
-  "tier": "watch",
-  "score": 69,
-  "headline": "Web3Auth Flaw Exploited to Steal Keplr Crypto Wallets",
-  "tldr": "Attackers exploited a security flaw in Web3Auth used by Keplr for Google and Apple sign-in to steal funds from crypto wallets.",
-  "action": "Review Web3Auth integrations and monitor crypto wallet security.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/web3auth-flaw-exploited-to-steal-keplr.html"
-   }
-  ],
-  "first_seen": "2026-11-09T20:50:26+00:00",
-  "updated": "2026-11-09T20:50:26+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/lnbits-urges-all-operators-to-shut-down.html",
-  "tier": "watch",
-  "score": 69,
-  "headline": "LNbits Urges Server Shutdown Amid Active Exploitation Attacks",
-  "tldr": "The LNbits Bitcoin Lightning wallet project urged operators to shut down servers immediately due to a wave of attacks exploiting new accounts to drain funds.",
-  "action": "Shut down LNbits servers immediately until security fixes are released and applied.",
-  "category": "outage",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/lnbits-urges-all-operators-to-shut-down.html"
-   }
-  ],
-  "first_seen": "2026-11-09T20:50:26+00:00",
-  "updated": "2026-11-09T20:50:26+00:00"
- },
- {
-  "key": "nvd:CVE-2026-124079",
-  "tier": "watch",
-  "score": 67,
-  "headline": "rConfig Core and Pro Deserialization RCE Vulnerability (CVE-2026-124079)",
-  "tldr": "rConfig Core 8.0.0 before 8.2.19 and rConfig Pro before 8.4.1 contain a deserialization vulnerability allowing unauthenticated network attackers to execute arbitrary code via Redis-backed Laravel Horizon queues.",
-  "action": "Upgrade rConfig Core to 8.2.19+ and rConfig Pro to 8.4.1+.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-124079"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124079"
-   }
-  ],
-  "first_seen": "2026-11-09T20:50:26+00:00",
-  "updated": "2026-11-09T20:50:26+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/default-adminadmin-server-password.html",
-  "tier": "watch",
-  "score": 64,
-  "headline": "Automaker Apps Vulnerable via Default ForgeRock Credentials",
-  "tldr": "Researchers found default admin credentials on ForgeRock identity servers used by two car brands, allowing complete account takeover, remote door unlocking, and engine starting.",
-  "action": "Change default credentials on identity provider servers and enforce strict authentication policies.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/default-adminadmin-server-password.html"
-   }
-  ],
-  "first_seen": "2026-11-09T20:50:26+00:00",
-  "updated": "2026-11-09T20:50:26+00:00"
- },
- {
-  "key": "rss:https://therecord.media/cyberattack-germany-ai-mittwald",
-  "tier": "watch",
-  "score": 61,
-  "headline": "German Web Host Breached via AI Assistant Integration Interface",
-  "tldr": "A German web hosting company was breached after attackers exploited an interface designed to connect customer accounts with AI assistants.",
-  "action": "",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/cyberattack-germany-ai-mittwald"
-   }
-  ],
-  "first_seen": "2026-11-09T20:50:26+00:00",
-  "updated": "2026-11-09T20:50:26+00:00"
- },
- {
-  "key": "rss:https://www.securityweek.com/3-million-people-hit-by-frontline-education-data-breach",
-  "tier": "watch",
-  "score": 61,
-  "headline": "Frontline Education Data Breach Affects Over 3 Million",
-  "tldr": "Frontline Education reported that an August data breach impacted over 3 million school district staff and students.",
-  "action": "",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/3-million-people-hit-by-frontline-education-data-breach/"
-   }
-  ],
-  "first_seen": "2026-11-09T20:50:26+00:00",
-  "updated": "2026-11-09T20:50:26+00:00"
- },
- {
-  "key": "nvd:CVE-2026-119756",
-  "tier": "watch",
-  "score": 59,
-  "headline": "Tasmota Heap Out-of-Bounds Write Vulnerability (CVE-2026-119756)",
-  "tldr": "Tasmota through 16.0.0 contains a heap out-of-bounds write vulnerability in SendReceiveDeviceGroupMessage() allowing local network attackers to corrupt memory via UDP port 4447.",
-  "action": "Apply patch from commit e97e1e4 or update Tasmota.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-119756"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119756"
-   }
-  ],
-  "first_seen": "2026-11-09T20:50:26+00:00",
-  "updated": "2026-11-09T20:50:26+00:00"
- },
- {
-  "key": "ghsa:GHSA-p2mm-64f6-gmpp",
-  "tier": "watch",
-  "score": 59,
-  "headline": "fastapi-code-generator Import-Time RCE via Route Path (CVE-2026-63471)",
-  "tldr": "fastapi-code-generator 0.8.0 emits unescaped route paths into decorators, allowing import-time remote code execution when generated code is loaded by an ASGI server.",
-  "action": "Update fastapi-code-generator and audit generated application code.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-63471"
-  ],
-  "cvss": 9.3,
-  "epss": 0.00312,
-  "watch": "",
-  "links": [
-   {
-    "source": "GitHub Advisory",
-    "url": "https://github.com/advisories/GHSA-p2mm-64f6-gmpp"
-   }
-  ],
-  "first_seen": "2026-11-09T20:50:26+00:00",
-  "updated": "2026-11-09T20:50:26+00:00"
- },
- {
-  "key": "ghsa:GHSA-6xmv-cjr5-w3q8",
-  "tier": "watch",
-  "score": 59,
-  "headline": "fastapi-code-generator Import-Time RCE via Status Code (CVE-2026-63469)",
-  "tldr": "fastapi-code-generator 0.8.0 emits unescaped response status-code keys into decorator response dictionaries, allowing import-time code execution when generated code is loaded.",
-  "action": "Update fastapi-code-generator and audit generated application code.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-63469"
-  ],
-  "cvss": 9.3,
-  "epss": 0.00312,
-  "watch": "",
-  "links": [
-   {
-    "source": "GitHub Advisory",
-    "url": "https://github.com/advisories/GHSA-6xmv-cjr5-w3q8"
-   }
-  ],
-  "first_seen": "2026-11-09T20:50:26+00:00",
-  "updated": "2026-11-09T20:50:26+00:00"
- },
- {
-  "key": "ghsa:GHSA-h667-4jj2-cgv4",
-  "tier": "watch",
-  "score": 59,
-  "headline": "fastapi-code-generator Call-Time RCE via Summary (CVE-2026-63470)",
-  "tldr": "fastapi-code-generator 0.8.0 emits unescaped operation summaries into docstrings, allowing code execution when the generated route handler endpoint is called.",
-  "action": "Update fastapi-code-generator and audit generated application code.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-63470"
-  ],
-  "cvss": 9.3,
-  "epss": 0.00468,
-  "watch": "",
-  "links": [
-   {
-    "source": "GitHub Advisory",
-    "url": "https://github.com/advisories/GHSA-h667-4jj2-cgv4"
-   }
-  ],
-  "first_seen": "2026-11-09T20:50:26+00:00",
-  "updated": "2026-11-09T20:50:26+00:00"
- },
- {
   "key": "rss:https://therecord.media/vanderbilt-cyberattack-ransomware-alert",
   "tier": "watch",
   "score": 53,
@@ -15338,29 +15783,6 @@
   "updated": "2026-11-10T04:10:32+00:00"
  },
  {
-  "key": "rss:https://www.securityweek.com/revolve-puts-data-breach-victim-count-at-1-5-million",
-  "tier": "watch",
-  "score": 53,
-  "headline": "Revolve Data Breach Impacts 1.5 Million Individuals",
-  "tldr": "Online fashion retailer Revolve disclosed that a September cyberattack affected more than 1.5 million individuals.",
-  "action": "",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/revolve-puts-data-breach-victim-count-at-1-5-million/"
-   }
-  ],
-  "first_seen": "2026-11-09T20:50:26+00:00",
-  "updated": "2026-11-09T20:50:26+00:00"
- },
- {
   "key": "rss:https://www.securityweek.com/amplifon-americas-data-breach-impacts-1-3-million",
   "tier": "watch",
   "score": 53,
@@ -15386,178 +15808,5 @@
   ],
   "first_seen": "2026-11-09T20:50:26+00:00",
   "updated": "2026-11-10T04:10:32+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/us-agencies-warn-refrigeration.html",
-  "tier": "watch",
-  "score": 61,
-  "headline": "U.S. Agencies Warn of Attacks on Industrial Refrigeration Controllers",
-  "tldr": "Threat actors are actively targeting unpatched or internet-accessible industrial refrigeration and cold-chain monitoring systems globally, potentially causing service disruptions, fire hazards, and inventory loss. U.S. government agencies issued an alert regarding these attacks.",
-  "action": "Audit industrial refrigeration controllers, disconnect them from the public internet, and apply available patches.",
-  "category": "advisory",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/us-agencies-warn-refrigeration.html"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/france-blames-iranian-hackers-for-supermarket-attacks-that-sparked-fires/"
-   },
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/france-blames-iran-for-fridge-cyberattacks"
-   }
-  ],
-  "first_seen": "2026-11-09T09:54:45+00:00",
-  "updated": "2026-11-09T20:50:26+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers",
-  "tier": "watch",
-  "score": 64,
-  "headline": "Iris Ohyama Cloud Service Breach Exposes 7.7 Million Records",
-  "tldr": "Japanese manufacturer Iris Ohyama disclosed that unauthorized access to a third-party cloud service exposed personal information of about 7.7 million people.",
-  "action": "Audit third-party cloud service integrations and monitor affected customer data.",
-  "category": "breach",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers/"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/iris-plaza-breach-may-have-exposed-data-of-7-7-million-customers/"
-   }
-  ],
-  "first_seen": "2026-11-08T16:43:37+00:00",
-  "updated": "2026-11-09T20:50:26+00:00"
- },
- {
-  "key": "nvd:CVE-2026-123218",
-  "tier": "act",
-  "score": 67,
-  "headline": "Now exploited: IBM Aspera Faspex Authorization Bypass Flaw (CVE-2026-123218)",
-  "tldr": "IBM Aspera Faspex versions 5.0.0 through 5.0.19 contain an authorization bypass vulnerability allowing an authorized user to craft specific messages and gain full administrative privileges.",
-  "action": "Upgrade IBM Aspera Faspex to the latest patched version.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2026-123218"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123218"
-   }
-  ],
-  "first_seen": "2026-11-07T08:54:06+00:00",
-  "updated": "2026-11-09T20:50:26+00:00"
- },
- {
-  "key": "kev:CVE-2026-19868",
-  "tier": "act",
-  "score": 84,
-  "headline": "SonicWall SonicOS SSLVPN Authentication Bypass Added to KEV",
-  "tldr": "CISA added CVE-2026-19868, a single-factor authentication vulnerability in SonicWall SonicOS SSLVPN that allows bypassing SAML and MFA controls, to its KEV catalog following active exploitation.",
-  "action": "Apply vendor-supplied patches immediately and review access logs for unauthorized SSLVPN sessions.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2026-19868"
-  ],
-  "cvss": null,
-  "epss": null,
-  "watch": "sonicwall",
-  "links": [
-   {
-    "source": "CISA Advisories",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/06/cisa-adds-one-known-exploited-vulnerability-catalog"
-   },
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19868"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/sonicwall-patches-exploited-sonicos-bug-that-weakens-vpn-logins/"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html"
-   }
-  ],
-  "first_seen": "2026-11-06T21:35:27+00:00",
-  "updated": "2026-11-09T09:54:45+00:00"
- },
- {
-  "key": "rss:https://arstechnica.com/security/2026/11/vulnerability-allows-attackers-to-log-into-some-linux-devices-sans-password",
-  "tier": "act",
-  "score": 82,
-  "headline": "Now exploited: OpenSSH Critical Long Password Authentication Bypass Flaw in Alpine Linux",
-  "tldr": "OpenSSH version 10.6p2 fixes a critical flaw affecting certain Alpine Linux configurations where long passwords can bypass authentication on accounts with no password.",
-  "action": "Upgrade OpenSSH to version 10.6p2 or later on affected Alpine Linux servers.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2026-123158"
-  ],
-  "cvss": null,
-  "epss": null,
-  "watch": "openssh",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/openssh-issues-emergency-fix-for-flaw.html"
-   },
-   {
-    "source": "Ars Technica",
-    "url": "https://arstechnica.com/security/2026/11/vulnerability-allows-attackers-to-log-into-some-linux-devices-sans-password/"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/openssh-rushes-patches-for-sshole-authentication-bypass/"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/hackers-exploited-openssh-sshole-flaw.html"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/hackers-exploiting-sshole-authentication-bypass-in-openssh/"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-sshole-openssh-flaw-to-breach-linux-systems/"
-   },
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123158"
-   }
-  ],
-  "first_seen": "2026-11-05T23:42:31+00:00",
-  "updated": "2026-11-09T20:50:26+00:00"
  }
 ]
