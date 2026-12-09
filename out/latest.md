@@ -2,6 +2,97 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-09
+
+### 🔴 Microsoft December 2026 Patch Tuesday fixes 1,541 flaws and zero-days
+`exploited`
+
+Microsoft's December 2026 Patch Tuesday addresses 1,541 vulnerabilities, including two zero-days exploited in attacks.
+
+**Do:** Apply the December 2026 security updates across all supported Windows systems.
+
+[SecurityWeek](https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/) · [BleepingComputer](https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/) · [Krebs on Security](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
+
+### 🟠 ExtendThemes WordPress Plugins Poisoned in Supply Chain Attack
+`exploited`
+
+A supply chain attack poisoned eight ExtendThemes WordPress plugins to inject malicious JavaScript and create rogue admin accounts.
+
+**Do:** Audit WordPress installations for unauthorized administrator accounts and update affected plugins.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/)
+
+### 🟠 Texas Workforce Commission Portal Offline Amid Account Hijacks
+`exploited`
+
+The Texas Workforce Commission took its unemployment portal offline after attackers hijacked user accounts and changed profile details.
+
+**Do:** Review user accounts for unauthorized changes if managing credentials on affected platforms.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/)
+
+### 🟠 MongoDB Node.js Driver SRV Validation Flaw CVE-2026-126837
+`CVE-2026-126837 · CVSS 9.1 · EPSS 0.00`
+
+The npm mongodb driver contains a vulnerability where crafted SRV records can redirect database traffic to attacker-controlled hosts.
+
+**Do:** Upgrade mongodb Node.js driver to v7.8.0 or use 'mongodb://' connection strings.
+
+[GitHub Advisory](https://github.com/advisories/GHSA-qmhq-mh7j-xr7c)
+
+### 🟠 Adobe Experience Manager XXE Vulnerability CVE-2026-141500
+`CVE-2026-141500 · CVSS 9.0`
+
+Adobe Experience Manager contains an XXE vulnerability (CVE-2026-141500) that can lead to arbitrary code execution.
+
+**Do:** Apply the latest security patches from Adobe for Experience Manager.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141500)
+
+### 🟠 Adobe Experience Manager Code Injection Flaw CVE-2026-141501
+`CVE-2026-141501 · CVSS 9.9`
+
+Adobe Experience Manager is affected by a code injection vulnerability (CVE-2026-141501) allowing low-privileged attackers to execute arbitrary code.
+
+**Do:** Apply the latest patches provided by Adobe.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141501)
+
+### 🟠 Adobe Dreamweaver OS Command Injection CVE-2026-141165
+`CVE-2026-141165, CVE-2026-141475 · CVSS 9.6`
+
+Dreamweaver Desktop contains an OS Command Injection vulnerability (CVE-2026-141165) leading to remote code execution.
+
+**Do:** Update Dreamweaver Desktop to the latest patched version.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141165) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141475)
+
+### 🟠 Adobe Experience Manager Forms JEE SSRF Flaw CVE-2026-132874
+`CVE-2026-132874 · CVSS 9.6`
+
+Adobe Experience Manager Forms JEE is affected by an SSRF vulnerability (CVE-2026-132874) enabling privilege escalation.
+
+**Do:** Apply the appropriate security updates from Adobe.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132874)
+
+### 🟠 Gogs Arbitrary File Write via Argument Injection CVE-2026-82401
+`CVE-2026-82401 · CVSS 9.6 · EPSS 0.01`
+
+Gogs is affected by an argument injection vulnerability in DiffBinary allowing arbitrary file writes via pull requests.
+
+**Do:** Update Gogs to the latest patched version.
+
+[GitHub Advisory](https://github.com/advisories/GHSA-2grc-qr7q-6m36)
+
+### 🟠 LawfulRAT Rust-Based macOS Malware Hides Behind Virtual Display
+
+A new Rust-based macOS info-stealing malware named LawfulRAT mimics system components to control infected endpoints.
+
+**Do:** Monitor endpoints for suspicious virtual display usage and unauthorized remote access tools.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/)
+
 ## 2026-12-08
 
 ### 🔴 Woolworths and Latitude.sh Disclose Security Incidents
@@ -81,7 +172,7 @@ An unknown threat actor used an LLM-assisted workflow to compromise Apereo CAS s
 
 **Do:** Audit Apereo CAS deployments for unauthorized access and rotate MFA secrets.
 
-[The Hacker News](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html)
+[The Hacker News](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/)
 
 ### 🟠 Diamond Key Omega 5000 Authentication Bypass CVE-2026-76636
 `CVE-2026-76636 · CVSS 9.8`
@@ -135,7 +226,7 @@ AGCO reported that a cyberattack has shut down its PTx smart farming and autonom
 
 **Do:** Isolate affected agricultural systems and follow vendor recovery guidance.
 
-[The Record](https://therecord.media/agco-agriculture-company-ptx-hacked)
+[The Record](https://therecord.media/agco-agriculture-company-ptx-hacked) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/)
 
 ### 🟠 NYCERS Pension Fund Vendor Incident Exposes Member Data
 `exploited`
@@ -956,119 +1047,4 @@ A new Android RAT called TZRat can livestream device screens without triggering 
 **Do:** Monitor endpoints for unauthorized remote access trojans and update Android security software.
 
 [The Hacker News](https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/)
-
-## 2026-12-01
-
-### 🔴 Canada NEXCOL Export Permit System Breached
-`exploited`
-
-Global Affairs Canada took its New Export Controls Online (NEXCOL) system offline following a cyberattack suspected of using AI tools.
-
-[The Hacker News](https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html) · [SecurityWeek](https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/)
-
-### 🟠 WhatsApp Urges iOS Updates Due to Active Exploitation
-`exploited`
-
-WhatsApp urges iOS users to update their devices following the discovery of malware exploiting an older iOS vulnerability via malicious websites.
-
-**Do:** Update Apple iOS to the latest version immediately.
-
-[The Hacker News](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html) · [SecurityWeek](https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/)
-
-### 🟠 Linux Kernel USB2Shell Local Root Vulnerability
-
-A flaw dubbed USB2Shell in the Linux kernel allows crafted USB devices to run commands as root without authentication or user interaction upon connection.
-
-**Do:** Update Linux kernel to patched versions.
-
-[The Hacker News](https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html) · [The Hacker News](https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/)
-
-### 🟠 Nextgen Healthcare Mirth Connect BridgeLink Flaws
-`CVE-2026-128050, CVE-2026-128061, CVE-2026-128062`
-
-Nextgen Healthcare Mirth Connect BridgeLink versions prior to 26.3.1 contain default credentials and weak password vulnerabilities allowing RCE and MitM attacks.
-
-**Do:** Upgrade Mirth Connect BridgeLink to version 26.3.1 or later.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01)
-
-### 🟠 WAVLINK WL-WN530BE1-A Buffer Overflow CVE-2026-140042
-`CVE-2026-140042 · CVSS 9.9 · EPSS 0.01`
-
-A stack-based buffer overflow exists in WAVLINK WL-WN530BE1-A M30BE1_V251117 via the protocol.csp endpoint device_name parameter.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-140042)
-
-### 🟠 Ruby websocket-driver Message Corruption CVE-2026-140016
-`CVE-2026-140004, CVE-2026-140016 · CVSS 9.1 · EPSS 0.01`
-
-An unauthenticated remote client can trigger message corruption or denial of service in websocket-driver via crafted draft75/draft76 WebSocket connections.
-
-**Do:** Update websocket-driver.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-v36f-rjg3-3v46) · [GitHub Advisory](https://github.com/advisories/GHSA-pf93-24xc-xgxc)
-
-### 🟠 npm cross-spawn Windows Command Injection CVE-2026-137199
-`CVE-2026-137199 · CVSS 9.2 · EPSS 0.01`
-
-cross-spawn on Windows improperly escapes arguments when spawning batch files other than npm cmd-shims, allowing command injection.
-
-**Do:** Update cross-spawn.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-ghv9-86vm-4v8m)
-
-### 🟠 Japanese Power Company JERA Discloses Data Breach
-`exploited`
-
-Japan's JERA suffered a data breach where hackers stole 400 records containing email addresses and business partner information.
-
-[SecurityWeek](https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/)
-
-### 🟠 Hugging Face and GitHub Flooded With Fake Game Cheat Lures
-`exploited`
-
-Attackers flooded Hugging Face Spaces and GitHub with over 5,000 fake game-cheat pages distributing credential-stealing malware.
-
-[The Hacker News](https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html)
-
-### 🟠 EDK II Network-Boot UEFI Secure Boot Bypass Flaw
-`CVE-2026-97631 · EPSS 0.01`
-
-An 18-year-old vulnerability, CVE-2026-97631, in EDK II's network-boot code allows network-based pre-OS code execution and Secure Boot bypass.
-
-**Do:** Apply firmware updates addressing EDK II network-boot vulnerabilities when available.
-
-[The Hacker News](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)
-
-### 🟠 OFFIS DCMTK DICOM Toolkit Authorization Flaws
-`CVE-2026-125130, CVE-2026-126500`
-
-OFFIS DCMTK Toolkit versions 3.5.4 through 3.7.0 contain missing authorization and string comparison vulnerabilities impacting product integrity and availability.
-
-**Do:** Update OFFIS DCMTK Toolkit beyond version 3.7.0.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02)
-
-### 🟠 WAGO OS Linux Shell Command Injection and PROFIBUS Flaws
-`CVE-2026-80466, CVE-2026-88850 · EPSS 0.01`
-
-Custom WAGO OS Linux versions prior to 4.10.0 (70) on CC100, Edge Controller, and PFC100 G2 devices contain vulnerabilities allowing shell command injection and PROFIBUS parameter modification.
-
-**Do:** Upgrade WAGO OS Linux to version 4.10.0 (70) or later.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01)
-
-### 🟠 Microsoft Store Fake 2FA and AI Apps Contain Backdoors
-`exploited`
-
-Fake applications disguised as 2FA tools and AI image upscalers on the Microsoft Store contained backdoors between September and November.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/)
-
-### 🟠 Illinois and Alabama Government Systems Disrupted
-`exploited`
-
-Cook County Illinois Circuit Court and Alabama's state pension system experienced cybersecurity incidents and outages.
-
-[The Record](https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site)
 

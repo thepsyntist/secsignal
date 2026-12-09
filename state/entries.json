@@ -1,5 +1,260 @@
 [
  {
+  "key": "rss:https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day",
+  "tier": "act",
+  "score": 79,
+  "headline": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws and zero-days",
+  "tldr": "Microsoft's December 2026 Patch Tuesday addresses 1,541 vulnerabilities, including two zero-days exploited in attacks.",
+  "action": "Apply the December 2026 security updates across all supported Windows systems.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
+   },
+   {
+    "source": "Krebs on Security",
+    "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+   }
+  ],
+  "first_seen": "2026-12-09T04:51:54+00:00",
+  "updated": "2026-12-09T04:51:54+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins",
+  "tier": "watch",
+  "score": 69,
+  "headline": "ExtendThemes WordPress Plugins Poisoned in Supply Chain Attack",
+  "tldr": "A supply chain attack poisoned eight ExtendThemes WordPress plugins to inject malicious JavaScript and create rogue admin accounts.",
+  "action": "Audit WordPress installations for unauthorized administrator accounts and update affected plugins.",
+  "category": "supply_chain",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"
+   }
+  ],
+  "first_seen": "2026-12-09T04:51:54+00:00",
+  "updated": "2026-12-09T04:51:54+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Texas Workforce Commission Portal Offline Amid Account Hijacks",
+  "tldr": "The Texas Workforce Commission took its unemployment portal offline after attackers hijacked user accounts and changed profile details.",
+  "action": "Review user accounts for unauthorized changes if managing credentials on affected platforms.",
+  "category": "outage",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/"
+   }
+  ],
+  "first_seen": "2026-12-09T04:51:54+00:00",
+  "updated": "2026-12-09T04:51:54+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-qmhq-mh7j-xr7c",
+  "tier": "watch",
+  "score": 67,
+  "headline": "MongoDB Node.js Driver SRV Validation Flaw CVE-2026-126837",
+  "tldr": "The npm mongodb driver contains a vulnerability where crafted SRV records can redirect database traffic to attacker-controlled hosts.",
+  "action": "Upgrade mongodb Node.js driver to v7.8.0 or use 'mongodb://' connection strings.",
+  "category": "supply_chain",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-126837"
+  ],
+  "cvss": 9.1,
+  "epss": 0.00239,
+  "watch": "",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-qmhq-mh7j-xr7c"
+   }
+  ],
+  "first_seen": "2026-12-09T04:51:54+00:00",
+  "updated": "2026-12-09T04:51:54+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-141500",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Adobe Experience Manager XXE Vulnerability CVE-2026-141500",
+  "tldr": "Adobe Experience Manager contains an XXE vulnerability (CVE-2026-141500) that can lead to arbitrary code execution.",
+  "action": "Apply the latest security patches from Adobe for Experience Manager.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-141500"
+  ],
+  "cvss": 9.0,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141500"
+   }
+  ],
+  "first_seen": "2026-12-09T04:51:54+00:00",
+  "updated": "2026-12-09T04:51:54+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-141501",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Adobe Experience Manager Code Injection Flaw CVE-2026-141501",
+  "tldr": "Adobe Experience Manager is affected by a code injection vulnerability (CVE-2026-141501) allowing low-privileged attackers to execute arbitrary code.",
+  "action": "Apply the latest patches provided by Adobe.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-141501"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141501"
+   }
+  ],
+  "first_seen": "2026-12-09T04:51:54+00:00",
+  "updated": "2026-12-09T04:51:54+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-141165",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Adobe Dreamweaver OS Command Injection CVE-2026-141165",
+  "tldr": "Dreamweaver Desktop contains an OS Command Injection vulnerability (CVE-2026-141165) leading to remote code execution.",
+  "action": "Update Dreamweaver Desktop to the latest patched version.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-141165",
+   "CVE-2026-141475"
+  ],
+  "cvss": 9.6,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141165"
+   },
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141475"
+   }
+  ],
+  "first_seen": "2026-12-09T04:51:54+00:00",
+  "updated": "2026-12-09T04:51:54+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-132874",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Adobe Experience Manager Forms JEE SSRF Flaw CVE-2026-132874",
+  "tldr": "Adobe Experience Manager Forms JEE is affected by an SSRF vulnerability (CVE-2026-132874) enabling privilege escalation.",
+  "action": "Apply the appropriate security updates from Adobe.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-132874"
+  ],
+  "cvss": 9.6,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132874"
+   }
+  ],
+  "first_seen": "2026-12-09T04:51:54+00:00",
+  "updated": "2026-12-09T04:51:54+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-2grc-qr7q-6m36",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Gogs Arbitrary File Write via Argument Injection CVE-2026-82401",
+  "tldr": "Gogs is affected by an argument injection vulnerability in DiffBinary allowing arbitrary file writes via pull requests.",
+  "action": "Update Gogs to the latest patched version.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-82401"
+  ],
+  "cvss": 9.6,
+  "epss": 0.00798,
+  "watch": "",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-2grc-qr7q-6m36"
+   }
+  ],
+  "first_seen": "2026-12-09T04:51:54+00:00",
+  "updated": "2026-12-09T04:51:54+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display",
+  "tier": "watch",
+  "score": 56,
+  "headline": "LawfulRAT Rust-Based macOS Malware Hides Behind Virtual Display",
+  "tldr": "A new Rust-based macOS info-stealing malware named LawfulRAT mimics system components to control infected endpoints.",
+  "action": "Monitor endpoints for suspicious virtual display usage and unauthorized remote access tools.",
+  "category": "malware",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/"
+   }
+  ],
+  "first_seen": "2026-12-09T04:51:54+00:00",
+  "updated": "2026-12-09T04:51:54+00:00"
+ },
+ {
   "key": "rss:https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
   "tier": "act",
   "score": 74,
@@ -269,10 +524,14 @@
    {
     "source": "The Record",
     "url": "https://therecord.media/agco-agriculture-company-ptx-hacked"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"
    }
   ],
   "first_seen": "2026-12-08T18:43:59+00:00",
-  "updated": "2026-12-08T18:43:59+00:00"
+  "updated": "2026-12-09T04:51:54+00:00"
  },
  {
   "key": "rss:https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
@@ -845,10 +1104,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"
    }
   ],
   "first_seen": "2026-12-08T05:08:15+00:00",
-  "updated": "2026-12-08T05:08:15+00:00"
+  "updated": "2026-12-09T04:51:54+00:00"
  },
  {
   "key": "nvd:CVE-2026-120171",
@@ -15154,111 +15417,6 @@
   ],
   "first_seen": "2026-11-09T09:54:45+00:00",
   "updated": "2026-11-09T20:50:26+00:00"
- },
- {
-  "key": "nvd:CVE-2026-15266",
-  "tier": "watch",
-  "score": 67,
-  "headline": "IBM Concert Unsafe Command Execution Vulnerability (CVE-2026-15266)",
-  "tldr": "IBM Concert 1.0 through 3.0.1.1 contains components allowing unsafe command execution, enabling remote attackers to run arbitrary system commands on the host.",
-  "action": "Apply the latest security updates for IBM Concert versions 1.0 through 3.0.1.1.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-15266",
-   "CVE-2026-6715"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15266"
-   },
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-6715"
-   }
-  ],
-  "first_seen": "2026-11-08T22:14:41+00:00",
-  "updated": "2026-11-08T22:14:41+00:00"
- },
- {
-  "key": "nvd:CVE-2026-107331",
-  "tier": "watch",
-  "score": 59,
-  "headline": "IBM DataStage on Cloud Pak for Data Path Traversal (CVE-2026-107331)",
-  "tldr": "IBM DataStage on Cloud Pak for Data 5.4.0.0 contains an absolute-path traversal vulnerability allowing remote authenticated attackers to obtain sensitive information.",
-  "action": "Apply available patches from IBM for DataStage on Cloud Pak for Data 5.4.0.0.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-107331"
-  ],
-  "cvss": 9.9,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107331"
-   }
-  ],
-  "first_seen": "2026-11-08T22:14:41+00:00",
-  "updated": "2026-11-08T22:14:41+00:00"
- },
- {
-  "key": "nvd:CVE-2026-114464",
-  "tier": "watch",
-  "score": 59,
-  "headline": "IBM Process Mining Access Control Vulnerability (CVE-2026-114464)",
-  "tldr": "IBM Process Mining 2.0.0 through 2.2.1 contains an improper access control flaw allowing remote attackers to obtain sensitive information.",
-  "action": "Upgrade IBM Process Mining to version 2.2.2 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-114464"
-  ],
-  "cvss": 9.3,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114464"
-   }
-  ],
-  "first_seen": "2026-11-08T22:14:41+00:00",
-  "updated": "2026-11-08T22:14:41+00:00"
- },
- {
-  "key": "nvd:CVE-2026-17466",
-  "tier": "watch",
-  "score": 59,
-  "headline": "IBM Optim Path Traversal Vulnerability (CVE-2026-17466)",
-  "tldr": "IBM Optim 1.0.0, 1.1.0, and 1.2.0 allow remote authenticated attackers to obtain sensitive information via path traversal.",
-  "action": "Apply fixes provided by IBM for Optim versions 1.0.0, 1.1.0, and 1.2.0.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-17466"
-  ],
-  "cvss": 9.1,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-17466"
-   }
-  ],
-  "first_seen": "2026-11-08T22:14:41+00:00",
-  "updated": "2026-11-08T22:14:41+00:00"
  },
  {
   "key": "rss:https://www.bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers",
