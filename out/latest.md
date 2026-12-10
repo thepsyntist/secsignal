@@ -2,16 +2,98 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-10
+
+### 🔴 Critical NemesIIS Microsoft ASP.NET Flaw Exploited Wild
+`exploited`
+
+Threat actors are actively exploiting a critical ASP.NET vulnerability dubbed NemesIIS in widespread attacks shortly after Microsoft's patch release.
+
+**Do:** Apply Microsoft December 2026 security patches immediately.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/)
+
+### 🔴 HashiCorp Suspends HCP Terraform Services After Breach
+`exploited`
+
+HashiCorp suspended HCP Terraform cloud services after discovering unauthorized access to the environment during a security incident investigation.
+
+**Do:** Monitor HashiCorp advisories and rotate administrative tokens or credentials associated with Terraform cloud.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/)
+
+### 🟠 OmniRoute OS Command Injection Vulnerability CVE-2026-149132
+`CVE-2026-149132 · CVSS 9.8`
+
+OmniRoute before v3.8.52 contains an OS command injection vulnerability in the ACP registry's tokenizeVersionCommand function, allowing remote code execution.
+
+**Do:** Upgrade OmniRoute to v3.8.52 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-149132)
+
+### 🟠 Signum Teknoloji windesk.fm SQL Injection Vulnerability
+`CVE-2026-129842 · CVSS 9.8`
+
+Signum Teknoloji windesk.fm contains an SQL injection vulnerability affecting versions from 2026-02-27 through 2026-12-01.
+
+**Do:** Apply available patches or updates from the vendor for windesk.fm.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-129842)
+
+### 🟠 Unauthenticated Configuration Write Flaw in ICS Device
+`CVE-2026-94302 · CVSS 9.8`
+
+An unauthenticated remote attacker can write configuration variables via HTTP query parameters, Modbus/TCP, and RTU-over-TCP before authentication, allowing setting modifications and resets.
+
+**Do:** Restrict network access to affected devices and apply vendor-supplied firmware updates.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-94302)
+
+### 🟠 Unauthenticated Firmware Update Flaw in ICS Device
+`CVE-2026-94303 · CVSS 9.8`
+
+The firmware update process lacks vendor signature verification, allowing unauthenticated attackers to install custom firmware when combined with configuration write flaws.
+
+**Do:** Restrict network exposure of management and update interfaces.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-94303)
+
+### 🟠 CircleCI MCP Server Command Injection Vulnerability
+`CVE-2026-95856 · CVSS 9.5`
+
+The @circleci/mcp-server-circleci package contains an unauthenticated command injection vulnerability in the run_evaluation_tests tool via the promptFiles[].fileName parameter.
+
+**Do:** Upgrade @circleci/mcp-server-circleci to a patched version and avoid shared token remote deployment modes.
+
+[GitHub Advisory](https://github.com/advisories/GHSA-m9x7-h9px-p447)
+
+### 🟠 Apache HTTP Server HTTP/2 Memory Corruption Vulnerability
+
+A critical flaw in Apache HTTP Server's HTTP/2 module allows remote attackers to corrupt memory and potentially achieve RCE on servers with HTTP/2 enabled and reverse DNS lookups active.
+
+**Do:** Upgrade Apache HTTP Server to version 2.4.72.
+
+[The Hacker News](https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html)
+
+### 🟠 CircleCI MCP Server DNS Rebinding Flaw
+`CVE-2026-95855 · CVSS 9.0`
+
+The local CircleCI MCP server fails to validate Host/Origin headers, allowing DNS rebinding attacks to invoke MCP tools using server-held Personal Access Tokens.
+
+**Do:** Upgrade to a patched version of the CircleCI MCP server.
+
+[GitHub Advisory](https://github.com/advisories/GHSA-jwj7-74jh-p5c4)
+
 ## 2026-12-09
 
 ### 🔴 F5 BIG-IP APM Eval Injection Vulnerability CVE-2026-145717
-`CVE-2026-145717 · CISA KEV`
+`CVE-2026-131530, CVE-2026-142748, CVE-2026-144435, CVE-2026-145717 … · CISA KEV`
 
 F5 BIG-IP Access Policy Manager contains an eval injection flaw when VDI profiles are configured, allowing unauthenticated remote attackers to execute arbitrary code via crafted requests. It is actively exploited.
 
 **Do:** Apply the vendor patch immediately.
 
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-145717)
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-145717) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog)
 
 ### 🔴 Cisco Secure Email Gateway Eval Injection CVE-2026-131530
 `CVE-2026-131530 · CISA KEV`
@@ -20,7 +102,7 @@ Cisco AsyncOS for Secure Email Gateway contains an eval injection vulnerability 
 
 **Do:** Apply the latest Cisco AsyncOS updates.
 
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-131530)
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-131530) · [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html) · [SecurityWeek](https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/)
 
 ### 🔴 Ivanti ITSM Remote Code Execution Vulnerability
 `exploited`
@@ -29,7 +111,7 @@ Ivanti patched a maximum-severity remote code execution flaw in its IT Service M
 
 **Do:** Upgrade Ivanti ITSM platforms immediately.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/) · [SecurityWeek](https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/) · [SecurityWeek](https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/) · [The Hacker News](https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html)
 
 ### 🔴 Linux Kernel BPF Reuseport Use-After-Free CVE-2026-52910
 `CVE-2026-52910 · EPSS 0.00 · CISA KEV`
@@ -56,7 +138,7 @@ F5 AI Guardrails and Red Team contain a server-side request forgery vulnerabilit
 
 **Do:** Update F5 AI Guardrails and review non-default settings.
 
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-144435)
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-144435) · [The Hacker News](https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html)
 
 ### 🔴 ZITADEL Unauthenticated Passkey Enrollment CVE-2026-110796
 `CVE-2026-110796 · CVSS 9.3 · EPSS 0.01`
@@ -77,13 +159,13 @@ ZITADEL Login V1 UI allowed unauthenticated attackers to pre-create accounts bou
 [GitHub Advisory](https://github.com/advisories/GHSA-738m-7888-jfv8)
 
 ### 🔴 enclave-vm Sandbox Escape via value-sanitizer CVE-2026-85283
-`CVE-2026-103934, CVE-2026-85283 · CVSS 10.0 · EPSS 0.01`
+`CVE-2026-103934, CVE-2026-129311, CVE-2026-85283 · CVSS 10.0 · EPSS 0.01`
 
 The enclave-vm package for Node.js contains a sandbox escape vulnerability in value-sanitizer where array mapping leaks host callbacks, allowing arbitrary code execution.
 
 **Do:** Upgrade npm:enclave-vm to a patched release.
 
-[GitHub Advisory](https://github.com/advisories/GHSA-6mpw-63xj-mghh) · [GitHub Advisory](https://github.com/advisories/GHSA-r2vf-x7cg-3g52)
+[GitHub Advisory](https://github.com/advisories/GHSA-6mpw-63xj-mghh) · [GitHub Advisory](https://github.com/advisories/GHSA-r2vf-x7cg-3g52) · [GitHub Advisory](https://github.com/advisories/GHSA-7h2h-f5h3-mjg5)
 
 ### 🔴 enclave-vm Sandbox Escape via callTool Promise CVE-2026-85282
 `CVE-2026-85282 · CVSS 10.0 · EPSS 0.01`
@@ -143,7 +225,7 @@ The Texas Workforce Commission took its unemployment portal offline after attack
 
 **Do:** Review user accounts for unauthorized changes if managing credentials on affected platforms.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/)
 
 ### 🟠 ABUS Secvest Integrated Web Server Buffer Overflow CVE-2026-147482
 `CVE-2026-147482 · CVSS 10.0 · EPSS 0.01`
@@ -250,7 +332,7 @@ A Russia-linked threat group tracked as Caspian Raven targeted energy, defense, 
 
 **Do:** Review indicators of compromise associated with Caspian Raven espionage campaigns.
 
-[The Hacker News](https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html)
+[The Hacker News](https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html) · [The Record](https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan)
 
 ### 🟠 AREC CI-T10 Camera Insecure Default Settings CVE-2026-148486
 `CVE-2026-148486 · CVSS 9.8 · EPSS 0.01`
@@ -271,13 +353,13 @@ C-COM Satellite Systems iNetVu 7715 Firmware before 9.11.1.1 lacks authenticatio
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148948)
 
 ### 🟠 GeoServer ImageMosaic REST API RCE CVE-2024-35233
-`CVE-2024-35233 · CVSS 9.1 · EPSS 0.02`
+`CVE-2024-35233, CVE-2026-129245 · CVSS 9.1 · EPSS 0.02`
 
 GeoServer REST API allows administrators to create ImageMosaic stores with arbitrary file locations, enabling remote code execution via JSP file uploads.
 
 **Do:** Upgrade GeoServer and restrict REST API access.
 
-[GitHub Advisory](https://github.com/advisories/GHSA-hw87-7mx2-47cw)
+[GitHub Advisory](https://github.com/advisories/GHSA-hw87-7mx2-47cw) · [GitHub Advisory](https://github.com/advisories/GHSA-hgm3-wq4h-8vvq)
 
 ### 🟠 Adobe Experience Manager XXE Vulnerability CVE-2026-141500
 `CVE-2026-141500 · CVSS 9.0`
@@ -1166,148 +1248,4 @@ Lunex infostealer targets European hospitality firms using obfuscated JScript fi
 **Do:** Block suspicious JScript execution and monitor endpoint activity for infostealers.
 
 [The Hacker News](https://thehackernews.com/2026/12/lunex-stealer-targets-european.html)
-
-## 2026-12-02
-
-### 🔴 HPE Networking COP Hard-Coded Credentials CVE-2026-137285
-`CVE-2026-137285 · EPSS 0.01`
-
-HPE Networking Central On-Premises (COP) contains critical 10.0-rated hard-coded credentials flaws allowing full appliance takeover and data access.
-
-**Do:** Upgrade HPE Networking COP platforms to the latest security releases.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/) · [The Hacker News](https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html) · [The Record](https://therecord.media/spyware-pegasus-poland-israel) · [SecurityWeek](https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/)
-
-### 🟠 Google Fixes Android Video Decoder and IMS RCE Flaws
-
-Android 17 QPR2 security patch level 2026-12-01 fixes 85 flaws, including video decoder and IMS vulnerabilities allowing zero-click remote code execution.
-
-**Do:** Apply the December 2026 Android security patch level or later.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/) · [The Hacker News](https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html) · [SecurityWeek](https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/)
-
-### 🟠 Foxconn Confirms Security Breach Following Extortion Demand
-`exploited`
-
-Foxconn confirmed a security breach after threat actors claimed the theft of 55 GB of data and demanded a $15 million ransom.
-
-**Do:** Monitor networks for unauthorized access and review credential security.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/) · [SecurityWeek](https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/)
-
-### 🟠 vBulletin PHP Object Injection RCE CVE-2026-137330
-`CVE-2026-137330 · CVSS 9.8`
-
-vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1, and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability via BBCode attachments, allowing unauthenticated RCE.
-
-**Do:** Apply vBulletin patch levels 6.2.2 PL1, 6.2.3 PL1, 6.2.4 PL1 or higher.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137330) · [The Hacker News](https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html)
-
-### 🟠 AI-Assisted CyberStrikeAI Tool Used to Breach ISP Linux Servers
-`exploited`
-
-Microsoft disclosed a rapid intrusion at an ISP using the CyberStrikeAI platform to deploy PHP shells on three peer servers within 13 minutes and steal customer data.
-
-**Do:** Audit Linux server access controls and monitor for unauthorized PHP shell deployment.
-
-[The Hacker News](https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/)
-
-### 🟠 Django RCE Vulnerability CVE-2026-124827
-`CVE-2026-124827`
-
-A critical remote code execution vulnerability, CVE-2026-124827 (Django4shell), affects Django via GeoDjango form validation. Maintainers released versions 6.1.4, 6.0.11, and 5.2.20.
-
-**Do:** Upgrade Django to versions 6.1.4, 6.0.11, 5.2.20 or later.
-
-[The Hacker News](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html) · [SecurityWeek](https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/)
-
-### 🟠 pCloud Pass Confirms Exposure of Encrypted Password Vaults
-`exploited`
-
-pCloud Pass notified users that encrypted copies of their password vaults were exposed during a recently disclosed cyberattack.
-
-**Do:** Rotate master passwords and review account security for pCloud Pass users.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/)
-
-### 🟠 Accenture and Foxconn Confirm Ransomware Breaches
-`exploited`
-
-Technology companies Accenture and Foxconn confirmed separate security breaches following ransomware group claims involving data theft.
-
-**Do:** Verify incident response readiness and check endpoint hygiene.
-
-[The Record](https://therecord.media/accenture-foxconn-ransomware-cyber) · [SecurityWeek](https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/)
-
-### 🟠 Russian Hackers Target Kyiv Electric Utility Website
-`exploited`
-
-Russian threat actors targeted the website of Kyiv's electricity distribution company, disrupting services used during regional infrastructure power outages.
-
-**Do:** Review web application defenses and DDoS mitigation controls for critical utilities.
-
-[The Record](https://therecord.media/russia-kyiv-cyberattack-electricity)
-
-### 🟠 Proliance Surgeons and Omni Insurance Data Breaches
-`exploited`
-
-Data breaches at Proliance Surgeons and Omni Insurance impacted 1.69 million and 1.49 million individuals respectively.
-
-**Do:** Notify affected individuals and monitor for misuse of leaked medical and insurance records.
-
-[SecurityWeek](https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/)
-
-### 🟠 Canada Confirms Government Data Stolen in Cyberattack
-`exploited`
-
-Foreign Affairs Minister Anita Anand confirmed that approximately 125,000 documents were affected in a recent government cyberattack.
-
-**Do:** Monitor government network perimeters and audit access logs.
-
-[SecurityWeek](https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/)
-
-### 🟠 Swoole Out-of-Bounds Read Information Disclosure CVE-2026-142097
-`CVE-2026-142097 · CVSS 9.1`
-
-Swoole before 6.1.14 and 6.2.7 contains an out-of-bounds read mishandling CRLFCRLF requests, allowing unauthenticated attackers to leak heap memory including Authorization and Cookie headers.
-
-**Do:** Upgrade Swoole to version 6.1.14 or 6.2.7 and above.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142097)
-
-### 🟠 3K Yazilim Smart Mite Web Konsol SQL Injection CVE-2026-104695
-`CVE-2026-104695 · CVSS 9.8`
-
-Smart Mite Web Konsol before v1.1.0 contains an SQL injection vulnerability allowing unauthenticated attackers to execute arbitrary SQL commands.
-
-**Do:** Upgrade Smart Mite Web Konsol to version 1.1.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-104695)
-
-### 🟠 Weborf CRLF Injection Authentication Bypass CVE-2026-142489
-`CVE-2026-142489 · CVSS 9.8`
-
-Weborf before 1.8 contains a CRLF injection flaw in auth_check_request() allowing attackers to bypass external authentication, gain WebDAV write access, and achieve RCE.
-
-**Do:** Upgrade Weborf to version 1.8 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142489)
-
-### 🟠 Osaic Wealth Data Breach Affects 3.3 Million Individuals
-
-Wealth management company Osaic disclosed a data breach affecting 3.3 million individuals, exposing names, Social Security numbers, and account numbers.
-
-**Do:** Monitor affected accounts for identity theft and review security notices from Osaic.
-
-[SecurityWeek](https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/)
-
-### 🟠 TZRat Android Malware Silently Streams Victims' Screens
-`exploited`
-
-A new Android RAT called TZRat can livestream device screens without triggering sharing prompts or status bar indicators. Campaigns have targeted users in Romania and the U.A.E.
-
-**Do:** Monitor endpoints for unauthorized remote access trojans and update Android security software.
-
-[The Hacker News](https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/)
 
