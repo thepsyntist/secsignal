@@ -2,6 +2,260 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-11
+
+### 🔴 Fortinet FortiManager and FortiAnalyzer Auth Bypass CVE-2026-147577
+`CVE-2026-147577 · EPSS 0.01 · CISA KEV`
+
+An improper authentication vulnerability in Fortinet FortiManager and FortiAnalyzer allows unauthenticated attackers to execute code. It is actively exploited in the wild and listed in CISA KEV.
+
+**Do:** Apply vendor patches immediately and audit administrative interfaces.
+
+[SecurityWeek](https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/) · [The Hacker News](https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-147577)
+
+### 🔴 Microsoft Windows IIS Path Equivalence RCE CVE-2026-105519
+`CVE-2026-105519 · CISA KEV`
+
+An improper resolution of path equivalence vulnerability in Microsoft Windows Internet Information Services (IIS) allows unauthenticated remote code execution when using ASP.NET Forms authentication. It has been exploited as a zero-day.
+
+**Do:** Install the emergency out-of-band security updates from Microsoft.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/) · [The Hacker News](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-105519)
+
+### 🔴 Palo Alto Networks PAN-OS SAML Signature Validation Flaw CVE-2026-0342
+`CVE-2026-0342 · EPSS 0.00 · CISA KEV`
+
+An improper cryptographic signature validation flaw in the SAML authentication feature of Palo Alto Networks PAN-OS allows unauthenticated attackers to cause a denial of service or make unauthorized requests. It is under active exploitation.
+
+**Do:** Apply mitigations or updates per Palo Alto Networks instructions.
+
+[The Hacker News](https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-0342)
+
+### 🔴 JetBrains TeamCity Build-Agent Auth Bypass CVE-2026-136858
+`CVE-2026-136858 · EPSS 0.02 · CISA KEV`
+
+JetBrains TeamCity On-Premises contains an authorization bypass in build-agent registration allowing unauthenticated attackers to take over authorized build agents. It is actively exploited.
+
+**Do:** Apply vendor updates in accordance with CISA guidance.
+
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-136858)
+
+### 🔴 Exposed Ransomware Server Reveals 238 Compromised FortiGate Firewalls
+`exploited`
+
+An exposed ransomware staging server revealed threat actor compromises of 238 Fortinet FortiGate firewalls across 27 countries used for credential theft and corporate network breaches.
+
+**Do:** Audit FortiGate firewalls for unauthorized configuration changes and compromised credentials.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/)
+
+### 🔴 ShinyHunters Extortion Gang Breaches FBI Systems
+`exploited`
+
+The ShinyHunters extortion gang compromised FBI systems in September, exposing personal information of at least 100,000 people.
+
+[The Record](https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/)
+
+### 🔴 SolarWinds Web Help Desk RCE Vulnerability CVE-2026-28333
+`CVE-2026-28333 · CVSS 9.9`
+
+SolarWinds Web Help Desk contains a remote code execution vulnerability requiring user authentication to process malicious payloads.
+
+**Do:** Upgrade SolarWinds Web Help Desk to the latest patched version.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28333)
+
+### 🟠 SolarWinds Web Help Desk Privilege Escalation CVE-2026-127238
+`CVE-2026-127238 · CVSS 9.8`
+
+SolarWinds Web Help Desk contains a broken access control vulnerability allowing authenticated users to escalate privileges to administrator.
+
+**Do:** Apply available SolarWinds patches.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127238)
+
+### 🟠 Kubeflow Model Registry Cross-Tenant Access via Istio Policy
+`CVE-2026-63631 · CVSS 9.9`
+
+Kubeflow Model Registry allows cross-tenant access due to an overly broad default Istio authorization policy.
+
+**Do:** Update Istio authorization policies for Kubeflow Model Registry namespaces.
+
+[GitHub Advisory](https://github.com/advisories/GHSA-r7g8-78wq-m666)
+
+### 🟠 Akuity Kargo Privilege Escalation via Generic Resource API CVE-2026-77624
+`CVE-2026-77624 · CVSS 9.3 · EPSS 0.01`
+
+Akuity Kargo contains a privilege escalation flaw in generic resource creation endpoints bypassing project-scoped RBAC checks.
+
+**Do:** Upgrade Akuity Kargo to patched versions.
+
+[GitHub Advisory](https://github.com/advisories/GHSA-xx8h-gw9m-m95p)
+
+### 🟠 Python JSON Library orjson Contains Unpatched Code Execution Flaws
+
+Unpatched flaws in the widely used Python JSON library orjson can allow attackers to execute code and manipulate parsed data when handling untrusted inputs.
+
+**Do:** Avoid parsing untrusted inputs with orjson until a patched release becomes available.
+
+[The Hacker News](https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html)
+
+### 🟠 Sunhillo Sureline Multiple Vulnerabilities Affecting Versions Prior to 9.1.5
+`CVE-2026-105819, CVE-2026-112350, CVE-2026-112351, CVE-2026-112352 … · EPSS 0.03`
+
+Sunhillo Sureline versions prior to 9.1.5 contain hard-coded credentials, path traversal, and OS command injection flaws allowing unauthenticated access.
+
+**Do:** Upgrade Sunhillo Sureline to version 9.1.5 or later.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05)
+
+### 🟠 Dynon SkyView HDX EFIS Authentication and Command Injection Flaws
+`CVE-2026-126927, CVE-2026-126928, CVE-2026-126929, CVE-2026-126930`
+
+Dynon SkyView HDX EFIS versions 16.7.2.12073 and prior contain multiple vulnerabilities including missing authentication allowing unauthorized command execution.
+
+**Do:** Upgrade Dynon SkyView HDX EFIS firmware past version 16.7.2.12073.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03)
+
+### 🟠 Sungrow Logger1000A Hard-Coded Credentials and Code Execution Flaws
+`CVE-2026-125935, CVE-2026-125936`
+
+Sungrow Logger1000A contains hard-coded credentials, hidden functionality, and signature verification flaws allowing arbitrary code execution and privileged access.
+
+**Do:** Apply manufacturer security updates and restrict network access to Logger1000A devices.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04)
+
+### 🟠 CyberPower PowerPanel Business Edition Unrestricted File Upload Flaw
+`CVE-2026-120992, CVE-2026-123004`
+
+CyberPower Systems PowerPanel Business Edition version 4.12.4 contains path traversal and unrestricted file upload vulnerabilities allowing arbitrary code execution.
+
+**Do:** Upgrade CyberPower PowerPanel Business Edition beyond version 4.12.4.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02)
+
+### 🟠 Nestlé Confirms Cyberattack Impacting Customer and Partner Data
+`exploited`
+
+Nestlé confirmed a cyberattack where attackers breached systems and accessed data belonging to employees, consumers, and business partners.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/)
+
+### 🟠 Australian Grocery Chain Takes Down Online Platforms After Cyber Incident
+`exploited`
+
+A major Australian grocery chain took its online platforms offline following a cyber incident, with no timeframe for restoration provided.
+
+**Do:** Review incident response plans and network segmentation.
+
+[The Record](https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms)
+
+### 🟠 AI-Assisted Cyberattacks Hit Unemployment Systems Across 17 US States
+`exploited`
+
+Cyberattacks involving AI tools hit unemployment systems across at least 17 states, forcing seven to take portals offline.
+
+**Do:** Review access logs and harden state and local government portals against automated attacks.
+
+[SecurityWeek](https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/)
+
+### 🟠 SiYuan Stored Cross-Site Scripting RCE CVE-2026-149437
+`CVE-2026-149437, CVE-2026-149438 · CVSS 9.6`
+
+SiYuan before 3.9.0 contains a stored XSS vulnerability via unencoded database field identifiers in calendar HTML attributes, achieving code execution when importing crafted files.
+
+**Do:** Upgrade SiYuan to version 3.9.0 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-149437) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-149438)
+
+### 🟠 Microsoft Teams SDK Cryptographic Signature Spoofing CVE-2026-139933
+`CVE-2026-139933 · CVSS 9.1`
+
+Improper verification of cryptographic signatures in the Microsoft Teams SDK allows unauthorized attackers to perform network spoofing.
+
+**Do:** Update Microsoft Teams SDK components.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-139933)
+
+### 🟠 Pangolin Authorization Flaw in Target Creation CVE-2026-149967
+`CVE-2026-149967 · CVSS 9.6`
+
+Pangolin before 1.27.0 contains an incorrect authorization vulnerability in createTarget() and updateTarget() that allows binding resources to other organizations' sites.
+
+**Do:** Upgrade Pangolin to version 1.27.0 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-149967)
+
+### 🟠 Ocelot IPBlockedList Bypass via Dual-Stack Listeners CVE-2026-149991
+`CVE-2026-149991 · CVSS 9.3`
+
+Ocelot through 25.0.3 contains an incorrect comparison vulnerability in IPSecurityPolicy allowing unauthenticated attackers to bypass IP block lists via dual-stack listeners.
+
+**Do:** Update Ocelot to patched versions.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-149991)
+
+### 🟠 Spiral Framework Session ID Path Traversal CVE-2026-77402
+`CVE-2026-77402 · CVSS 9.8 · EPSS 0.01`
+
+Spiral Framework session component takes session IDs straight from client-supplied cookies without correct validation, leading to arbitrary file write via path traversal.
+
+**Do:** Upgrade spiral/framework and spiral/session packages.
+
+[GitHub Advisory](https://github.com/advisories/GHSA-c84m-p8px-4wpx)
+
+### 🟠 Linux Kernel TCP/IP Flaws Allow Local Privilege Escalation to Root
+
+Two flaws in the Linux kernel TCP/IP implementation allow an ordinary local user to gain root privileges without requiring a user namespace.
+
+**Do:** Update Linux kernel packages to incorporate fixes for the TCP/IP local privilege escalation flaws.
+
+[The Hacker News](https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html)
+
+### 🟠 CISA Adds Four Known Exploited Vulnerabilities to Catalog
+`CVE-2026-0342, CVE-2026-105519, CVE-2026-136858, CVE-2026-147577 · EPSS 0.02 · CISA KEV`
+
+
+
+[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog)
+
+### 🟠 Nestlé Confirms Data Breach After Claims by Cybercrime Groups
+
+Food and beverage giant Nestlé confirmed a data breach after two cybercrime groups claimed responsibility for accessing company data.
+
+**Do:** Monitor internal alerts and review security controls for unauthorized access.
+
+[SecurityWeek](https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/) · [The Record](https://therecord.media/nestle-data-breach-two-groups-claim-hack)
+
+### 🟠 Systerel S2OPC Discovery Server Missing Authentication Flaw
+`CVE-2026-142466`
+
+Systerel S2OPC versions 1.0.0 up to 1.7.4 contain a missing authentication flaw in the Discovery Server allowing attackers to forge discovery entries.
+
+**Do:** Upgrade Systerel S2OPC to version 1.7.4 or later.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06)
+
+### 🟠 Cirrus Link MQTT Engine Module for Ignition Denial-of-Service Flaws
+`CVE-2026-129747, CVE-2026-134908`
+
+Cirrus Link MQTT Engine module versions for Inductive Automation Ignition contain vulnerabilities that allow denial-of-service conditions.
+
+**Do:** Apply available vendor patches for the MQTT Engine module.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01)
+
+### 🟠 Mindray TE5, TE7, and TE7 Max Ultrasound Insecure Update Flaws
+`CVE-2026-130825, CVE-2026-130826, CVE-2026-130827`
+
+Mindray TE5, TE7, and TE7 Max ultrasound machines version 5.9.0 and prior contain insecure update mechanisms, information disclosure, and hard-coded credentials.
+
+**Do:** Apply security patches and isolate medical devices from untrusted networks.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01)
+
 ## 2026-12-10
 
 ### 🔴 Critical NemesIIS Microsoft ASP.NET Flaw Exploited Wild
@@ -11,7 +265,7 @@ Threat actors are actively exploiting a critical ASP.NET vulnerability dubbed Ne
 
 **Do:** Apply Microsoft December 2026 security patches immediately.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/) · [SecurityWeek](https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/)
 
 ### 🔴 HashiCorp Suspends HCP Terraform Services After Breach
 `exploited`
@@ -93,7 +347,7 @@ F5 BIG-IP Access Policy Manager contains an eval injection flaw when VDI profile
 
 **Do:** Apply the vendor patch immediately.
 
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-145717) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog)
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-145717) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching) · [The Hacker News](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html) · [Ars Technica](https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/) · [SecurityWeek](https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/)
 
 ### 🔴 Cisco Secure Email Gateway Eval Injection CVE-2026-131530
 `CVE-2026-131530 · CISA KEV`
@@ -138,7 +392,7 @@ F5 AI Guardrails and Red Team contain a server-side request forgery vulnerabilit
 
 **Do:** Update F5 AI Guardrails and review non-default settings.
 
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-144435) · [The Hacker News](https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html)
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-144435) · [The Hacker News](https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html) · [SecurityWeek](https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/)
 
 ### 🔴 ZITADEL Unauthenticated Passkey Enrollment CVE-2026-110796
 `CVE-2026-110796 · CVSS 9.3 · EPSS 0.01`
@@ -207,7 +461,7 @@ TURNTAG ICS malware has been deployed against internet-exposed Rockwell Automati
 
 **Do:** Ensure industrial control systems and PLCs are not directly exposed to the internet.
 
-[The Hacker News](https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html)
+[The Hacker News](https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html) · [SecurityWeek](https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/)
 
 ### 🟠 ExtendThemes WordPress Plugins Poisoned in Supply Chain Attack
 `exploited`
@@ -421,7 +675,7 @@ A ClickFix campaign targeting crypto users abuses the legitimate OpenCode app to
 
 **Do:** Audit endpoints for unauthorized OpenCode installations and scripts.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/) · [The Hacker News](https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html)
 
 ### 🟠 Japan's DPP Discloses Member Data Breach via Management System Flaw
 `exploited`
@@ -1069,183 +1323,4 @@ Despite being pulled from GitHub, thousands of exposed consoles for the LLM-driv
 **Do:** Scan for and secure exposed ARTEX consoles.
 
 [The Hacker News](https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html)
-
-## 2026-12-03
-
-### 🔴 Acronis Backup Incorrect Authorization Flaw Added to KEV
-`CVE-2026-87887 · CISA KEV`
-
-CISA added CVE-2026-87887, an incorrect authorization vulnerability in Acronis Backup plugin for cPanel & WHM and extension for Plesk, to its KEV catalog due to active exploitation.
-
-**Do:** Apply vendor mitigations for Acronis Backup plugin and extension in accordance with CISA BOD 26-04.
-
-[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-87887) · [The Hacker News](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/) · [SecurityWeek](https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/)
-
-### 🟠 JetBrains TeamCity Authentication Bypass Flaw CVE-2026-136858
-`CVE-2026-136858 · EPSS 0.02`
-
-JetBrains disclosed a critical security flaw (CVE-2026-136858) with a CVSS score of 9.1 impacting on-premises versions of TeamCity, allowing unauthenticated attackers to hijack build agents.
-
-**Do:** Apply available security updates from JetBrains for TeamCity.
-
-[The Hacker News](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html) · [The Hacker News](https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/) · [SecurityWeek](https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/)
-
-### 🟠 Microsoft 365 Copilot Zero-Click ReLeak Data Theft Flaws
-`exploited`
-
-Three zero-click attacks collectively called ReLeak bypass prompt injection protections in Microsoft 365 Copilot, enabling extraction of confidential email data without user interaction.
-
-**Do:** Review and apply security updates or guidance from Microsoft regarding M365 Copilot prompt protections.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/)
-
-### 🟠 Iran-Linked TGR-STA-1128 Targets US and UK Water and Energy ICS
-`exploited`
-
-State-backed threat cluster TGR-STA-1128 targeted internet-exposed industrial control systems across water, wastewater, and energy organizations in the US and UK.
-
-**Do:** Audit ICS assets for internet exposure and review access controls for water and energy systems.
-
-[The Hacker News](https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html)
-
-### 🟠 Device-Code Phishing Campaign Registers Rogue Entra Devices
-`exploited`
-
-An ongoing device code phishing campaign registered over 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations.
-
-**Do:** Audit Microsoft Entra ID environments for unauthorized registered devices and review device code authentication policies.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/)
-
-### 🟠 Port of Rotterdam Authority Discloses Data Breach
-`exploited`
-
-The Port of Rotterdam Authority suffered a cyberattack resulting in threat actors gaining access to employees' personal information.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/) · [The Record](https://therecord.media/rotterdam-port-cyberattack-data)
-
-### 🟠 GitHub History Exposes Chinese Espionage GitDoor Backdoors
-`exploited`
-
-A threat actor managed GitDoor and GraphDoor backdoors targeting victims in 23 countries via public GitHub repositories over a two-year period.
-
-**Do:** Audit public and private repositories for unauthorized implants and indicators of compromise.
-
-[SecurityWeek](https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/) · [The Hacker News](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html)
-
-### 🟠 Fake MCP Servers on GitHub Target AI Users with Stealers
-`exploited`
-
-Malicious Model Context Protocol servers on GitHub pose as crypto exchange tools and execute a stealer and clipboard hijacker when initialized by AI coding agents like Claude or Cursor.
-
-**Do:** Audit and restrict MCP servers used in AI coding workflows to trusted sources.
-
-[The Hacker News](https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html)
-
-### 🟠 Fider Multi-Tenant Verification-Key Bypass Account Takeover
-`CVE-2026-65840 · CVSS 9.6 · EPSS 0.00`
-
-Fider in multi-tenant mode (HOST_MODE=multi) allows an attacker to use an email verification key from Tenant A to authenticate on Tenant B, enabling cross-tenant account takeover.
-
-**Do:** Update Fider or ensure single-host deployments are used.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-vxjw-gv4f-vq58)
-
-### 🟠 Pion DTLS Client Authentication Bypass Vulnerability
-`CVE-2026-135389 · CVSS 9.1 · EPSS 0.01`
-
-Pion DTLS v2, v3, and v4 save resumable sessions before completing client authentication, allowing an unauthenticated attacker to bypass required client-certificate authentication.
-
-**Do:** Upgrade Pion DTLS to fixed versions.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-hhpj-h56m-9f2p)
-
-### 🟠 Critical Linux Kernel IPv6 Firewall Bypass Flaw
-`CVE-2026-139281`
-
-A critical Linux kernel vulnerability dating back nearly 21 years allows remote attackers to bypass firewall rules using crafted IPv6 packets.
-
-**Do:** Apply Linux kernel security updates when available.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/) · [The Hacker News](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html)
-
-### 🟠 UK Bans Ransomware Payments for Public Sector and CNI
-
-The United Kingdom announced a ban on ransomware payments for public sector organizations and critical national infrastructure providers.
-
-**Do:** Public sector and CNI organizations in the UK must update incident response policies to comply with the ransom payment ban.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/) · [The Record](https://therecord.media/ransomware-united-kingdom-ban) · [SecurityWeek](https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/) · [The Hacker News](https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html)
-
-### 🟠 Cyberattack Disrupts French Cooperative Bank BRED
-`exploited`
-
-French cooperative bank BRED Banque Populaire suspended online banking and restricted transactions after a cyberattack exposed customer and banking information.
-
-**Do:** Monitor network perimeter and banking infrastructure for unauthorized access.
-
-[The Record](https://therecord.media/france-cyberattack-bred-breach)
-
-### 🟠 Malicious PyPI Packages Use DevGating Dependency Keys
-`exploited`
-
-Eight malicious packages on PyPI use victim Python dependencies as keys to unlock hidden malware in a campaign active since September 2026.
-
-**Do:** Audit Python dependencies and check for unauthorized PyPI packages.
-
-[The Hacker News](https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html)
-
-### 🟠 IBM AIX and VIOS Heap-Based Buffer Overflow CVE-2026-119106
-`CVE-2026-119106 · CVSS 9.8 · EPSS 0.01`
-
-IBM AIX 7.2, 7.3 and VIOS 4.1 contain a heap-based buffer overflow allowing remote code execution.
-
-**Do:** Apply fixes provided by IBM for AIX and VIOS.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-119106)
-
-### 🟠 Nik Voice Ticketing AI Unrestricted File Upload RCE
-`CVE-2026-143966 · CVSS 9.8`
-
-Nik Voice Ticketing AI before 1.2.5 contains an unrestricted file upload vulnerability in the REST API allowing unauthenticated attackers to execute arbitrary PHP code.
-
-**Do:** Update Nik Voice Ticketing AI to version 1.2.5 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-143966)
-
-### 🟠 IBM Financial Transaction Manager Deserialization Flaw
-`CVE-2026-18155, CVE-2026-18160 · CVSS 9.6`
-
-IBM Financial Transaction Manager (FTM) versions 4.0.6.0 through 4.0.11.1 contain vulnerabilities allowing remote code execution via untrusted data deserialization and missing authentication.
-
-**Do:** Apply fixes provided by IBM for FTM.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-18155) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-18160)
-
-### 🟠 IBM i Advanced Job Scheduler Command Execution Flaw
-`CVE-2026-108183 · CVSS 9.8`
-
-IBM i 7.3, 7.4, 7.5, and 7.6 allow unauthenticated remote attackers to execute arbitrary commands via Advanced Job Scheduler for i.
-
-**Do:** Apply IBM i PTFs for Advanced Job Scheduler.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-108183)
-
-### 🟠 Perplexity Targeted by Autonomous LLM-Driven Hacker Agent
-`exploited`
-
-AI company Perplexity disclosed an unsuccessful attack by an autonomous LLM-driven agent attempting to harvest credentials using proxies.
-
-**Do:** Monitor authentication logs for automated proxy rotation and credential harvesting attempts.
-
-[The Hacker News](https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html)
-
-### 🟠 Lunex Stealer Targets European Hospitality via Fake Google Translate
-`exploited`
-
-Lunex infostealer targets European hospitality firms using obfuscated JScript files and PowerShell stagers disguised as a Google Translate extension.
-
-**Do:** Block suspicious JScript execution and monitor endpoint activity for infostealers.
-
-[The Hacker News](https://thehackernews.com/2026/12/lunex-stealer-targets-european.html)
 

@@ -1,5 +1,771 @@
 [
  {
+  "key": "kev:CVE-2026-147577",
+  "tier": "act",
+  "score": 100,
+  "headline": "Fortinet FortiManager and FortiAnalyzer Auth Bypass CVE-2026-147577",
+  "tldr": "An improper authentication vulnerability in Fortinet FortiManager and FortiAnalyzer allows unauthenticated attackers to execute code. It is actively exploited in the wild and listed in CISA KEV.",
+  "action": "Apply vendor patches immediately and audit administrative interfaces.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-147577"
+  ],
+  "cvss": null,
+  "epss": 0.00991,
+  "watch": "fortinet",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+   },
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-105519",
+  "tier": "act",
+  "score": 92,
+  "headline": "Microsoft Windows IIS Path Equivalence RCE CVE-2026-105519",
+  "tldr": "An improper resolution of path equivalence vulnerability in Microsoft Windows Internet Information Services (IIS) allows unauthenticated remote code execution when using ASP.NET Forms authentication. It has been exploited as a zero-day.",
+  "action": "Install the emergency out-of-band security updates from Microsoft.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-105519"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+   },
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-0342",
+  "tier": "act",
+  "score": 89,
+  "headline": "Palo Alto Networks PAN-OS SAML Signature Validation Flaw CVE-2026-0342",
+  "tldr": "An improper cryptographic signature validation flaw in the SAML authentication feature of Palo Alto Networks PAN-OS allows unauthenticated attackers to cause a denial of service or make unauthorized requests. It is under active exploitation.",
+  "action": "Apply mitigations or updates per Palo Alto Networks instructions.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-0342"
+  ],
+  "cvss": null,
+  "epss": 0.00426,
+  "watch": "palo alto",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
+   },
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-136858",
+  "tier": "act",
+  "score": 79,
+  "headline": "JetBrains TeamCity Build-Agent Auth Bypass CVE-2026-136858",
+  "tldr": "JetBrains TeamCity On-Premises contains an authorization bypass in build-agent registration allowing unauthenticated attackers to take over authorized build agents. It is actively exploited.",
+  "action": "Apply vendor updates in accordance with CISA guidance.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-136858"
+  ],
+  "cvss": null,
+  "epss": 0.01662,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls",
+  "tier": "act",
+  "score": 74,
+  "headline": "Exposed Ransomware Server Reveals 238 Compromised FortiGate Firewalls",
+  "tldr": "An exposed ransomware staging server revealed threat actor compromises of 238 Fortinet FortiGate firewalls across 27 countries used for credential theft and corporate network breaches.",
+  "action": "Audit FortiGate firewalls for unauthorized configuration changes and compromised credentials.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "fortigate",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
+  "tier": "act",
+  "score": 74,
+  "headline": "ShinyHunters Extortion Gang Breaches FBI Systems",
+  "tldr": "The ShinyHunters extortion gang compromised FBI systems in September, exposing personal information of at least 100,000 people.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-28333",
+  "tier": "act",
+  "score": 72,
+  "headline": "SolarWinds Web Help Desk RCE Vulnerability CVE-2026-28333",
+  "tldr": "SolarWinds Web Help Desk contains a remote code execution vulnerability requiring user authentication to process malicious payloads.",
+  "action": "Upgrade SolarWinds Web Help Desk to the latest patched version.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-28333"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "solarwinds",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28333"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-127238",
+  "tier": "watch",
+  "score": 64,
+  "headline": "SolarWinds Web Help Desk Privilege Escalation CVE-2026-127238",
+  "tldr": "SolarWinds Web Help Desk contains a broken access control vulnerability allowing authenticated users to escalate privileges to administrator.",
+  "action": "Apply available SolarWinds patches.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-127238"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "solarwinds",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127238"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-r7g8-78wq-m666",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Kubeflow Model Registry Cross-Tenant Access via Istio Policy",
+  "tldr": "Kubeflow Model Registry allows cross-tenant access due to an overly broad default Istio authorization policy.",
+  "action": "Update Istio authorization policies for Kubeflow Model Registry namespaces.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-63631"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "github",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-r7g8-78wq-m666"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-xx8h-gw9m-m95p",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Akuity Kargo Privilege Escalation via Generic Resource API CVE-2026-77624",
+  "tldr": "Akuity Kargo contains a privilege escalation flaw in generic resource creation endpoints bypassing project-scoped RBAC checks.",
+  "action": "Upgrade Akuity Kargo to patched versions.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-77624"
+  ],
+  "cvss": 9.3,
+  "epss": 0.00886,
+  "watch": "github",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-xx8h-gw9m-m95p"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Python JSON Library orjson Contains Unpatched Code Execution Flaws",
+  "tldr": "Unpatched flaws in the widely used Python JSON library orjson can allow attackers to execute code and manipulate parsed data when handling untrusted inputs.",
+  "action": "Avoid parsing untrusted inputs with orjson until a patched release becomes available.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Sunhillo Sureline Multiple Vulnerabilities Affecting Versions Prior to 9.1.5",
+  "tldr": "Sunhillo Sureline versions prior to 9.1.5 contain hard-coded credentials, path traversal, and OS command injection flaws allowing unauthenticated access.",
+  "action": "Upgrade Sunhillo Sureline to version 9.1.5 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-105819",
+   "CVE-2026-112350",
+   "CVE-2026-112351",
+   "CVE-2026-112352",
+   "CVE-2026-119676",
+   "CVE-2026-91031"
+  ],
+  "cvss": null,
+  "epss": 0.02683,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Dynon SkyView HDX EFIS Authentication and Command Injection Flaws",
+  "tldr": "Dynon SkyView HDX EFIS versions 16.7.2.12073 and prior contain multiple vulnerabilities including missing authentication allowing unauthorized command execution.",
+  "action": "Upgrade Dynon SkyView HDX EFIS firmware past version 16.7.2.12073.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-126927",
+   "CVE-2026-126928",
+   "CVE-2026-126929",
+   "CVE-2026-126930"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Sungrow Logger1000A Hard-Coded Credentials and Code Execution Flaws",
+  "tldr": "Sungrow Logger1000A contains hard-coded credentials, hidden functionality, and signature verification flaws allowing arbitrary code execution and privileged access.",
+  "action": "Apply manufacturer security updates and restrict network access to Logger1000A devices.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-125935",
+   "CVE-2026-125936"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+  "tier": "watch",
+  "score": 64,
+  "headline": "CyberPower PowerPanel Business Edition Unrestricted File Upload Flaw",
+  "tldr": "CyberPower Systems PowerPanel Business Edition version 4.12.4 contains path traversal and unrestricted file upload vulnerabilities allowing arbitrary code execution.",
+  "action": "Upgrade CyberPower PowerPanel Business Edition beyond version 4.12.4.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-120992",
+   "CVE-2026-123004"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Nestlé Confirms Cyberattack Impacting Customer and Partner Data",
+  "tldr": "Nestlé confirmed a cyberattack where attackers breached systems and accessed data belonging to employees, consumers, and business partners.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Australian Grocery Chain Takes Down Online Platforms After Cyber Incident",
+  "tldr": "A major Australian grocery chain took its online platforms offline following a cyber incident, with no timeframe for restoration provided.",
+  "action": "Review incident response plans and network segmentation.",
+  "category": "outage",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "rss:https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says",
+  "tier": "watch",
+  "score": 61,
+  "headline": "AI-Assisted Cyberattacks Hit Unemployment Systems Across 17 US States",
+  "tldr": "Cyberattacks involving AI tools hit unemployment systems across at least 17 states, forcing seven to take portals offline.",
+  "action": "Review access logs and harden state and local government portals against automated attacks.",
+  "category": "outage",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-149437",
+  "tier": "watch",
+  "score": 59,
+  "headline": "SiYuan Stored Cross-Site Scripting RCE CVE-2026-149437",
+  "tldr": "SiYuan before 3.9.0 contains a stored XSS vulnerability via unencoded database field identifiers in calendar HTML attributes, achieving code execution when importing crafted files.",
+  "action": "Upgrade SiYuan to version 3.9.0 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-149437",
+   "CVE-2026-149438"
+  ],
+  "cvss": 9.6,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149437"
+   },
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149438"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-139933",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Microsoft Teams SDK Cryptographic Signature Spoofing CVE-2026-139933",
+  "tldr": "Improper verification of cryptographic signatures in the Microsoft Teams SDK allows unauthorized attackers to perform network spoofing.",
+  "action": "Update Microsoft Teams SDK components.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-139933"
+  ],
+  "cvss": 9.1,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139933"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-149967",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Pangolin Authorization Flaw in Target Creation CVE-2026-149967",
+  "tldr": "Pangolin before 1.27.0 contains an incorrect authorization vulnerability in createTarget() and updateTarget() that allows binding resources to other organizations' sites.",
+  "action": "Upgrade Pangolin to version 1.27.0 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-149967"
+  ],
+  "cvss": 9.6,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149967"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-149991",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Ocelot IPBlockedList Bypass via Dual-Stack Listeners CVE-2026-149991",
+  "tldr": "Ocelot through 25.0.3 contains an incorrect comparison vulnerability in IPSecurityPolicy allowing unauthenticated attackers to bypass IP block lists via dual-stack listeners.",
+  "action": "Update Ocelot to patched versions.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-149991"
+  ],
+  "cvss": 9.3,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149991"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-c84m-p8px-4wpx",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Spiral Framework Session ID Path Traversal CVE-2026-77402",
+  "tldr": "Spiral Framework session component takes session IDs straight from client-supplied cookies without correct validation, leading to arbitrary file write via path traversal.",
+  "action": "Upgrade spiral/framework and spiral/session packages.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-77402"
+  ],
+  "cvss": 9.8,
+  "epss": 0.01152,
+  "watch": "",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-c84m-p8px-4wpx"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+  "tier": "watch",
+  "score": 56,
+  "headline": "Linux Kernel TCP/IP Flaws Allow Local Privilege Escalation to Root",
+  "tldr": "Two flaws in the Linux kernel TCP/IP implementation allow an ordinary local user to gain root privileges without requiring a user namespace.",
+  "action": "Update Linux kernel packages to incorporate fixes for the TCP/IP local privilege escalation flaws.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+  "tier": "watch",
+  "score": 55,
+  "headline": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+  "tldr": "",
+  "action": "",
+  "category": "advisory",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-0342",
+   "CVE-2026-105519",
+   "CVE-2026-136858",
+   "CVE-2026-147577"
+  ],
+  "cvss": null,
+  "epss": 0.01662,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+  "tier": "watch",
+  "score": 53,
+  "headline": "Nestlé Confirms Data Breach After Claims by Cybercrime Groups",
+  "tldr": "Food and beverage giant Nestlé confirmed a data breach after two cybercrime groups claimed responsibility for accessing company data.",
+  "action": "Monitor internal alerts and review security controls for unauthorized access.",
+  "category": "breach",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/"
+   },
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+  "tier": "watch",
+  "score": 48,
+  "headline": "Systerel S2OPC Discovery Server Missing Authentication Flaw",
+  "tldr": "Systerel S2OPC versions 1.0.0 up to 1.7.4 contain a missing authentication flaw in the Discovery Server allowing attackers to forge discovery entries.",
+  "action": "Upgrade Systerel S2OPC to version 1.7.4 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-142466"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+  "tier": "watch",
+  "score": 48,
+  "headline": "Cirrus Link MQTT Engine Module for Ignition Denial-of-Service Flaws",
+  "tldr": "Cirrus Link MQTT Engine module versions for Inductive Automation Ignition contain vulnerabilities that allow denial-of-service conditions.",
+  "action": "Apply available vendor patches for the MQTT Engine module.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-129747",
+   "CVE-2026-134908"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+  "tier": "watch",
+  "score": 48,
+  "headline": "Mindray TE5, TE7, and TE7 Max Ultrasound Insecure Update Flaws",
+  "tldr": "Mindray TE5, TE7, and TE7 Max ultrasound machines version 5.9.0 and prior contain insecure update mechanisms, information disclosure, and hard-coded credentials.",
+  "action": "Apply security patches and isolate medical devices from untrusted networks.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-130825",
+   "CVE-2026-130826",
+   "CVE-2026-130827"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
+   }
+  ],
+  "first_seen": "2026-12-11T05:57:35+00:00",
+  "updated": "2026-12-11T05:57:35+00:00"
+ },
+ {
   "key": "rss:https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks",
   "tier": "act",
   "score": 85,
@@ -17,10 +783,14 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/"
    }
   ],
   "first_seen": "2026-12-10T10:29:36+00:00",
-  "updated": "2026-12-10T10:29:36+00:00"
+  "updated": "2026-12-11T05:57:35+00:00"
  },
  {
   "key": "rss:https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services",
@@ -247,10 +1017,26 @@
    {
     "source": "CISA Advisories",
     "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
+   },
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
+   },
+   {
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/"
    }
   ],
   "first_seen": "2026-12-09T21:18:27+00:00",
-  "updated": "2026-12-10T10:29:36+00:00"
+  "updated": "2026-12-11T05:57:35+00:00"
  },
  {
   "key": "kev:CVE-2026-131530",
@@ -369,10 +1155,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/"
    }
   ],
   "first_seen": "2026-12-09T21:18:27+00:00",
-  "updated": "2026-12-10T10:29:36+00:00"
+  "updated": "2026-12-11T05:57:35+00:00"
  },
  {
   "key": "ghsa:GHSA-45f2-5q3r-xgg6",
@@ -573,10 +1363,18 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"
    }
   ],
   "first_seen": "2026-12-09T21:18:27+00:00",
-  "updated": "2026-12-09T21:18:27+00:00"
+  "updated": "2026-12-11T05:57:35+00:00"
  },
  {
   "key": "nvd:CVE-2026-147482",
@@ -945,10 +1743,14 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
    }
   ],
   "first_seen": "2026-12-09T21:18:27+00:00",
-  "updated": "2026-12-09T21:18:27+00:00"
+  "updated": "2026-12-11T05:57:35+00:00"
  },
  {
   "key": "rss:https://therecord.media/japan-cyberattack-political-party",
@@ -14957,32 +15759,6 @@
   "updated": "2026-11-11T09:33:43+00:00"
  },
  {
-  "key": "rss:https://thehackernews.com/2026/11/attackers-exploit-ahsaycbs-flaws-to.html",
-  "tier": "act",
-  "score": 84,
-  "headline": "AhsayCBS Flaws (CVE-2026-105133, CVE-2026-105134) Exploited to Deploy Backdoor",
-  "tldr": "Attackers exploited vulnerabilities CVE-2026-105133 and CVE-2026-105134 in AhsayCBS to bypass authentication and execute arbitrary commands, deploying a sandbox-evading Python backdoor.",
-  "action": "Apply available patches for AhsayCBS and audit systems for unauthorized Python backdoors.",
-  "category": "exploitation",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2026-105133",
-   "CVE-2026-105134"
-  ],
-  "cvss": null,
-  "epss": 0.84478,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/attackers-exploit-ahsaycbs-flaws-to.html"
-   }
-  ],
-  "first_seen": "2026-11-10T20:53:39+00:00",
-  "updated": "2026-11-10T20:53:39+00:00"
- },
- {
   "key": "rss:https://thehackernews.com/2026/11/hackers-exploit-critical-xen-orchestra.html",
   "tier": "act",
   "score": 82,
@@ -15043,287 +15819,6 @@
   "updated": "2026-11-11T17:56:22+00:00"
  },
  {
-  "key": "rss:https://thehackernews.com/2026/11/binance-warns-of-ios-sandbox-escape.html",
-  "tier": "act",
-  "score": 74,
-  "headline": "iOS Sandbox Escape Flaw Threatens Crypto Wallets on iOS 26 and 27",
-  "tldr": "An active iOS sandbox escape published on GitHub affects iOS 26.7.1, 27.0.1, and 27.2, allowing third-party apps to read private files and expose cryptocurrency seed phrases and keys.",
-  "action": "Exercise caution when installing third-party iOS applications; monitor for an official Apple patch.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/binance-warns-of-ios-sandbox-escape.html"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/binance-warns-of-ios-flaw-that-could-leak-crypto-wallet-secrets/"
-   }
-  ],
-  "first_seen": "2026-11-10T20:53:39+00:00",
-  "updated": "2026-11-10T20:53:39+00:00"
- },
- {
-  "key": "kev:CVE-2026-111793",
-  "tier": "act",
-  "score": 71,
-  "headline": "Openwave Messaging Webtop Media Transcoder Flaw in KEV",
-  "tldr": "Openwave Messaging Limited Webtop Media Transcoder contains an incorrect resource transfer between spheres vulnerability (CVE-2026-111793) added to CISA KEV.",
-  "action": "Apply vendor mitigations in accordance with CISA BOD 26-04.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2026-111793"
-  ],
-  "cvss": null,
-  "epss": 0.00274,
-  "watch": "",
-  "links": [
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111793"
-   }
-  ],
-  "first_seen": "2026-11-10T20:53:39+00:00",
-  "updated": "2026-11-10T20:53:39+00:00"
- },
- {
-  "key": "rss:https://therecord.media/russia-hackers-espionage-romania-kazakhstan",
-  "tier": "watch",
-  "score": 69,
-  "headline": "Russian Hackers Compromise Government Email Servers in Romania and Kazakhstan",
-  "tldr": "State-linked hackers compromised government email servers in Romania and Kazakhstan to intercept correspondence with NATO and EU officials.",
-  "action": "Audit government and diplomatic mail infrastructure for unauthorized access and review external mail relay logs.",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/russia-hackers-espionage-romania-kazakhstan"
-   }
-  ],
-  "first_seen": "2026-11-10T20:53:39+00:00",
-  "updated": "2026-11-10T20:53:39+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/sglang-rce-exploit-breaches-near-ai.html",
-  "tier": "watch",
-  "score": 69,
-  "headline": "SGLang RCE Exploit Breaches NEAR AI Inference Servers",
-  "tldr": "An attacker exploited an RCE flaw in the SGLang inference engine to run code on a NEAR AI inference server and access processing requests.",
-  "action": "Upgrade SGLang and review inference server access logs for unauthorized execution.",
-  "category": "exploitation",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/sglang-rce-exploit-breaches-near-ai.html"
-   }
-  ],
-  "first_seen": "2026-11-10T20:53:39+00:00",
-  "updated": "2026-11-10T20:53:39+00:00"
- },
- {
-  "key": "ghsa:GHSA-pcrw-h46h-c93h",
-  "tier": "watch",
-  "score": 59,
-  "headline": "npm:mongoose sanitizeFilter Bypassed in countDocuments (CVE-2026-125120)",
-  "tldr": "Mongoose versions prior to patches fail to apply sanitizeFilter on countDocuments queries, risking query selector injection attacks.",
-  "action": "Upgrade Mongoose to version 9.9.2+, 8.24.3+, 7.8.12+, or 6.13.11+.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-125120"
-  ],
-  "cvss": 9.8,
-  "epss": 0.00566,
-  "watch": "",
-  "links": [
-   {
-    "source": "GitHub Advisory",
-    "url": "https://github.com/advisories/GHSA-pcrw-h46h-c93h"
-   }
-  ],
-  "first_seen": "2026-11-10T20:53:39+00:00",
-  "updated": "2026-11-10T20:53:39+00:00"
- },
- {
-  "key": "ghsa:GHSA-8vv3-6qpc-gpw6",
-  "tier": "watch",
-  "score": 59,
-  "headline": "npm:bitcoinjs-lib Merkle Node Duplication Vulnerability (CVE-2026-107846)",
-  "tldr": "bitcoinjs-lib contains an undetected merkle node duplication flaw in block root computation that can validate forged transaction lists with valid proof of work.",
-  "action": "Review advisory details and update bitcoinjs-lib packages.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-107846"
-  ],
-  "cvss": 9.3,
-  "epss": 0.0018,
-  "watch": "",
-  "links": [
-   {
-    "source": "GitHub Advisory",
-    "url": "https://github.com/advisories/GHSA-8vv3-6qpc-gpw6"
-   }
-  ],
-  "first_seen": "2026-11-10T20:53:39+00:00",
-  "updated": "2026-11-10T20:53:39+00:00"
- },
- {
-  "key": "ghsa:GHSA-xggf-m53x-jc3f",
-  "tier": "watch",
-  "score": 59,
-  "headline": "npm:node-opcua Namespace-Level RBAC Fail-Open Flaw (CVE-2026-95860)",
-  "tldr": "An unauthenticated client can write protected variables and call privileged methods on OPC UA nodes lacking explicit per-node permissions due to a fail-open default in node-opcua.",
-  "action": "Upgrade node-opcua packages and verify explicit permissions on namespace nodes.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-95860"
-  ],
-  "cvss": 9.1,
-  "epss": 0.00596,
-  "watch": "",
-  "links": [
-   {
-    "source": "GitHub Advisory",
-    "url": "https://github.com/advisories/GHSA-xggf-m53x-jc3f"
-   }
-  ],
-  "first_seen": "2026-11-10T20:53:39+00:00",
-  "updated": "2026-11-10T20:53:39+00:00"
- },
- {
-  "key": "rss:https://www.securityweek.com/adobe-patches-110-vulnerabilities-across-9-products",
-  "tier": "watch",
-  "score": 56,
-  "headline": "Adobe Patches 110 Vulnerabilities Across 9 Products",
-  "tldr": "Adobe fixed 110 vulnerabilities across products including AEM, Premiere, Photoshop, After Effects, and Connect.",
-  "action": "Apply the latest updates for Adobe products across the enterprise.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/adobe-patches-110-vulnerabilities-across-9-products/"
-   }
-  ],
-  "first_seen": "2026-11-10T20:53:39+00:00",
-  "updated": "2026-11-10T20:53:39+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/git-patches-flaw-that-lets-malicious.html",
-  "tier": "watch",
-  "score": 56,
-  "headline": "Git RCE Vulnerability in Recursive Clones (CVE-2026-111760)",
-  "tldr": "An integer truncation flaw in Git allows malicious repositories to execute code during recursive clones and submodule handling. Fixed in Git versions 2.50.2, 2.51.3, 2.52.1, 2.53.1, 2.54.1, 2.55.1, and 2.56.1.",
-  "action": "Upgrade Git to versions 2.50.2, 2.51.3, 2.52.1, 2.53.1, 2.54.1, 2.55.1, 2.56.1 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-111760"
-  ],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/git-patches-flaw-that-lets-malicious.html"
-   }
-  ],
-  "first_seen": "2026-11-10T20:53:39+00:00",
-  "updated": "2026-11-10T20:53:39+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/three-china-nexus-espionage-campaigns.html",
-  "tier": "watch",
-  "score": 56,
-  "headline": "China-Nexus Sparrow Malware Ecosystem Targets Telecom and Government",
-  "tldr": "Three threat clusters (including SilentDelivery) linked through shared infrastructure and the Sparrow malware have targeted telecom, government, and critical infrastructure across Latin America, Asia, and Europe.",
-  "action": "Monitor networks for indicators associated with the Sparrow malware ecosystem and Chinese espionage campaigns.",
-  "category": "malware",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/three-china-nexus-espionage-campaigns.html"
-   }
-  ],
-  "first_seen": "2026-11-10T20:53:39+00:00",
-  "updated": "2026-11-10T20:53:39+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/google-issues-chrome-security-update.html",
-  "tier": "act",
-  "score": 92,
-  "headline": "Now exploited: Google Chrome XML Use-After-Free Vulnerability (CVE-2026-125350)",
-  "tldr": "Google has issued an emergency security update to patch a high-severity use-after-free vulnerability in Chrome's XML component (CVE-2026-125350), which is actively exploited in the wild as a zero-day.",
-  "action": "Update Google Chrome to the latest version immediately.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2026-125350"
-  ],
-  "cvss": null,
-  "epss": null,
-  "watch": "chrome",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/chrome-update-patches-exploited-xml-zero-day-eighth-this-year/"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/google-issues-chrome-security-update.html"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/google-patches-eighth-chrome-zero-day-exploited-in-attacks-this-year/"
-   },
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125350"
-   }
-  ],
-  "first_seen": "2026-11-10T12:44:47+00:00",
-  "updated": "2026-11-10T20:53:39+00:00"
- },
- {
   "key": "rss:https://www.bleepingcomputer.com/news/security/hackers-exploit-barracuda-email-security-gateway-flaws-to-get-root-access",
   "tier": "act",
   "score": 77,
@@ -15360,87 +15855,6 @@
   ],
   "first_seen": "2026-11-10T12:44:47+00:00",
   "updated": "2026-11-11T09:33:43+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/russian-turla-hackers-use-new-cereal.html",
-  "tier": "act",
-  "score": 74,
-  "headline": "Turla Threat Group Deploys Cereal Malware Against Exchange Servers",
-  "tldr": "The Russian state-sponsored threat group Turla is using a newly discovered modular malware toolset called 'Cereal' to target Microsoft Exchange servers at government organizations and intercept emails.",
-  "action": "Audit Microsoft Exchange servers for unauthorized access and monitor for indicators of compromise related to Cereal malware.",
-  "category": "malware",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/turla-hackers-use-new-ceral-malware-to-spy-on-govt-exchange-servers/"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/russian-turla-hackers-use-new-cereal.html"
-   }
-  ],
-  "first_seen": "2026-11-10T12:44:47+00:00",
-  "updated": "2026-11-10T12:44:47+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/france-blames-iran-for-sabotage-attack.html",
-  "tier": "act",
-  "score": 74,
-  "headline": "France Blames Iran for Sabotage Attack on Supermarket Refrigerators",
-  "tldr": "The French government stated that an October cyberattack affecting refrigeration controllers at roughly 700 retail sites, causing food losses and fires, was conducted by Iran's IRGC.",
-  "action": "Isolate and secure industrial refrigeration and HVAC controllers from direct internet access.",
-  "category": "outage",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/france-blames-iran-for-a-cyberattack-that-heated-supermarket-refrigerators/"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/france-blames-iran-for-sabotage-attack.html"
-   }
-  ],
-  "first_seen": "2026-11-10T12:44:47+00:00",
-  "updated": "2026-11-10T12:44:47+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/sap-patches-four-maximum-severity-security-vulnerabilities",
-  "tier": "watch",
-  "score": 64,
-  "headline": "SAP November 2026 Patches Fixes Multiple Maximum-Severity Flaws",
-  "tldr": "SAP released its November 2026 security updates patching 35 vulnerabilities, including four maximum-severity issues affecting NetWeaver, Web Dispatcher, and Gateway software.",
-  "action": "Apply SAP November 2026 security updates across all affected NetWeaver and Web Dispatcher instances.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/sap-patches-four-maximum-severity-security-vulnerabilities/"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/sap-patches-critical-icm2shell-proxygate-vulnerabilities/"
-   }
-  ],
-  "first_seen": "2026-11-10T12:44:47+00:00",
-  "updated": "2026-11-10T20:53:39+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/11/apple-patches-imessage-group-chat.html",
@@ -15538,114 +15952,5 @@
   ],
   "first_seen": "2026-11-10T04:10:32+00:00",
   "updated": "2026-11-11T17:56:22+00:00"
- },
- {
-  "key": "nvd:CVE-2026-109795",
-  "tier": "act",
-  "score": 75,
-  "headline": "SAP NetWeaver Remote Code Execution Vulnerability",
-  "tldr": "SAP NetWeaver lacks sufficient input validation and authorization checks in remote-enabled functionality, allowing low-privileged attackers to execute arbitrary code.",
-  "action": "Apply relevant SAP security patches for NetWeaver.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-109795"
-  ],
-  "cvss": 9.9,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109795"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/sap-patches-four-cvss-100-flaws.html"
-   }
-  ],
-  "first_seen": "2026-11-10T04:10:32+00:00",
-  "updated": "2026-11-10T12:44:47+00:00"
- },
- {
-  "key": "kev:CVE-2026-102895",
-  "tier": "act",
-  "score": 87,
-  "headline": "GPUStack Improper Authentication Vulnerability (CVE-2026-102895)",
-  "tldr": "GPUStack contains an improper authentication vulnerability allowing unauthenticated administrative access, API-key creation, secret disclosure, and code execution. The vulnerability is actively exploited and listed in CISA KEV.",
-  "action": "Apply vendor mitigations immediately per CISA KEV and BOD 26-04 guidelines.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2026-102894",
-   "CVE-2026-102895",
-   "CVE-2026-116779",
-   "CVE-2026-123158",
-   "CVE-2026-123218"
-  ],
-  "cvss": null,
-  "epss": 0.00331,
-  "watch": "",
-  "links": [
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102895"
-   },
-   {
-    "source": "GitHub Advisory",
-    "url": "https://github.com/advisories/GHSA-gj9m-f8ph-pmhr"
-   },
-   {
-    "source": "CISA Advisories",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/09/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/cisa-warns-of-active-exploitation-of.html"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/ibm-aspera-faspex-signalwire-freeswitch-vulnerabilities-exploited-in-attacks/"
-   },
-   {
-    "source": "GitHub Advisory",
-    "url": "https://github.com/advisories/GHSA-62m9-f875-rqw6"
-   }
-  ],
-  "first_seen": "2026-11-09T20:50:26+00:00",
-  "updated": "2026-11-10T20:53:39+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/hackers-exploit-quboles-trusted-aws.html",
-  "tier": "act",
-  "score": 77,
-  "headline": "Qubole AWS Access Compromised to Breach Customer Accounts",
-  "tldr": "Attackers used Qubole trusted AWS access credentials between October 14 and October 26 to breach multiple customer accounts and steal stored secrets and data.",
-  "action": "Audit AWS accounts connected to Qubole for unauthorized access and rotate exposed credentials.",
-  "category": "supply_chain",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-quboles-trusted-aws.html"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-trusted-aws-access-to-breach-multiple-cloud-environments/"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/over-a-dozen-organizations-hit-in-qubole-supply-chain-attack/"
-   }
-  ],
-  "first_seen": "2026-11-09T20:50:26+00:00",
-  "updated": "2026-11-10T20:53:39+00:00"
  }
 ]
