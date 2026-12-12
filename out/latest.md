@@ -2,6 +2,52 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-12
+
+### 🟠 HashiCorp Confirms HCP Terraform Breach and Outage
+`exploited`
+
+HashiCorp confirmed that a breach of its HCP Terraform service impacted a small subset of customers following unauthorized access, leaving the service offline.
+
+**Do:** Check for direct notifications from HashiCorp and review HCP Terraform environments.
+
+[The Hacker News](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)
+
+### 🟠 NemesIIS Attackers Use ARTEX AI for Secret Hunting
+`exploited`
+
+Attackers exploiting the NemesIIS flaw in classic ASP.NET used the ARTEX AI framework to search compromised servers for machine keys and database credentials to maintain post-patch access.
+
+**Do:** Audit ASP.NET servers for compromise and rotate machine keys and credentials.
+
+[The Hacker News](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html)
+
+### 🟠 Microsoft Details ShadowWraith Windows Backdoor
+`exploited`
+
+Russia-linked Turla espionage group is using ShadowWraith, a Windows backdoor that compiles and runs C# source code in memory on infected machines.
+
+**Do:** Monitor for anomalous in-memory C# compilation and execution associated with ShadowWraith.
+
+[The Hacker News](https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html)
+
+### 🟠 Ledger Bitcoin App and Crypto App Signing Flaw
+
+A signing flaw in Ledger devices affects Taproot accounts using Ledger Bitcoin apps older than version 2.6.0 and seven other apps, risking private key derivation after sufficient signed transactions. Affected users are advised to update and move funds.
+
+**Do:** Install available updates for Ledger apps and move funds from at-risk accounts.
+
+[The Hacker News](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html)
+
+### 🟠 Convex-dev/auth Account Takeover via Brute-Force Flaw
+`CVSS 9.3`
+
+The npm package @convex-dev/auth versions 0.0.25 up to 0.0.96 contains an authentication weakness allowing account takeover via brute-force attacks on verification codes. Users should update to version 0.0.98 or later.
+
+**Do:** Update @convex-dev/auth to version 0.0.98 or later.
+
+[GitHub Advisory](https://github.com/advisories/GHSA-hmvv-g278-4x95)
+
 ## 2026-12-11
 
 ### 🔴 Fortinet FortiManager and FortiAnalyzer Auth Bypass CVE-2026-147577
@@ -1400,33 +1446,6 @@ ARTEX 0.6.0 through 0.6.x contains an IP pinning bypass vulnerability allowing p
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145659)
 
 ## 2026-12-05
-
-### 🟠 G.SKILL Official Website Compromised to Distribute Backdoor
-`exploited`
-
-The official G.SKILL website was hacked, and threat actors modified software download links to distribute malware acting as a backdoor on Windows devices.
-
-**Do:** Avoid downloading software from the G.SKILL website until the compromise is resolved and files are verified.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)
-
-### 🟠 Algernon Authorization Bypass on Case-Insensitive Filesystems
-`CVE-2026-68548 · CVSS 9.4 · EPSS 0.01`
-
-Algernon web server contains an authorization bypass vulnerability (CVE-2026-68548) due to case-sensitive prefix checks when serving files on case-insensitive filesystems like Windows NTFS or macOS APFS, allowing unauthenticated access to protected paths.
-
-**Do:** Upgrade Algernon to a patched version or deploy behind a case-normalizing reverse proxy.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-vm84-8c4p-64hx)
-
-### 🟠 UltraMob iOS Spyware Discovered on Apple App Store
-`exploited`
-
-An Italian spyware vendor named Robco SpA placed the UltraMob spyware on the Apple App Store under the name MySupport, evading detection for six months.
-
-**Do:** Audit iOS devices for unauthorized or suspicious support applications.
-
-[The Hacker News](https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html)
 
 ### 🟠 Mixpanel Discloses Security Breach Impacting Customers
 `exploited`

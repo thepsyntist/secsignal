@@ -1,5 +1,120 @@
 [
  {
+  "key": "rss:https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+  "tier": "watch",
+  "score": 69,
+  "headline": "HashiCorp Confirms HCP Terraform Breach and Outage",
+  "tldr": "HashiCorp confirmed that a breach of its HCP Terraform service impacted a small subset of customers following unauthorized access, leaving the service offline.",
+  "action": "Check for direct notifications from HashiCorp and review HCP Terraform environments.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+   }
+  ],
+  "first_seen": "2026-12-12T14:54:40+00:00",
+  "updated": "2026-12-12T14:54:40+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+  "tier": "watch",
+  "score": 69,
+  "headline": "NemesIIS Attackers Use ARTEX AI for Secret Hunting",
+  "tldr": "Attackers exploiting the NemesIIS flaw in classic ASP.NET used the ARTEX AI framework to search compromised servers for machine keys and database credentials to maintain post-patch access.",
+  "action": "Audit ASP.NET servers for compromise and rotate machine keys and credentials.",
+  "category": "exploitation",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+   }
+  ],
+  "first_seen": "2026-12-12T14:54:40+00:00",
+  "updated": "2026-12-12T14:54:40+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Microsoft Details ShadowWraith Windows Backdoor",
+  "tldr": "Russia-linked Turla espionage group is using ShadowWraith, a Windows backdoor that compiles and runs C# source code in memory on infected machines.",
+  "action": "Monitor for anomalous in-memory C# compilation and execution associated with ShadowWraith.",
+  "category": "malware",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+   }
+  ],
+  "first_seen": "2026-12-12T14:54:40+00:00",
+  "updated": "2026-12-12T14:54:40+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Ledger Bitcoin App and Crypto App Signing Flaw",
+  "tldr": "A signing flaw in Ledger devices affects Taproot accounts using Ledger Bitcoin apps older than version 2.6.0 and seven other apps, risking private key derivation after sufficient signed transactions. Affected users are advised to update and move funds.",
+  "action": "Install available updates for Ledger apps and move funds from at-risk accounts.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+   }
+  ],
+  "first_seen": "2026-12-12T14:54:40+00:00",
+  "updated": "2026-12-12T14:54:40+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-hmvv-g278-4x95",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Convex-dev/auth Account Takeover via Brute-Force Flaw",
+  "tldr": "The npm package @convex-dev/auth versions 0.0.25 up to 0.0.96 contains an authentication weakness allowing account takeover via brute-force attacks on verification codes. Users should update to version 0.0.98 or later.",
+  "action": "Update @convex-dev/auth to version 0.0.98 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": 9.3,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-hmvv-g278-4x95"
+   }
+  ],
+  "first_seen": "2026-12-12T14:54:40+00:00",
+  "updated": "2026-12-12T14:54:40+00:00"
+ },
+ {
   "key": "kev:CVE-2026-140097",
   "tier": "act",
   "score": 92,
@@ -15839,191 +15954,6 @@
   "updated": "2026-11-13T01:11:15+00:00"
  },
  {
-  "key": "nvd:CVE-2026-76954",
-  "tier": "watch",
-  "score": 67,
-  "headline": "Synology DiskStation Manager Auth API SQL Injection (CVE-2026-76954)",
-  "tldr": "An SQL injection vulnerability in the Auth API of Synology DiskStation Manager (DSM) before 7.2.1-69057-13, 7.2.2-72806-10, 7.3.2-86009-5, and 7.4.1-90080-1 allows remote attackers to read/write files and cause DoS.",
-  "action": "Update Synology DiskStation Manager to the latest patched versions.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-76954"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76954"
-   }
-  ],
-  "first_seen": "2026-11-12T09:55:36+00:00",
-  "updated": "2026-11-12T09:55:36+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/critical-pre-auth-mongodb-flaw-cve-2026.html",
-  "tier": "watch",
-  "score": 64,
-  "headline": "Node.js and MongoDB Vulnerabilities Threaten Server Stability and Memory",
-  "tldr": "Node.js fixed 16 flaws (including HTTP/2 memory leaks and crashes on release lines 24.x and 26.x), and MongoDB patched a pre-auth crash flaw (CVE-2026-118383) in replica sets.",
-  "action": "Upgrade Node.js to versions 22.23.5, 24.22.3, or 26.13.1, and update MongoDB server.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-118383"
-  ],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/nodejs-fixes-16-flaws-including-http2.html"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/critical-pre-auth-mongodb-flaw-cve-2026.html"
-   }
-  ],
-  "first_seen": "2026-11-12T09:55:36+00:00",
-  "updated": "2026-11-12T09:55:36+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/active-screenconnect-attacks-breach-msps-impact-dozens-of-organizations",
-  "tier": "act",
-  "score": 77,
-  "headline": "Active ScreenConnect Attacks Breach MSPs and Customer Devices",
-  "tldr": "An active malware campaign is targeting managed service providers by compromising ScreenConnect environments to deploy rogue remote-access clients.",
-  "action": "Audit ScreenConnect instances and review connected client devices for unauthorized remote-access tools.",
-  "category": "exploitation",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/active-screenconnect-attacks-breach-msps-impact-dozens-of-organizations/"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/screenconnect-attacks-target-at-least.html"
-   }
-  ],
-  "first_seen": "2026-11-12T00:49:44+00:00",
-  "updated": "2026-11-12T09:55:36+00:00"
- },
- {
-  "key": "nvd:CVE-2026-126768",
-  "tier": "watch",
-  "score": 67,
-  "headline": "OpsTree REMS Authentication Bypass Flaw (CVE-2026-126768)",
-  "tldr": "OpsTree REMS through 1.0.0 contains an authentication bypass vulnerability allowing unauthenticated attackers to obtain SuperUser access by manipulating the is_local_auth field.",
-  "action": "Apply available patches or restrict access to OpsTree REMS.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-126768"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126768"
-   }
-  ],
-  "first_seen": "2026-11-12T00:49:44+00:00",
-  "updated": "2026-11-12T00:49:44+00:00"
- },
- {
-  "key": "nvd:CVE-2026-126797",
-  "tier": "watch",
-  "score": 67,
-  "headline": "NextScan Hardcoded JWT Signing Key Flaw (CVE-2026-126797)",
-  "tldr": "NextScan 1.1.0 through 1.2.0 contains an authentication bypass vulnerability due to a hardcoded JWT signing key, enabling attackers to forge administrator tokens.",
-  "action": "Update NextScan to a patched version and rotate secrets.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-126797"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126797"
-   }
-  ],
-  "first_seen": "2026-11-12T00:49:44+00:00",
-  "updated": "2026-11-12T00:49:44+00:00"
- },
- {
-  "key": "nvd:CVE-2026-126812",
-  "tier": "watch",
-  "score": 64,
-  "headline": "blueprintUE Self-Hosted Default Password Flaw (CVE-2026-126812)",
-  "tldr": "blueprintUE Self-Hosted Edition before 4.3.7 has an insecure default configuration setting MYSQL_ALLOW_EMPTY_PASSWORD=yes, allowing unauthenticated attackers to access MariaDB as root.",
-  "action": "Update blueprintUE to 4.3.7 or later and secure database credentials.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-126812"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "docker",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126812"
-   }
-  ],
-  "first_seen": "2026-11-12T00:49:44+00:00",
-  "updated": "2026-11-12T00:49:44+00:00"
- },
- {
-  "key": "nvd:CVE-2026-123710",
-  "tier": "watch",
-  "score": 67,
-  "headline": "Red Hat Quay Authentication and Key Rotation Flaws",
-  "tldr": "Unauthenticated clients can obtain anonymous registry tokens and manipulate service key rotation endpoints in Red Hat Quay, allowing unauthorized signing key installation and repository access.",
-  "action": "Apply Red Hat Quay security updates as provided by Red Hat.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-123710"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123710"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/critical-red-hat-quay-vulnerability-could-expose-private-container-images/"
-   }
-  ],
-  "first_seen": "2026-11-11T17:56:22+00:00",
-  "updated": "2026-11-12T09:55:36+00:00"
- },
- {
   "key": "rss:https://www.bleepingcomputer.com/news/security/maersk-confirms-data-breach-as-whitearmor-ransomware-demands-5-million",
   "tier": "watch",
   "score": 61,
@@ -16053,67 +15983,5 @@
   ],
   "first_seen": "2026-11-11T17:56:22+00:00",
   "updated": "2026-11-13T01:11:15+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/emudhra-revokes-8-more-cas-it.html",
-  "tier": "watch",
-  "score": 61,
-  "headline": "eMudhra Revokes 8 More Intermediate CAs Following Script Error",
-  "tldr": "eMudhra has revoked 8 additional intermediate certificate authorities following an internal Python script key compromise issue previously disclosed in October.",
-  "action": "Verify and update trust stores if relying on eMudhra intermediate certificates.",
-  "category": "supply_chain",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/emudhra-revokes-8-more-cas-it.html"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/emudhra-revokes-8-more-ca-certificates-after-private-key-mishap/"
-   }
-  ],
-  "first_seen": "2026-11-11T17:56:22+00:00",
-  "updated": "2026-11-12T00:49:44+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/fireworks-ai-discloses-new-breach-after-cloud-provider-hack",
-  "tier": "watch",
-  "score": 53,
-  "headline": "Fireworks AI Discloses Breach Following Third-Party Cloud Compromise",
-  "tldr": "AI startup Fireworks AI disclosed a security breach where attackers accessed development machines after compromising a third-party cloud provider.",
-  "action": "Review third-party cloud access controls and audit development machine logs.",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/fireworks-ai-discloses-new-breach-after-cloud-provider-hack/"
-   },
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/ai-company-fireworks-says-hackers-stole-data-in-oct-attacks"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/fireworks-ai-breach-widens-to-expose.html"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/notion-says-fireworks-breach-exposed-customer-ai-chat-transcripts/"
-   }
-  ],
-  "first_seen": "2026-11-10T12:44:47+00:00",
-  "updated": "2026-11-12T00:49:44+00:00"
  }
 ]
