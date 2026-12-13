@@ -4,6 +4,15 @@
 
 ## 2026-12-13
 
+### 🟠 D-Link E15 DHMAPI OS Command Injection Vulnerability
+`CVE-2026-150724 · CVSS 9.1`
+
+D-Link E15 version 1.20 contains an OS command injection vulnerability in the DHMAPI component via the NTPServer argument in /bin/httpd. A public exploit is available.
+
+**Do:** Apply vendor patches or restrict network access to vulnerable D-Link E15 routers.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-150724)
+
 ### 🟠 Letta insecure default PostgreSQL superuser configuration
 `CVE-2026-150649 · CVSS 9.8`
 
@@ -1406,51 +1415,4 @@ The Patchwork threat group targeted 123 organizations across Pakistan, China, an
 **Do:** Audit email gateways for spear-phishing indicators associated with Patchwork campaigns.
 
 [The Hacker News](https://thehackernews.com/2026/12/patchwork-hackers-target-123.html)
-
-## 2026-12-06
-
-### 🟠 Principal Financial Group Takes Systems Offline Following Cyberattack
-`exploited`
-
-Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing customer service disruptions.
-
-**Do:** Monitor internal services integrated with Principal Financial Group for outages.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/)
-
-### 🟠 NebulaGraph Missing Authentication Vulnerability CVE-2026-145810
-`CVE-2026-145810 · CVSS 9.8`
-
-NebulaGraph through 3.8.0 contains a missing authentication flaw in the metad Thrift MetaService, allowing unauthenticated attackers to invoke user and role management RPCs, list password hashes, and create accounts with GOD roles.
-
-**Do:** Restrict network access to the NebulaGraph metad port and check for vendor patches.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145810)
-
-### 🟠 Memphis Hardcoded Default Root Password Flaw CVE-2026-145825
-`CVE-2026-145825 · CVSS 9.8`
-
-Memphis through 1.4.4 contains a hardcoded default root password vulnerability when ROOT_PASSWORD is unset, allowing unauthenticated attackers to gain administrative access via the management API.
-
-**Do:** Ensure ROOT_PASSWORD is explicitly set and restrict management API access.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145825)
-
-### 🟠 Liberty Mutual Investigates Data Breach via Third-Party Vendor
-`exploited`
-
-Liberty Mutual is investigating a data breach after an extortion group began emailing customers claiming to have stolen personal information through a third-party vendor.
-
-**Do:** Monitor vendor risk and watch for communications regarding impacted data.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/)
-
-### 🟠 Monash IVF Discloses Data Breach Impacting Patient Information
-`exploited`
-
-Australian healthcare company Monash IVF Group announced that hackers breached its network and stole health and fertility treatment data belonging to patients.
-
-**Do:** Review patient data security and monitor for data leaks.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/)
 
