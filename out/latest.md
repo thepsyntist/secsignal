@@ -2,6 +2,51 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-13
+
+### 🟠 Letta insecure default PostgreSQL superuser configuration
+`CVE-2026-150649 · CVSS 9.8`
+
+Letta through 0.16.8 contains an insecure default configuration in compose.yaml exposing the letta_db PostgreSQL superuser on port 5432 with default credentials, allowing remote attackers to run OS commands.
+
+**Do:** Update Letta configuration to change default database credentials and restrict PostgreSQL port exposure.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-150649)
+
+### 🟠 Incus authentication bypass via forwarded cluster requests
+`CVE-2026-150683 · CVSS 9.9`
+
+Incus before 7.7.0 contains an authentication bypass flaw allowing restricted TLS certificate holders to impersonate other users using forwarded cluster request headers.
+
+**Do:** Upgrade Incus to version 7.7.0 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-150683)
+
+### 🟠 Incus privilege escalation via trust entry manipulation
+`CVE-2026-150684 · CVSS 9.9`
+
+Incus before 7.7.0 contains a privilege escalation vulnerability allowing restricted CA-issued clients to bypass project restrictions and gain server control.
+
+**Do:** Upgrade Incus to version 7.7.0 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-150684)
+
+### 🟠 external-secrets-operator service account token exposure
+`CVE-2026-130877 · CVSS 9.9`
+
+External-secrets-operator contains a flaw allowing users with secret management permissions to force the controller to send its internal service account token to an attacker destination.
+
+**Do:** Audit external-secrets-operator permissions and update to a patched release.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130877)
+
+### 🟠 EVE Online data breach exposes players' real-world identities
+`exploited`
+
+A data breach at Fenris Creations exposed EVE Online player data, allowing threat actors to link in-game characters to real-world identities.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/)
+
 ## 2026-12-12
 
 ### 🟠 HashiCorp Confirms HCP Terraform Breach and Outage
@@ -1364,15 +1409,6 @@ The Patchwork threat group targeted 123 organizations across Pakistan, China, an
 
 ## 2026-12-06
 
-### 🔴 BerriAI LiteLLM Unauthenticated File Read CVE-2026-145672
-`CVE-2026-145672 · CVSS 10.0`
-
-BerriAI LiteLLM Enterprise-licensed proxies contain an unauthenticated file read vulnerability allowing remote attackers to exfiltrate sensitive environment variables and gain full admin access.
-
-**Do:** Upgrade BerriAI LiteLLM to patched versions 1.103.10, 1.104.8, 1.105.6, 1.106.5, or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145672)
-
 ### 🟠 Principal Financial Group Takes Systems Offline Following Cyberattack
 `exploited`
 
@@ -1400,24 +1436,6 @@ Memphis through 1.4.4 contains a hardcoded default root password vulnerability w
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145825)
 
-### 🟠 pnpm Path Traversal Vulnerability CVE-2026-145650
-`CVE-2026-145650 · CVSS 10.0`
-
-pnpm 12.0.0 through 12.10.0 contains a path traversal vulnerability via crafted manifest versions, allowing malicious dependencies to overwrite files such as git hooks when enable-global-virtual-store is enabled.
-
-**Do:** Upgrade pnpm to version 12.10.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145650)
-
-### 🟠 Obot Authorization Bypass Vulnerability CVE-2026-145654
-`CVE-2026-145654 · CVSS 9.6`
-
-Obot 0.21.1 through 0.28.1 contains an authorization bypass allowing authenticated users to skip MCP server access checks by renaming themselves to anonymous.
-
-**Do:** Upgrade Obot to version 0.28.2 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145654)
-
 ### 🟠 Liberty Mutual Investigates Data Breach via Third-Party Vendor
 `exploited`
 
@@ -1435,32 +1453,4 @@ Australian healthcare company Monash IVF Group announced that hackers breached i
 **Do:** Review patient data security and monitor for data leaks.
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/)
-
-### 🟠 ARTEX IP Pinning Bypass Vulnerability CVE-2026-145659
-`CVE-2026-145659 · CVSS 9.8`
-
-ARTEX 0.6.0 through 0.6.x contains an IP pinning bypass vulnerability allowing proxy-routed requests to skip approved-address checks.
-
-**Do:** Upgrade ARTEX to version 0.7.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145659)
-
-## 2026-12-05
-
-### 🟠 Mixpanel Discloses Security Breach Impacting Customers
-`exploited`
-
-Analytics platform Mixpanel disclosed a security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems.
-
-**Do:** Review Mixpanel integration security and monitor for unauthorized access.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/) · [SecurityWeek](https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/)
-
-### 🟠 GL.iNet Used Reverse Shells on Customer Routers During Breach Response
-
-Router vendor GL.iNet confirmed it initiated reverse-shell connections to customer routers during the response to a November security breach.
-
-**Do:** Review router access logs and network connections associated with GL.iNet devices.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/)
 
