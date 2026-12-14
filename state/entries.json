@@ -1,5 +1,193 @@
 [
  {
+  "key": "rss:https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+  "tier": "act",
+  "score": 77,
+  "headline": "Mitel MiCollab and MiVB SVI Actively Exploited Flaws",
+  "tldr": "Mitel released an updated hardening script for MiCollab and MiVoice Business Solution Virtual Instance due to active exploitation of security flaws.",
+  "action": "Apply the updated Mitel hardening script and restrict network access to MiCollab and MiVB SVI systems.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
+   }
+  ],
+  "first_seen": "2026-12-14T14:26:46+00:00",
+  "updated": "2026-12-14T14:26:46+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Kryptos Logic Identified as Zero-Day Supplier for Predator Spyware",
+  "tldr": "Reports indicate U.S. security firm Kryptos Logic supplied zero-day exploits used by Intellexa's Predator spyware from 2021 to 2024.",
+  "action": "Review mobile device endpoint security and threat intelligence regarding spyware campaigns.",
+  "category": "supply_chain",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html"
+   }
+  ],
+  "first_seen": "2026-12-14T14:26:46+00:00",
+  "updated": "2026-12-14T14:26:46+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Microsoft 365 SoftSeal Flaw Exploited for Brand Spoofing in Phishing",
+  "tldr": "Attackers sent over 10 million phishing emails bypassing Microsoft 365 authentication checks by exploiting the SoftSeal flaw.",
+  "action": "Review email authentication settings and monitor for brand spoofing campaigns.",
+  "category": "exploitation",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+   }
+  ],
+  "first_seen": "2026-12-14T14:26:46+00:00",
+  "updated": "2026-12-14T14:26:46+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+  "tier": "watch",
+  "score": 61,
+  "headline": "UK Blames Russia's FSB for Energy Sector Cyberattack and Sanctions Unit",
+  "tldr": "The UK accused Russia's FSB signals intelligence arm of conducting a cyberattack on the UK energy sector in June.",
+  "action": "Review threat intelligence regarding Russian state-sponsored activity against energy infrastructure.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack"
+   }
+  ],
+  "first_seen": "2026-12-14T14:26:46+00:00",
+  "updated": "2026-12-14T14:26:46+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info",
+  "tier": "watch",
+  "score": 58,
+  "headline": "Deloitte Discloses Employee Payroll Data Breach",
+  "tldr": "Threat actors accessed Deloitte payroll records containing personal and financial information of employees in September.",
+  "action": "Monitor accounts and review internal access logs for suspicious activity.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/"
+   }
+  ],
+  "first_seen": "2026-12-14T14:26:46+00:00",
+  "updated": "2026-12-14T14:26:46+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/poland-airline-cyberattack-europe",
+  "tier": "watch",
+  "score": 53,
+  "headline": "LOT Polish Airlines Confirms Data Theft via Third-Party Supplier",
+  "tldr": "LOT Polish Airlines confirmed that hackers stole customer data after compromising a third-party supplier.",
+  "action": "Audit third-party vendor access and review data sharing policies.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/poland-airline-cyberattack-europe"
+   }
+  ],
+  "first_seen": "2026-12-14T14:26:46+00:00",
+  "updated": "2026-12-14T14:26:46+00:00"
+ },
+ {
+  "key": "rss:https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks",
+  "tier": "watch",
+  "score": 53,
+  "headline": "Social Security Administration Cuts State Connections Amid Cyberattacks",
+  "tldr": "The Social Security Administration disconnected certain state computer connections following cyberattacks.",
+  "action": "Monitor agency guidance for alternative access methods.",
+  "category": "outage",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/"
+   }
+  ],
+  "first_seen": "2026-12-14T14:26:46+00:00",
+  "updated": "2026-12-14T14:26:46+00:00"
+ },
+ {
+  "key": "rss:https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people",
+  "tier": "watch",
+  "score": 53,
+  "headline": "MedCom Solutions Data Breach Impacts 500,000 Individuals",
+  "tldr": "Hackers stole patient information from MedCom servers managed by a third-party service provider.",
+  "action": "Notify affected individuals and audit third-party managed database security.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/"
+   }
+  ],
+  "first_seen": "2026-12-14T14:26:46+00:00",
+  "updated": "2026-12-14T14:26:46+00:00"
+ },
+ {
   "key": "nvd:CVE-2026-150724",
   "tier": "watch",
   "score": 59,
@@ -188,10 +376,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
    }
   ],
   "first_seen": "2026-12-12T14:54:40+00:00",
-  "updated": "2026-12-12T14:54:40+00:00"
+  "updated": "2026-12-14T14:26:46+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
@@ -290,10 +482,18 @@
    {
     "source": "CISA KEV",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/"
    }
   ],
   "first_seen": "2026-12-11T23:42:20+00:00",
-  "updated": "2026-12-11T23:42:20+00:00"
+  "updated": "2026-12-14T14:26:46+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
@@ -709,10 +909,14 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/"
    }
   ],
   "first_seen": "2026-12-11T23:42:20+00:00",
-  "updated": "2026-12-11T23:42:20+00:00"
+  "updated": "2026-12-14T14:26:46+00:00"
  },
  {
   "key": "rss:https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
@@ -1028,7 +1232,8 @@
   "kev": true,
   "cves": [
    "CVE-2026-105519",
-   "CVE-2026-142748"
+   "CVE-2026-142748",
+   "CVE-2026-145705"
   ],
   "cvss": null,
   "epss": null,
@@ -1049,10 +1254,14 @@
    {
     "source": "CISA Advisories",
     "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
    }
   ],
   "first_seen": "2026-12-11T05:57:35+00:00",
-  "updated": "2026-12-11T23:42:20+00:00"
+  "updated": "2026-12-14T14:26:46+00:00"
  },
  {
   "key": "kev:CVE-2026-0342",

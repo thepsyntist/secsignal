@@ -2,6 +2,80 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-14
+
+### 🔴 Mitel MiCollab and MiVB SVI Actively Exploited Flaws
+`exploited`
+
+Mitel released an updated hardening script for MiCollab and MiVoice Business Solution Virtual Instance due to active exploitation of security flaws.
+
+**Do:** Apply the updated Mitel hardening script and restrict network access to MiCollab and MiVB SVI systems.
+
+[The Hacker News](https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html)
+
+### 🟠 Kryptos Logic Identified as Zero-Day Supplier for Predator Spyware
+`exploited`
+
+Reports indicate U.S. security firm Kryptos Logic supplied zero-day exploits used by Intellexa's Predator spyware from 2021 to 2024.
+
+**Do:** Review mobile device endpoint security and threat intelligence regarding spyware campaigns.
+
+[The Hacker News](https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html)
+
+### 🟠 Microsoft 365 SoftSeal Flaw Exploited for Brand Spoofing in Phishing
+`exploited`
+
+Attackers sent over 10 million phishing emails bypassing Microsoft 365 authentication checks by exploiting the SoftSeal flaw.
+
+**Do:** Review email authentication settings and monitor for brand spoofing campaigns.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/)
+
+### 🟠 UK Blames Russia's FSB for Energy Sector Cyberattack and Sanctions Unit
+`exploited`
+
+The UK accused Russia's FSB signals intelligence arm of conducting a cyberattack on the UK energy sector in June.
+
+**Do:** Review threat intelligence regarding Russian state-sponsored activity against energy infrastructure.
+
+[The Record](https://therecord.media/uk-blames-fsb-for-energy-cyberattack)
+
+### 🟠 Deloitte Discloses Employee Payroll Data Breach
+`exploited`
+
+Threat actors accessed Deloitte payroll records containing personal and financial information of employees in September.
+
+**Do:** Monitor accounts and review internal access logs for suspicious activity.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/) · [SecurityWeek](https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/)
+
+### 🟠 LOT Polish Airlines Confirms Data Theft via Third-Party Supplier
+`exploited`
+
+LOT Polish Airlines confirmed that hackers stole customer data after compromising a third-party supplier.
+
+**Do:** Audit third-party vendor access and review data sharing policies.
+
+[The Record](https://therecord.media/poland-airline-cyberattack-europe)
+
+### 🟠 Social Security Administration Cuts State Connections Amid Cyberattacks
+`exploited`
+
+The Social Security Administration disconnected certain state computer connections following cyberattacks.
+
+**Do:** Monitor agency guidance for alternative access methods.
+
+[SecurityWeek](https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/)
+
+### 🟠 MedCom Solutions Data Breach Impacts 500,000 Individuals
+`exploited`
+
+Hackers stole patient information from MedCom servers managed by a third-party service provider.
+
+**Do:** Notify affected individuals and audit third-party managed database security.
+
+[SecurityWeek](https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/)
+
 ## 2026-12-13
 
 ### 🟠 D-Link E15 DHMAPI OS Command Injection Vulnerability
@@ -74,7 +148,7 @@ Attackers exploiting the NemesIIS flaw in classic ASP.NET used the ARTEX AI fram
 
 **Do:** Audit ASP.NET servers for compromise and rotate machine keys and credentials.
 
-[The Hacker News](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html)
+[The Hacker News](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html) · [SecurityWeek](https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/)
 
 ### 🟠 Microsoft Details ShadowWraith Windows Backdoor
 `exploited`
@@ -120,16 +194,16 @@ Vite contains an output escaping vulnerability (CVE-2026-140097) that is activel
 
 **Do:** Apply vendor mitigations and updates for Vite immediately in compliance with CISA BOD 26-04.
 
-[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog) · [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-140097)
+[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog) · [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-140097) · [The Hacker News](https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html) · [SecurityWeek](https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/)
 
 ### 🔴 Microsoft Windows IIS Path Equivalence RCE CVE-2026-105519
-`CVE-2026-105519, CVE-2026-142748 · CISA KEV`
+`CVE-2026-105519, CVE-2026-142748, CVE-2026-145705 · CISA KEV`
 
 An improper resolution of path equivalence vulnerability in Microsoft Windows Internet Information Services (IIS) allows unauthenticated remote code execution when using ASP.NET Forms authentication. It has been exploited as a zero-day.
 
 **Do:** Install the emergency out-of-band security updates from Microsoft.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/) · [The Hacker News](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-105519) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/) · [The Hacker News](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-105519) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching) · [The Hacker News](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html)
 
 ### 🔴 Palo Alto Networks PAN-OS SAML Signature Validation Flaw CVE-2026-0342
 `CVE-2026-0342 · EPSS 0.00 · CISA KEV`
@@ -388,7 +462,7 @@ Irish airline Ryanair disclosed that a data breach at its third-party payment se
 
 **Do:** Monitor for fraudulent activity if you are an affected passenger.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/) · [SecurityWeek](https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/)
 
 ### 🟠 Cyberattack on Principal Financial Group Disrupts Access
 `exploited`
