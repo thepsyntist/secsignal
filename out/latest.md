@@ -2,6 +2,46 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-15
+
+### 🟠 Vulnerability Exploited in Chrome Among 347 Fixed by Apple
+`exploited`
+
+Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .
+
+[SecurityWeek](https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/)
+
+### 🟠 US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days
+`exploited`
+
+Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek .
+
+[SecurityWeek](https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/)
+
+### 🟠 Barnes & Noble discloses data breach exposing customer info
+
+US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/)
+
+### 🟠 Hackers poison Popup Maker plugin feed to backdoor WordPress websites
+
+Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/)
+
+### 🟠 Official Windows Mailbird installer compromised to push malware
+
+An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/)
+
+### 🟠 G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities
+
+This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Cyber incidents affecting SMEs can disrupt business operations, harm economic stability, and reduce organizational resili
+
+[CISA Advisories](https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises)
+
 ## 2026-12-14
 
 ### 🔴 Mitel MiCollab and MiVB SVI Actively Exploited Flaws
@@ -203,7 +243,7 @@ An improper resolution of path equivalence vulnerability in Microsoft Windows In
 
 **Do:** Install the emergency out-of-band security updates from Microsoft.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/) · [The Hacker News](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-105519) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching) · [The Hacker News](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/) · [The Hacker News](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-105519) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching) · [The Hacker News](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html) · [The Hacker News](https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/) · [The Hacker News](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html)
 
 ### 🔴 Palo Alto Networks PAN-OS SAML Signature Validation Flaw CVE-2026-0342
 `CVE-2026-0342 · EPSS 0.00 · CISA KEV`
@@ -1149,24 +1189,6 @@ Australia Post suffered a data breach impacting 5 million customers and 335,000 
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/) · [The Record](https://therecord.media/australia-post-hacked-employee-customer-data-breached) · [SecurityWeek](https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/)
 
-### 🔴 HashiCorp Bot Account Compromise Exposes Release Credentials
-`exploited`
-
-Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and Terraform providers, potentially exposing release-signing keys.
-
-**Do:** Revoke and rotate all release-signing credentials and audit GitHub workflow logs.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/) · [SecurityWeek](https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/) · [The Hacker News](https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html)
-
-### 🔴 Versity Gateway LDAP Filter Injection Vulnerability CVE-2026-64854
-`CVE-2026-64854 · CVSS 9.8`
-
-A pre-authentication LDAP filter injection in Versity Gateway (versitygw) allows unauthenticated attackers to extract S3 secret keys via a blind boolean oracle when configured with the LDAP IAM backend.
-
-**Do:** Upgrade Versity Gateway and review LDAP IAM backend configurations.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-h9jm-vfr6-ppcp)
-
 ### 🔴 Now exploited: .NET Framework Code Injection Vulnerability CVE-2026-142748
 `CVE-2026-142748 · CVSS 9.8 · CISA KEV`
 
@@ -1185,24 +1207,6 @@ A critical heap-based out-of-bounds write vulnerability in the OpenJDK HotSpot J
 
 [CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05) · [CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07) · [CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04) · [CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06)
 
-### 🟠 NHN Cloud Hypervisor Breached via NVIDIA Driver Vulnerabilities
-`exploited`
-
-Cloud provider NHN Cloud confirmed a compromise of its infrastructure after threat actors exploited vulnerabilities in NVIDIA GPU drivers.
-
-**Do:** Upgrade NVIDIA GPU drivers across virtualization hosts.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/)
-
-### 🟠 AI-Assisted Attack Compromises Apereo CAS Servers
-`exploited`
-
-An unknown threat actor used an LLM-assisted workflow to compromise Apereo CAS servers across multiple entities, stealing approximately 9,000 MFA secrets.
-
-**Do:** Audit Apereo CAS deployments for unauthorized access and rotate MFA secrets.
-
-[The Hacker News](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/)
-
 ### 🟠 Diamond Key Omega 5000 Authentication Bypass CVE-2026-76636
 `CVE-2026-76636 · CVSS 9.8`
 
@@ -1220,15 +1224,6 @@ An input validation flaw in Red Hat OpenShift's Operator Lifecycle Manager catal
 **Do:** Update Red Hat OpenShift OLM components.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141373)
-
-### 🟠 SAP Commerce Cloud Misconfiguration Allows Unintended Access
-`CVE-2026-120171 · CVSS 10.0`
-
-A configuration issue in SAP Commerce Cloud deployments results in unintended external access to an internal component, allowing unauthenticated attackers to perform unauthorized operations.
-
-**Do:** Audit SAP Commerce Cloud deployments for exposed components and correct access controls.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120171)
 
 ### 🟠 Nestlé Investigates Cyberattack and Data Theft Claims
 `exploited`
@@ -1274,15 +1269,6 @@ A campaign spanning 531 domains uses indirect prompt injection disguised as a ba
 **Do:** Audit AI coding agent configurations and restrict automated execution of untrusted external instructions.
 
 [The Hacker News](https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html)
-
-### 🟠 UN Refugee Agency Discloses Data Breach Impacting 660,000
-`exploited`
-
-The UNHCR disclosed a data breach exposing personal details, email addresses, employment info, and health care data for 660,000 individuals.
-
-**Do:** Monitor affected systems and review incident response logs.
-
-[The Record](https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees)
 
 ### 🟠 Microsoft Defender Heap-Based Buffer Overflow CVE-2026-135332
 `CVE-2026-135332 · CVSS 9.8`
@@ -1365,24 +1351,6 @@ Incorrect authorization in Microsoft Identity Manager allows authorized attacker
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-96240)
 
-### 🟠 SAP Web Dispatcher EPP Memory Corruption Vulnerability
-`CVE-2026-120161 · CVSS 9.0`
-
-A memory corruption vulnerability exists in the Extended Passport Protocol processing library in SAP Web Dispatcher, allowing unauthenticated attackers under specific configurations to crash the application.
-
-**Do:** Apply the relevant SAP security notes for Web Dispatcher.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120161)
-
-### 🟠 SAP HANA Memory Management Vulnerability CVE-2026-120172
-`CVE-2026-120172 · CVSS 9.1`
-
-SAP HANA allows unauthenticated attackers with access to SQL ports to trigger memory corruption via logical errors, causing indexserver crashes and potential memory disclosure.
-
-**Do:** Apply SAP security patches for HANA.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120172)
-
 ### 🟠 SAP Patches Critical Flaws in December 2026 Security Notes
 
 SAP released 38 security notes addressing 61 vulnerabilities across its products.
@@ -1435,58 +1403,4 @@ A nine-year-old local privilege vulnerability in the Linux kernel, tracked as CV
 **Do:** Apply the latest Linux kernel updates containing fixes for CVE-2026-143532.
 
 [The Hacker News](https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html)
-
-## 2026-12-07
-
-### 🔴 Microsoft Warns of Exchange Server Zero-Day Exploited in XSS Attacks
-`exploited`
-
-Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting attacks targeting Outlook Web Access users.
-
-**Do:** Apply Microsoft's recommended mitigations for Exchange Server immediately.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/)
-
-### 🟠 TeamViewer Urges Patches for Max Severity RCE Vulnerability Chain
-`CVE-2026-125690`
-
-TeamViewer warned customers to immediately patch a critical vulnerability chain allowing remote code execution on unpatched systems.
-
-**Do:** Update TeamViewer across all supported platforms immediately.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/) · [The Hacker News](https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html)
-
-### 🟠 NRG Energy Discloses Customer Data Breach Following Cyberattack
-`exploited`
-
-Fortune 500 energy company NRG Energy disclosed a data breach after attackers stole customer personal information, with the LockBit ransomware group claiming the attack.
-
-**Do:** Monitor accounts for suspicious activity and follow guidance from NRG Energy or subsidiary Direct Energy.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/) · [SecurityWeek](https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/)
-
-### 🟠 LG Energy Solution Restarts Factories After Cyberattack Halts Production
-`exploited`
-
-South Korean battery maker LG Energy Solution is resuming production at factories worldwide following a cyberattack that halted manufacturing operations.
-
-[The Record](https://therecord.media/lg-energy-cyberattack-factories) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/) · [SecurityWeek](https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/)
-
-### 🟠 Apache Discloses Unpatched CVSS 9.8 Submarine Authentication Flaw
-`CVE-2026-129817 · EPSS 0.02`
-
-Apache disclosed an unpatched CVSS 9.8 authorization bypass vulnerability in Submarine machine learning platform with no fix planned.
-
-**Do:** Restrict network access to Apache Submarine APIs.
-
-[The Hacker News](https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html)
-
-### 🟠 Patchwork APT Targets Government and Telecoms with BADNEWS Backdoor
-`exploited`
-
-The Patchwork threat group targeted 123 organizations across Pakistan, China, and Sri Lanka with spear-phishing campaigns using the BADNEWS backdoor.
-
-**Do:** Audit email gateways for spear-phishing indicators associated with Patchwork campaigns.
-
-[The Hacker News](https://thehackernews.com/2026/12/patchwork-hackers-target-123.html)
 

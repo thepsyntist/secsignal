@@ -1,5 +1,143 @@
 [
  {
+  "key": "rss:https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple",
+  "tier": "watch",
+  "score": 66,
+  "headline": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+  "tldr": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .",
+  "action": "",
+  "category": "",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "chrome",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/"
+   }
+  ],
+  "first_seen": "2026-12-15T12:47:14+00:00",
+  "updated": "2026-12-15T12:47:14+00:00"
+ },
+ {
+  "key": "rss:https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days",
+  "tier": "watch",
+  "score": 53,
+  "headline": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+  "tldr": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek .",
+  "action": "",
+  "category": "",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/"
+   }
+  ],
+  "first_seen": "2026-12-15T12:47:14+00:00",
+  "updated": "2026-12-15T12:47:14+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info",
+  "tier": "watch",
+  "score": 48,
+  "headline": "Barnes & Noble discloses data breach exposing customer info",
+  "tldr": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+  "action": "",
+  "category": "",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
+   }
+  ],
+  "first_seen": "2026-12-15T12:47:14+00:00",
+  "updated": "2026-12-15T12:47:14+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites",
+  "tier": "watch",
+  "score": 48,
+  "headline": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+  "tldr": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+  "action": "",
+  "category": "",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
+   }
+  ],
+  "first_seen": "2026-12-15T12:47:14+00:00",
+  "updated": "2026-12-15T12:47:14+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware",
+  "tier": "watch",
+  "score": 48,
+  "headline": "Official Windows Mailbird installer compromised to push malware",
+  "tldr": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+  "action": "",
+  "category": "",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
+   }
+  ],
+  "first_seen": "2026-12-15T12:47:14+00:00",
+  "updated": "2026-12-15T12:47:14+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+  "tier": "watch",
+  "score": 48,
+  "headline": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+  "tldr": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Cyber incidents affecting SMEs can disrupt business operations, harm economic stability, and reduce organizational resili",
+  "action": "",
+  "category": "",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises"
+   }
+  ],
+  "first_seen": "2026-12-15T12:47:14+00:00",
+  "updated": "2026-12-15T12:47:14+00:00"
+ },
+ {
   "key": "rss:https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
   "tier": "act",
   "score": 77,
@@ -1258,10 +1396,22 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
    }
   ],
   "first_seen": "2026-12-11T05:57:35+00:00",
-  "updated": "2026-12-14T14:26:46+00:00"
+  "updated": "2026-12-15T12:47:14+00:00"
  },
  {
   "key": "kev:CVE-2026-0342",
@@ -15019,58 +15169,6 @@
   ],
   "first_seen": "2026-11-15T17:15:31+00:00",
   "updated": "2026-11-15T17:15:31+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension",
-  "tier": "watch",
-  "score": 69,
-  "headline": "Cursor Confirms Breach and Malicious Claude Code Extension",
-  "tldr": "Cursor suffered a security breach resulting in the distribution of a malicious Claude Code extension through its marketplace following credential theft from Fireworks AI.",
-  "action": "Audit and remove unauthorized Claude Code extensions from Cursor.",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html"
-   }
-  ],
-  "first_seen": "2026-11-14T20:47:29+00:00",
-  "updated": "2026-11-15T09:35:08+00:00"
- },
- {
-  "key": "nvd:CVE-2026-129433",
-  "tier": "watch",
-  "score": 59,
-  "headline": "Dokploy getComposeContainerCommand OS Command Injection (CVE-2026-129433)",
-  "tldr": "Dokploy before 0.31.1 contains an OS command injection vulnerability in getComposeContainerCommand() that allows authenticated organization members to execute shell commands via the serviceName parameter, potentially taking over the host.",
-  "action": "Upgrade Dokploy to 0.31.1 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-129433"
-  ],
-  "cvss": 9.9,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129433"
-   }
-  ],
-  "first_seen": "2026-11-14T20:47:29+00:00",
-  "updated": "2026-11-14T20:47:29+00:00"
  },
  {
   "key": "rss:https://therecord.media/tsmc-confirms-employee-data-breach-cloud-provider",
