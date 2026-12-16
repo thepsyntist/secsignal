@@ -1,5 +1,719 @@
 [
  {
+  "key": "kev:CVE-2026-131524",
+  "tier": "act",
+  "score": 95,
+  "headline": "Cisco ASA and FTD VPN Web Server Heap Buffer Overflow (CVE-2026-131524)",
+  "tldr": "A heap-based buffer overflow in the VPN web server of Cisco Secure Firewall ASA and FTD allows unauthenticated remote attackers to execute code as root via crafted HTTP requests. Exploitation has been confirmed via CISA KEV.",
+  "action": "Apply Cisco updates immediately to affected ASA and FTD devices and check for signs of compromise.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-131524"
+  ],
+  "cvss": 10.0,
+  "epss": null,
+  "watch": "cisco",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-120017",
+  "tier": "act",
+  "score": 84,
+  "headline": "SAP NetWeaver AS ABAP Authentication Bypass Exploited in Wild (CVE-2026-120017)",
+  "tldr": "An improper signature verification flaw in SAP NetWeaver AS ABAP and ABAP Platform allows unauthenticated attackers to impersonate privileged accounts and achieve full system compromise. Threat actors are actively exploiting it in the wild.",
+  "action": "Apply the vendor patch released by SAP immediately and audit for unauthorized privileged sessions.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-120017"
+  ],
+  "cvss": null,
+  "epss": 0.0044,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
+   },
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-142383",
+  "tier": "act",
+  "score": 84,
+  "headline": "Fortinet FortiWeb GUI Path Traversal Actively Exploited (CVE-2026-142383)",
+  "tldr": "A path traversal flaw in the Fortinet FortiWeb GUI allows unauthenticated remote attackers to bypass authentication and execute admin requests. Active exploitation involves creating admin accounts and stealing TLS keys.",
+  "action": "Update FortiWeb immediately, restrict GUI access, and audit administrator accounts.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-142383"
+  ],
+  "cvss": null,
+  "epss": 0.02469,
+  "watch": "fortinet",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+   },
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/nemesiis-autohunt",
+  "tier": "act",
+  "score": 77,
+  "headline": "Self-Spreading Worm Actively Exploiting Microsoft NemesIIS Flaw",
+  "tldr": "Microsoft confirmed that threat actors have deployed a self-spreading worm exploiting the NemesIIS vulnerability to propagate across vulnerable web servers.",
+  "action": "Immediately apply Microsoft security updates mitigating the NemesIIS vulnerability on all IIS web servers.",
+  "category": "exploitation",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/nemesiis-autohunt"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "kev:CVE-2025-29927",
+  "tier": "act",
+  "score": 76,
+  "headline": "Vercel Next.js Middleware Authorization Bypass Added to KEV (CVE-2025-29927)",
+  "tldr": "Vercel Next.js contains an improper authorization flaw allowing attackers to bypass middleware checks and access protected resources. CISA confirmed active exploitation by adding it to KEV.",
+  "action": "Update Next.js applications relying on middleware for authorization per vendor instructions.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2025-29927"
+  ],
+  "cvss": null,
+  "epss": 0.99225,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-58072",
+  "tier": "act",
+  "score": 76,
+  "headline": "Veeam Service Provider Console Path Traversal Added to KEV (CVE-2026-58072)",
+  "tldr": "A path traversal vulnerability in Veeam Service Provider Console allows arbitrary file writes to the management server, potentially resulting in RCE. Confirmed exploited in the wild via KEV.",
+  "action": "Apply Veeam updates to Service Provider Console management servers.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-58072"
+  ],
+  "cvss": null,
+  "epss": 0.00474,
+  "watch": "veeam",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-58073",
+  "tier": "act",
+  "score": 76,
+  "headline": "Veeam Service Provider Console Auth Bypass Added to KEV (CVE-2026-58073)",
+  "tldr": "An authentication bypass flaw in Veeam Service Provider Console enables unauthenticated attackers to impersonate managed agents and steal credentials. Added to CISA KEV.",
+  "action": "Patch Veeam Service Provider Console and inspect logs for unauthorized agent registrations.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-58073"
+  ],
+  "cvss": null,
+  "epss": 0.00317,
+  "watch": "veeam",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "kev:CVE-2022-0342",
+  "tier": "act",
+  "score": 76,
+  "headline": "Zyxel Firewalls CGI Authentication Bypass Added to KEV (CVE-2022-0342)",
+  "tldr": "Multiple Zyxel firewall series (USG/ZyWALL, USG FLEX, ATP, VPN, NSG) contain a CGI access control flaw enabling unauthenticated remote administrative access. Added to KEV.",
+  "action": "Apply Zyxel firmware updates to all affected firewall series immediately.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2022-0342"
+  ],
+  "cvss": null,
+  "epss": 0.94874,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+  "tier": "act",
+  "score": 74,
+  "headline": "Oracle Database XML DB Pre-Auth Remote Code Execution (Oracle24Shell)",
+  "tldr": "A 24-year-old pre-authentication flaw in Oracle Database's default XML DB component allows unauthenticated attackers with network access to execute OS commands with system privileges. Patched in the latest monthly security update.",
+  "action": "Apply Oracle's security patch to all Oracle Database instances and restrict network access to XML DB ports.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "kev:CVE-2024-3157",
+  "tier": "watch",
+  "score": 68,
+  "headline": "Chromium Compositing Out-of-Bounds Write Sandbox Escape (CVE-2024-3157)",
+  "tldr": "An out-of-bounds write flaw in Chromium Compositing allows attackers with a compromised GPU process to escape the browser sandbox via UI gestures. CISA added the flaw to KEV.",
+  "action": "Update Chrome, Edge, and other Chromium-based browsers to patched versions.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2024-3157"
+  ],
+  "cvss": null,
+  "epss": 0.00857,
+  "watch": "chromium",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-41225",
+  "tier": "watch",
+  "score": 68,
+  "headline": "F5 BIG-IP iControl REST Command Execution Added to KEV (CVE-2026-41225)",
+  "tldr": "An incorrect API usage flaw in F5 BIG-IP iControl REST allows authenticated users with Manager roles to execute arbitrary commands. Listed in CISA KEV as exploited.",
+  "action": "Patch BIG-IP instances and restrict access to the iControl REST interface.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-41225"
+  ],
+  "cvss": null,
+  "epss": 0.00367,
+  "watch": "f5",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "kev:CVE-2025-4123",
+  "tier": "watch",
+  "score": 68,
+  "headline": "Grafana Client-Side Path Traversal and SSRF Flaw Added to KEV (CVE-2025-4123)",
+  "tldr": "Grafana contains an open redirect and client-side path traversal flaw enabling arbitrary JavaScript execution and potential SSRF if the Image Renderer plugin is present. CISA confirmed in-the-wild exploitation.",
+  "action": "Update Grafana instances and review permissions for front-end plugins.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2025-4123"
+  ],
+  "cvss": null,
+  "epss": 0.97396,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "kev:CVE-2024-38474",
+  "tier": "watch",
+  "score": 68,
+  "headline": "Apache HTTP Server mod_rewrite Script Execution Added to KEV (CVE-2024-38474)",
+  "tldr": "An improper output encoding bug in Apache HTTP Server mod_rewrite allows execution of scripts or CGI source disclosure under certain configurations. Listed in CISA KEV.",
+  "action": "Upgrade Apache HTTP Server and audit mod_rewrite configurations.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2024-38474"
+  ],
+  "cvss": null,
+  "epss": 0.02456,
+  "watch": "apache http server",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "kev:CVE-2023-45648",
+  "tier": "watch",
+  "score": 68,
+  "headline": "Apache Tomcat Request Smuggling via Trailer Headers in KEV (CVE-2023-45648)",
+  "tldr": "Improper trailer header parsing in Apache Tomcat allows unauthenticated request smuggling when behind a reverse proxy. Confirmed exploited via CISA KEV.",
+  "action": "Update Apache Tomcat to patched versions.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2023-45648"
+  ],
+  "cvss": null,
+  "epss": 0.05883,
+  "watch": "tomcat",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+  "tier": "watch",
+  "score": 61,
+  "headline": "GitLab Patches Critical Image::ExifTool Code Execution Flaw (CVE-2026-151084)",
+  "tldr": "GitLab released updates for CE and EE resolving a critical code execution vulnerability in Image::ExifTool (versions 13.20 before 13.68) triggered via crafted images.",
+  "action": "Update GitLab CE and EE installations to the latest patched releases.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-151084"
+  ],
+  "cvss": null,
+  "epss": 0.0051,
+  "watch": "gitlab",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Julia Language CI Breached; AWS Keys and PyPI Tokens Stolen",
+  "tldr": "Attackers compromised the CI systems building the Julia language, stealing live secrets including four AWS access keys and two PyPI publishing tokens. Maintainers mitigated access and report no tampered artifacts.",
+  "action": "Verify package integrity from Julia-maintained PyPI repos and review logs for unauthorized PyPI releases.",
+  "category": "supply_chain",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-121878",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Siemens SICAM FSI Manager Hard-Coded Credentials Allow RCE (CVE-2026-121878)",
+  "tldr": "Siemens SICAM FSI Manager before V1.5.0 contains hard-coded credentials allowing unauthenticated remote code execution. Patches have been released in version 1.5.0.",
+  "action": "Upgrade Siemens SICAM FSI Manager to V1.5.0 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-121878"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121878"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+  "tier": "watch",
+  "score": 58,
+  "headline": "RandReaper UEFI Wiper Targets Israeli Defense Manufacturer",
+  "tldr": "An Iran-aligned threat group deployed a Rust-based UEFI wiper dubbed RandReaper against an Israeli defense-connected company. The wiper disguises itself as Windows CHKDSK to erase fixed and removable drives.",
+  "action": "Monitor endpoints for abnormal CHKDSK execution and verify UEFI/firmware integrity protections.",
+  "category": "malware",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "kev:CVE-2022-32793",
+  "tier": "watch",
+  "score": 55,
+  "headline": "Apple Multiple Products GPU Driver Memory Disclosure (CVE-2022-32793)",
+  "tldr": "",
+  "action": "",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2022-32793"
+  ],
+  "cvss": null,
+  "epss": 0.0119,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "kev:CVE-2022-26771",
+  "tier": "watch",
+  "score": 55,
+  "headline": "Apple IOSurfaceAccelerator Memory Corruption Vulnerability (CVE-2022-26771)",
+  "tldr": "",
+  "action": "",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2022-26771"
+  ],
+  "cvss": null,
+  "epss": 0.01104,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-86934",
+  "tier": "watch",
+  "score": 55,
+  "headline": "Claris FileMaker Server XML Interface Authorization Bypass (CVE-2026-86934)",
+  "tldr": "",
+  "action": "",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-86934"
+  ],
+  "cvss": null,
+  "epss": 0.00315,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "kev:CVE-2025-54249",
+  "tier": "watch",
+  "score": 55,
+  "headline": "Adobe Experience Manager Server-Side Request Forgery Flaw (CVE-2025-54249)",
+  "tldr": "",
+  "action": "",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2025-54249"
+  ],
+  "cvss": null,
+  "epss": 0.02248,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "kev:CVE-2025-4576",
+  "tier": "watch",
+  "score": 55,
+  "headline": "Liferay Portal and DXP Blogs Reflected XSS (CVE-2025-4576)",
+  "tldr": "",
+  "action": "",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2025-4576"
+  ],
+  "cvss": null,
+  "epss": 0.00648,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "kev:CVE-2025-4388",
+  "tier": "watch",
+  "score": 55,
+  "headline": "Liferay Portal and DXP Marketplace Manager Reflected XSS (CVE-2025-4388)",
+  "tldr": "",
+  "action": "",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2025-4388"
+  ],
+  "cvss": null,
+  "epss": 0.03895,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "kev:CVE-2025-46337",
+  "tier": "watch",
+  "score": 55,
+  "headline": "ADOdb PostgreSQL pg_insert_id SQL Injection (CVE-2025-46337)",
+  "tldr": "",
+  "action": "",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2025-46337"
+  ],
+  "cvss": null,
+  "epss": 0.00771,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "kev:CVE-2024-25608",
+  "tier": "watch",
+  "score": 55,
+  "headline": "Liferay Portal and DXP Open Redirect (CVE-2024-25608)",
+  "tldr": "",
+  "action": "",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2024-25608"
+  ],
+  "cvss": null,
+  "epss": 0.00968,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "kev:CVE-2024-37152",
+  "tier": "watch",
+  "score": 55,
+  "headline": "Argo CD /api/v1/settings Information Disclosure (CVE-2024-37152)",
+  "tldr": "",
+  "action": "",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2024-37152"
+  ],
+  "cvss": null,
+  "epss": 0.02348,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+  "tier": "watch",
+  "score": 45,
+  "headline": "Germany Hijacks Keenadu Android Malware to Push Screen Warnings",
+  "tldr": "Germany's BSI hijacked command-and-control channels of the Keenadu supply-chain backdoor found in low-cost Android firmware to display security alerts directly to victims.",
+  "action": "Audit inventory for uncertified low-cost Android devices and block network traffic associated with Keenadu C2.",
+  "category": "malware",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
+   }
+  ],
+  "first_seen": "2026-12-16T18:59:23+00:00",
+  "updated": "2026-12-16T18:59:23+00:00"
+ },
+ {
   "key": "kev:CVE-2026-123903",
   "tier": "act",
   "score": 92,
@@ -28,10 +742,30 @@
    {
     "source": "CISA KEV",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/"
    }
   ],
   "first_seen": "2026-12-16T07:01:26+00:00",
-  "updated": "2026-12-16T07:01:26+00:00"
+  "updated": "2026-12-16T18:59:23+00:00"
  },
  {
   "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
@@ -115,10 +849,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
    }
   ],
   "first_seen": "2026-12-16T07:01:26+00:00",
-  "updated": "2026-12-16T07:01:26+00:00"
+  "updated": "2026-12-16T18:59:23+00:00"
  },
  {
   "key": "nvd:CVE-2026-127505",
@@ -900,10 +1638,14 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/"
    }
   ],
   "first_seen": "2026-12-16T07:01:26+00:00",
-  "updated": "2026-12-16T07:01:26+00:00"
+  "updated": "2026-12-16T18:59:23+00:00"
  },
  {
   "key": "rss:https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
@@ -923,10 +1665,18 @@
    {
     "source": "The Record",
     "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
    }
   ],
   "first_seen": "2026-12-16T07:01:26+00:00",
-  "updated": "2026-12-16T07:01:26+00:00"
+  "updated": "2026-12-16T18:59:23+00:00"
  },
  {
   "key": "rss:https://therecord.media/radnet-radiology-company-reports-cyberattacks",
@@ -1735,10 +2485,14 @@
    {
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/"
+   },
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7"
    }
   ],
   "first_seen": "2026-12-11T23:42:20+00:00",
-  "updated": "2026-12-14T14:26:46+00:00"
+  "updated": "2026-12-16T18:59:23+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
@@ -16175,86 +16929,5 @@
   ],
   "first_seen": "2026-11-17T02:58:29+00:00",
   "updated": "2026-11-17T02:58:29+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html",
-  "tier": "watch",
-  "score": 53,
-  "headline": "Autonomous AI Agent Attacks Target LiteLLM and Dify Deployments to Steal API Keys",
-  "tldr": "Attackers are deploying autonomous AI agents to scan and exploit internet-exposed AI applications like LiteLLM, One API, and Dify to steal AI provider API keys. Stolen API keys are reportedly being fed back to power the automated agents conducting further scans.",
-  "action": "Ensure LiteLLM, Dify, and One API deployments are not exposed to the public internet without authentication.",
-  "category": "exploitation",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html"
-   }
-  ],
-  "first_seen": "2026-11-16T18:39:34+00:00",
-  "updated": "2026-11-16T18:39:34+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/hackers-exploit-php2shell-flaws-in.html",
-  "tier": "act",
-  "score": 87,
-  "headline": "Now exploited: Check Point Gateways PHP2Shell and Gaia OS Privilege Escalation Exploited",
-  "tldr": "Attackers are actively exploiting PHP2Shell and a local privilege escalation flaw (CVE-2026-123039) in Check Point Security Gateways to achieve root access, deploy the TSGA backdoor, and wipe ESXi files.",
-  "action": "Apply available patches for Check Point Security Gateways immediately and audit for indicators of compromise.",
-  "category": "exploitation",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2026-114713",
-   "CVE-2026-123039"
-  ],
-  "cvss": null,
-  "epss": null,
-  "watch": "esxi",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/php2shell-exploited-in-destructive-check-point-gateway-attacks/"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-php2shell-flaws-in.html"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access/"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/check-point-gateways-hacked-via-php2shell-to-deploy-vmware-esxi-wiper/"
-   },
-   {
-    "source": "CISA Advisories",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/13/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-   },
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114713"
-   },
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123039"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/attackers-exploit-unrealircd-flaw-that.html"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/recent-unrealircd-vulnerability-exploited-in-attacks/"
-   }
-  ],
-  "first_seen": "2026-11-13T09:40:50+00:00",
-  "updated": "2026-11-16T18:39:34+00:00"
  }
 ]
