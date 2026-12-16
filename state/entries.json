@@ -1,5 +1,1112 @@
 [
  {
+  "key": "kev:CVE-2026-123903",
+  "tier": "act",
+  "score": 92,
+  "headline": "Broadcom VMware vCenter Server and ONLYOFFICE Workspace Flaws Added to KEV",
+  "tldr": "CISA added Broadcom VMware vCenter Server CVE-2026-123903 and ONLYOFFICE Workspace CVE-2026-142119 to its KEV catalog following active exploitation.",
+  "action": "Apply vendor updates immediately for VMware vCenter Server and ONLYOFFICE Workspace per CISA BOD 26-04.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-123903",
+   "CVE-2026-142119"
+  ],
+  "cvss": null,
+  "epss": 0.20709,
+  "watch": "vmware",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+   },
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+   },
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+  "tier": "act",
+  "score": 84,
+  "headline": "Schneider Electric PowerLogic and CODESYS Control Critical Flaws Added to KEV",
+  "tldr": "Schneider Electric products using CODESYS Control runtime face active exploitation via critical flaws including CVE-2026-127148.",
+  "action": "Apply Schneider Electric mitigations and updates for affected PowerLogic and CODESYS Control runtimes.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-111497",
+   "CVE-2026-127148",
+   "CVE-2026-132613"
+  ],
+  "cvss": null,
+  "epss": 0.99998,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05"
+   },
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04"
+   },
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+  "tier": "act",
+  "score": 82,
+  "headline": "Citrix NetScaler SVM CVE-2026-141110 Exploited by AI Agent",
+  "tldr": "An agentic threat actor is actively exploiting critical Citrix NetScaler Service Virtual Machine flaw CVE-2026-141110 to steal configurations.",
+  "action": "Apply Citrix NetScaler security updates immediately and audit appliance configurations.",
+  "category": "exploitation",
+  "exploited": true,
+  "kev": false,
+  "cves": [
+   "CVE-2026-141110"
+  ],
+  "cvss": null,
+  "epss": 0.00781,
+  "watch": "citrix",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+  "tier": "act",
+  "score": 79,
+  "headline": "Supply Chain Attacks Target Engine Manufacturer Updates and GitHub Actions Secrets",
+  "tldr": "Threat actors compromised SerDia update hosting and targeted the bex-co/bex GitHub repository to exfiltrate production secrets via CI logs.",
+  "action": "Audit GitHub Actions workflows and verify integrity of supplier update mechanisms.",
+  "category": "supply_chain",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "github",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-127505",
+  "tier": "act",
+  "score": 72,
+  "headline": "Oracle Autonomous Database Serverless Docker Image RCE Vulnerability",
+  "tldr": "Oracle Autonomous Database Serverless versions 26.9.4.1-26ai and 26.9.4.2 contain a high-privileged RCE vulnerability tracked as CVE-2026-127505.",
+  "action": "Apply Oracle security patches for Autonomous Database Serverless.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-127505"
+  ],
+  "cvss": 9.1,
+  "epss": null,
+  "watch": "docker",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127505"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-152952",
+  "tier": "act",
+  "score": 72,
+  "headline": "mcp-atlassian Path Injection and SSRF Vulnerability",
+  "tldr": "mcp-atlassian before 0.24.1 contains a path injection and SSRF flaw via confluence_download_attachment allowing arbitrary Confluence read access.",
+  "action": "Upgrade mcp-atlassian to version 0.24.1 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-152952"
+  ],
+  "cvss": 9.6,
+  "epss": null,
+  "watch": "confluence",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152952"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Siemens SENTRON 7KT PAC1261 Data Manager Use-After-Free Vulnerability",
+  "tldr": "Siemens SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432, a use-after-free in Linux IPv4 TCP handling allowing remote code execution.",
+  "action": "Apply Siemens updates or mitigations as available.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-98432"
+  ],
+  "cvss": null,
+  "epss": 0.86655,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Siemens Private Mendix Platform OpenJDK Base64 Heap Out-of-Bounds Write",
+  "tldr": "Siemens Private Mendix Platform V1 and V2 are affected by CVE-2026-114938 (Java4Shell), allowing remote code execution.",
+  "action": "Upgrade Siemens Private Mendix Platform to version 2.8.2 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-114938"
+  ],
+  "cvss": null,
+  "epss": 0.72539,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer",
+  "tier": "watch",
+  "score": 69,
+  "headline": "DEUTZ SerDia update infrastructure compromised to push infostealers",
+  "tldr": "Attackers compromised the update infrastructure for DEUTZ SerDia diagnostic software, delivering information-stealing malware to hundreds of organizations.",
+  "action": "Audit systems running DEUTZ SerDia for unauthorized payloads and restrict update sources.",
+  "category": "supply_chain",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-152160",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Netis NC63 Wake-on-LAN OS Command Injection Vulnerability",
+  "tldr": "Netis NC63 3.0.0.3327 contains an OS command injection vulnerability via wakeup_mac/pin_host parameters with public exploit availability.",
+  "action": "Isolate or replace unsupported Netis NC63 devices.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-152160"
+  ],
+  "cvss": 10.0,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152160"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-152161",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Netis NC63 Diagnostic Tool OS Command Injection Vulnerability",
+  "tldr": "Netis NC63 3.0.0.3327 contains an OS command injection vulnerability in /bin/netis.cgi via the IpAddr parameter with public exploits.",
+  "action": "Isolate or replace unsupported Netis NC63 devices.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-152161"
+  ],
+  "cvss": 10.0,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152161"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-152164",
+  "tier": "watch",
+  "score": 67,
+  "headline": "D-Link AQUILA PRO AI M60 HTTPD OS Command Injection Vulnerability",
+  "tldr": "D-Link AQUILA PRO AI M60 versions 1.20.B02 and 1.87.01 contain an OS command injection flaw in the httpd module upload handler with public exploits.",
+  "action": "Upgrade D-Link firmware or restrict administrative access.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-152164"
+  ],
+  "cvss": 10.0,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152164"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-152638",
+  "tier": "watch",
+  "score": 67,
+  "headline": "EDM115 unzip-bot Path Traversal Vulnerability",
+  "tldr": "EDM115 unzip-bot before 7.4.1 contains a path traversal vulnerability in thumbrename allowing arbitrary file overwrite and deletion.",
+  "action": "Upgrade unzip-bot to version 7.4.1 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-152638"
+  ],
+  "cvss": 9.1,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152638"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-112349",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Imperial College London WACC Reference Compiler RCE Vulnerability",
+  "tldr": "Imperial College London WACC Reference Compiler running unsandboxed emulated programs prior to December 2026 allows unauthenticated remote code execution.",
+  "action": "Ensure strict sandboxing is enabled for the WACC compiler emulated program execution.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-112349"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112349"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-152697",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Compliance Operator Privilege Escalation Vulnerability",
+  "tldr": "A privilege escalation flaw in the Compliance Operator allows crafted ComplianceRemediation custom resources to perform cluster-level actions.",
+  "action": "Update Compliance Operator and audit custom resource permissions.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-152697"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152697"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-143980",
+  "tier": "watch",
+  "score": 67,
+  "headline": "MistServer RTMP Output Handler Server-Side Request Forgery",
+  "tldr": "MistServer before 3.13.1 contains an SSRF vulnerability in the RTMP output handler allowing unauthenticated attackers to achieve root remote code execution.",
+  "action": "Upgrade MistServer to version 3.13.1 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-143980"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143980"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "nvd:CVE-2023-54427",
+  "tier": "watch",
+  "score": 67,
+  "headline": "One-api Default Credentials Authentication Bypass Flaw",
+  "tldr": "One-api through 0.6.11-preview.7 contains a default root password vulnerability (123456) allowing unauthenticated administrative access.",
+  "action": "Upgrade One-api and change default administrative credentials immediately.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2023-54427"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54427"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-127430",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Oracle Fusion Middleware Service Delivery Platform Messaging Enabler Flaw",
+  "tldr": "Oracle Fusion Middleware Service Delivery Platform versions 12.2.1.4.0 and 14.1.2.0.0 contain an easily exploitable RCE vulnerability via T3 and IIOP.",
+  "action": "Apply Oracle critical patch update packages.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-127430"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127430"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-127434",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Oracle Business Process Management Suite Human Workflow Flaw",
+  "tldr": "Oracle Business Process Management Suite versions 12.2.1.4.0 and 14.1.2.0.0 contain a vulnerability in Human Workflow allowing unauthorized modifications via SOAP.",
+  "action": "Apply Oracle critical patch update packages.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-127434"
+  ],
+  "cvss": 9.6,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127434"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-127457",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Oracle Internet Directory OID Replication Server Vulnerability",
+  "tldr": "Oracle Internet Directory versions 12.2.1.4.0 and 12.2.1.2.1 contain an easily exploitable takeover vulnerability in OID Replication Server via LDAP.",
+  "action": "Apply Oracle critical patch update packages.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-127457"
+  ],
+  "cvss": 9.1,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127457"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-127470",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Oracle Forms Services RCE Vulnerability",
+  "tldr": "Oracle Forms versions 12.2.1.19.0 and 14.1.2.0.0 contain an easily exploitable vulnerability allowing compromise via HTTP.",
+  "action": "Apply Oracle critical patch update packages.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-127470"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127470"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-127506",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Oracle Database Server Oracle Text Vulnerability",
+  "tldr": "Oracle Database Server versions 19.3-19.33, 21.3-21.24, and 23.4.0-23.26.4 contain an Oracle Text compromise vulnerability.",
+  "action": "Apply Oracle critical patch update packages.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-127506"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-127581",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Oracle Hospitality OPERA 5 Property Services Opera Servlet Vulnerability",
+  "tldr": "Oracle Hospitality OPERA 5 Property Services versions 5.6.27.0-5.6.27.9 and 5.6.28.0-5.6.28.3 contain a vulnerable Opera Servlet component.",
+  "action": "Apply Oracle critical patch update packages.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-127581"
+  ],
+  "cvss": 9.0,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127581"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-127583",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Oracle Hyperion Calculation Manager Rules Vulnerability",
+  "tldr": "Oracle Hyperion Calculation Manager version 11.2.26 contains a compromise vulnerability in the Rules component via HTTP.",
+  "action": "Apply Oracle critical patch update packages.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-127583"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127583"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-152979",
+  "tier": "watch",
+  "score": 67,
+  "headline": "mcp-atlassian Authentication Bypass Vulnerability",
+  "tldr": "mcp-atlassian from 0.22.0 before 0.23.1 contains an authentication bypass flaw allowing unauthenticated execution of tools over SSE transport.",
+  "action": "Upgrade mcp-atlassian to version 0.23.1 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-152979"
+  ],
+  "cvss": 10.0,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152979"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Siemens SICAM FCM Configurator directory path traversal vulnerability",
+  "tldr": "SICAM FCM Configurator contains a directory path traversal vulnerability allowing file overwrite and arbitrary code execution.",
+  "action": "Apply Siemens mitigations and restrict use of SICAM FCM Configurator until patches are available.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-121879"
+  ],
+  "cvss": null,
+  "epss": 0.01027,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Redsys payment gateway breached, exposing 500,000 credit cards",
+  "tldr": "Spanish payment processor Redsys suffered a breach of its e-commerce payment gateway, exposing data for 500,000 payment cards.",
+  "action": "Monitor payment systems and review transaction logs for fraudulent activity if integrated with Redsys.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Hostile Harbor phishing kit targets Microsoft 365 accounts",
+  "tldr": "The Hostile Harbor phishing kit automated over 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access rapidly.",
+  "action": "Review M365 sign-in logs for suspicious persistent access tokens and enforce phishing-resistant MFA.",
+  "category": "malware",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Woolworths grocery stores hit by cyberattack causing major disruptions",
+  "tldr": "A cyberattack disrupted operations at Australia’s Woolworths grocery stores, halting online shopping and affecting store inventory displays.",
+  "action": "",
+  "category": "outage",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-127436",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Oracle Business Process Management Suite BPM Composer Vulnerability",
+  "tldr": "Oracle Business Process Management Suite versions 12.2.1.4.0 and 14.1.2.0.0 contain a local compromise vulnerability in BPM Composer.",
+  "action": "Apply Oracle critical patch update packages.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-127436"
+  ],
+  "cvss": 9.0,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127436"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+  "tier": "watch",
+  "score": 56,
+  "headline": "Flawed signatures expose Bitcoin Taproot private keys",
+  "tldr": "Signatures from unidentified signing software contained a pattern allowing researchers to recover 678 Bitcoin Taproot private keys holding funds.",
+  "action": "Review signing software and migrate funds from vulnerable Taproot addresses.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+  "tier": "watch",
+  "score": 56,
+  "headline": "Siemens Polarion multiple vulnerabilities patched",
+  "tldr": "Siemens Polarion versions before V2512 contain multiple vulnerabilities allowing data extraction, denial of service, or RCE.",
+  "action": "Update Siemens Polarion to the latest version.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-103861",
+   "CVE-2026-103862",
+   "CVE-2026-33859",
+   "CVE-2026-33860",
+   "CVE-2026-33861"
+  ],
+  "cvss": null,
+  "epss": 0.0098,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+  "tier": "watch",
+  "score": 56,
+  "headline": "Siemens COMOS PDFium heap buffer overflow vulnerabilities",
+  "tldr": "Siemens COMOS versions prior to 10.6.2 contain heap-based buffer overflows in PDFium that could allow RCE via crafted PDF files.",
+  "action": "Update Siemens COMOS to version 10.6.2 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-2648",
+   "CVE-2026-4455",
+   "CVE-2026-6305",
+   "CVE-2026-6306",
+   "CVE-2026-6361"
+  ],
+  "cvss": null,
+  "epss": 0.00607,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+  "tier": "watch",
+  "score": 56,
+  "headline": "Siemens SIMATIC S7-1500 web server and PLC vulnerabilities",
+  "tldr": "SIMATIC S7-1500 devices contain web server, request smuggling, and memory disclosure vulnerabilities affecting availability and confidentiality.",
+  "action": "Apply Siemens firmware updates and follow recommended network mitigations for S7-1500 devices.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-133110",
+   "CVE-2026-135681",
+   "CVE-2026-136161",
+   "CVE-2026-136162",
+   "CVE-2026-136204",
+   "CVE-2026-64978",
+   "CVE-2026-64979"
+  ],
+  "cvss": null,
+  "epss": 0.00962,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13"
+   },
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14"
+   },
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks",
+  "tier": "watch",
+  "score": 53,
+  "headline": "Trend Micro discloses data breach following NemesIIS attacks",
+  "tldr": "Trend Micro suffered a data breach after threat actors exploited the Microsoft IIS NemesIIS vulnerability to steal customer information and partner portal credentials.",
+  "action": "Ensure Microsoft IIS servers are patched against NemesIIS and audit partner portal access credentials.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+  "tier": "watch",
+  "score": 53,
+  "headline": "MetLife confirms cyberattack impacting employee benefits portals",
+  "tldr": "MetLife experienced a cyberattack that forced certain systems offline temporarily, affecting employee benefits portals.",
+  "action": "Monitor MetLife communications and review internal HR portal logs if applicable.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+  "tier": "watch",
+  "score": 53,
+  "headline": "RadNet reports multiple cyber intrusions impacting patient data",
+  "tldr": "Healthcare imaging giant RadNet disclosed three cyber intrusions occurring between October and December that likely exposed patient data.",
+  "action": "Review healthcare network access controls and monitor for unauthorized data exfiltration.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks",
+  "tier": "watch",
+  "score": 53,
+  "headline": "EU sanctions Iranian hackers over supermarket refrigerator attacks",
+  "tldr": "The European Union sanctioned three individuals and an IRGC cyber unit for attacks targeting supermarket refrigeration systems.",
+  "action": "",
+  "category": "advisory",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+  "tier": "watch",
+  "score": 48,
+  "headline": "Siemens industrial products affected by WIBU CodeMeter flaws",
+  "tldr": "Multiple vulnerabilities in WIBU CodeMeter Runtime affect industrial products including SIMATIC PCS neo.",
+  "action": "Update affected Siemens products and CodeMeter runtime to the latest patched versions.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-81572",
+   "CVE-2026-81573",
+   "CVE-2026-81574",
+   "CVE-2026-81575",
+   "CVE-2026-81576"
+  ],
+  "cvss": null,
+  "epss": 0.0036,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+  "tier": "watch",
+  "score": 48,
+  "headline": "Siemens SCALANCE LPE9403 and LPE9423 memory corruption flaws",
+  "tldr": "Siemens SCALANCE LPE9403 and LPE9423 with firmware up to V5.0 contain memory corruption vulnerabilities leading to denial of service.",
+  "action": "Apply recommended Siemens mitigations for SCALANCE devices.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-101197",
+   "CVE-2026-101198"
+  ],
+  "cvss": null,
+  "epss": 0.00429,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+  "tier": "watch",
+  "score": 48,
+  "headline": "Siemens Tecnomatix Plant Simulation file parsing vulnerabilities",
+  "tldr": "Siemens Tecnomatix Plant Simulation V2504 prior to 2504.0021 contains file parsing flaws allowing application crash or RCE via SPP files.",
+  "action": "Update Siemens Tecnomatix Plant Simulation to version 2504.0021 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-121004",
+   "CVE-2026-121005"
+  ],
+  "cvss": null,
+  "epss": 0.00269,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+  "tier": "watch",
+  "score": 48,
+  "headline": "Siemens Building X Access OAuth token handling vulnerabilities",
+  "tldr": "Siemens Building X Access apps for Android and iOS prior to version 2.3.2 contain OAuth handling flaws enabling token access.",
+  "action": "Update Building X Access app to version 2.3.2 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-101194",
+   "CVE-2026-101199"
+  ],
+  "cvss": null,
+  "epss": 0.0056,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+  "tier": "watch",
+  "score": 48,
+  "headline": "Advance Care IP Nurse Call System authorization flaw",
+  "tldr": "The web management interface of the Advance Care IP Nurse Call System contains a missing authorization flaw allowing remote settings modification.",
+  "action": "Restrict network access to the IP Nurse Call System management interface.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-146700"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01"
+   }
+  ],
+  "first_seen": "2026-12-16T07:01:26+00:00",
+  "updated": "2026-12-16T07:01:26+00:00"
+ },
+ {
   "key": "rss:https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple",
   "tier": "watch",
   "score": 66,
@@ -15091,111 +16198,6 @@
   ],
   "first_seen": "2026-11-16T18:39:34+00:00",
   "updated": "2026-11-16T18:39:34+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks",
-  "tier": "watch",
-  "score": 61,
-  "headline": "FBI Warns ARTEX AI Tool Used in Global Cyberattacks",
-  "tldr": "The FBI warned that threat actors are using the ARTEX AI penetration testing framework to automate global attacks, including a ConnectWise supply-chain breach impacting Microsoft 365 environments.",
-  "action": "Review ConnectWise and Microsoft 365 environments for unauthorized access and monitor for ARTEX indicators.",
-  "category": "malware",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/"
-   }
-  ],
-  "first_seen": "2026-11-15T22:56:43+00:00",
-  "updated": "2026-11-15T22:56:43+00:00"
- },
- {
-  "key": "nvd:CVE-2026-129483",
-  "tier": "watch",
-  "score": 67,
-  "headline": "Cyrus SASL Authentication Bypass in SRP Server Mechanism",
-  "tldr": "Cyrus SASL through 2.1.28 contains an authentication bypass vulnerability in the SRP server mechanism due to improper validation of client public values. Unauthenticated attackers can authenticate as any user and learn session keys.",
-  "action": "Check vendor advisories and apply available patches for Cyrus SASL.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-129483"
-  ],
-  "cvss": 9.3,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129483"
-   }
-  ],
-  "first_seen": "2026-11-15T17:15:31+00:00",
-  "updated": "2026-11-15T17:15:31+00:00"
- },
- {
-  "key": "nvd:CVE-2026-129449",
-  "tier": "watch",
-  "score": 59,
-  "headline": "DrayTek Vigor2960 mainfunction.cgi Command Injection",
-  "tldr": "DrayTek Vigor2960 up to version 1.5.1.6 contains an OS command injection vulnerability in mainfunction.cgi via the swmconfigupload argument. An updated version 1.5.1.7 is available.",
-  "action": "Upgrade DrayTek Vigor2960 to version 1.5.1.7 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-129449",
-   "CVE-2026-129452"
-  ],
-  "cvss": 9.9,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129449"
-   },
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129452"
-   }
-  ],
-  "first_seen": "2026-11-15T17:15:31+00:00",
-  "updated": "2026-11-15T17:15:31+00:00"
- },
- {
-  "key": "rss:https://therecord.media/tsmc-confirms-employee-data-breach-cloud-provider",
-  "tier": "watch",
-  "score": 61,
-  "headline": "TSMC Confirms Employee Data Breach via Cloud Provider",
-  "tldr": "TSMC confirmed an employee data breach matching information stored in third-party cloud provider system services, though internal operations remained uncompromised.",
-  "action": "",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/tsmc-confirms-employee-data-breach-cloud-provider"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/tsmc-employee-data-breach-linked-to-cloud-provider/"
-   }
-  ],
-  "first_seen": "2026-11-13T17:51:28+00:00",
-  "updated": "2026-11-15T17:15:31+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/11/hackers-exploit-php2shell-flaws-in.html",

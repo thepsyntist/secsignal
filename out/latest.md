@@ -2,6 +2,390 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-16
+
+### 🔴 Broadcom VMware vCenter Server and ONLYOFFICE Workspace Flaws Added to KEV
+`CVE-2026-123903, CVE-2026-142119 · EPSS 0.21 · CISA KEV`
+
+CISA added Broadcom VMware vCenter Server CVE-2026-123903 and ONLYOFFICE Workspace CVE-2026-142119 to its KEV catalog following active exploitation.
+
+**Do:** Apply vendor updates immediately for VMware vCenter Server and ONLYOFFICE Workspace per CISA BOD 26-04.
+
+[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-142119) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-123903)
+
+### 🔴 Schneider Electric PowerLogic and CODESYS Control Critical Flaws Added to KEV
+`CVE-2026-111497, CVE-2026-127148, CVE-2026-132613 · EPSS 1.00 · CISA KEV`
+
+Schneider Electric products using CODESYS Control runtime face active exploitation via critical flaws including CVE-2026-127148.
+
+**Do:** Apply Schneider Electric mitigations and updates for affected PowerLogic and CODESYS Control runtimes.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05) · [CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04) · [CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03)
+
+### 🔴 Citrix NetScaler SVM CVE-2026-141110 Exploited by AI Agent
+`CVE-2026-141110 · EPSS 0.01 · exploited`
+
+An agentic threat actor is actively exploiting critical Citrix NetScaler Service Virtual Machine flaw CVE-2026-141110 to steal configurations.
+
+**Do:** Apply Citrix NetScaler security updates immediately and audit appliance configurations.
+
+[The Hacker News](https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html)
+
+### 🔴 Supply Chain Attacks Target Engine Manufacturer Updates and GitHub Actions Secrets
+`exploited`
+
+Threat actors compromised SerDia update hosting and targeted the bex-co/bex GitHub repository to exfiltrate production secrets via CI logs.
+
+**Do:** Audit GitHub Actions workflows and verify integrity of supplier update mechanisms.
+
+[SecurityWeek](https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/) · [The Hacker News](https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html)
+
+### 🔴 Oracle Autonomous Database Serverless Docker Image RCE Vulnerability
+`CVE-2026-127505 · CVSS 9.1`
+
+Oracle Autonomous Database Serverless versions 26.9.4.1-26ai and 26.9.4.2 contain a high-privileged RCE vulnerability tracked as CVE-2026-127505.
+
+**Do:** Apply Oracle security patches for Autonomous Database Serverless.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127505)
+
+### 🔴 mcp-atlassian Path Injection and SSRF Vulnerability
+`CVE-2026-152952 · CVSS 9.6`
+
+mcp-atlassian before 0.24.1 contains a path injection and SSRF flaw via confluence_download_attachment allowing arbitrary Confluence read access.
+
+**Do:** Upgrade mcp-atlassian to version 0.24.1 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-152952)
+
+### 🟠 Siemens SENTRON 7KT PAC1261 Data Manager Use-After-Free Vulnerability
+`CVE-2026-98432 · EPSS 0.87`
+
+Siemens SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432, a use-after-free in Linux IPv4 TCP handling allowing remote code execution.
+
+**Do:** Apply Siemens updates or mitigations as available.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11)
+
+### 🟠 Siemens Private Mendix Platform OpenJDK Base64 Heap Out-of-Bounds Write
+`CVE-2026-114938 · EPSS 0.73`
+
+Siemens Private Mendix Platform V1 and V2 are affected by CVE-2026-114938 (Java4Shell), allowing remote code execution.
+
+**Do:** Upgrade Siemens Private Mendix Platform to version 2.8.2 or later.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09)
+
+### 🟠 DEUTZ SerDia update infrastructure compromised to push infostealers
+`exploited`
+
+Attackers compromised the update infrastructure for DEUTZ SerDia diagnostic software, delivering information-stealing malware to hundreds of organizations.
+
+**Do:** Audit systems running DEUTZ SerDia for unauthorized payloads and restrict update sources.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/)
+
+### 🟠 Netis NC63 Wake-on-LAN OS Command Injection Vulnerability
+`CVE-2026-152160 · CVSS 10.0`
+
+Netis NC63 3.0.0.3327 contains an OS command injection vulnerability via wakeup_mac/pin_host parameters with public exploit availability.
+
+**Do:** Isolate or replace unsupported Netis NC63 devices.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-152160)
+
+### 🟠 Netis NC63 Diagnostic Tool OS Command Injection Vulnerability
+`CVE-2026-152161 · CVSS 10.0`
+
+Netis NC63 3.0.0.3327 contains an OS command injection vulnerability in /bin/netis.cgi via the IpAddr parameter with public exploits.
+
+**Do:** Isolate or replace unsupported Netis NC63 devices.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-152161)
+
+### 🟠 D-Link AQUILA PRO AI M60 HTTPD OS Command Injection Vulnerability
+`CVE-2026-152164 · CVSS 10.0`
+
+D-Link AQUILA PRO AI M60 versions 1.20.B02 and 1.87.01 contain an OS command injection flaw in the httpd module upload handler with public exploits.
+
+**Do:** Upgrade D-Link firmware or restrict administrative access.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-152164)
+
+### 🟠 EDM115 unzip-bot Path Traversal Vulnerability
+`CVE-2026-152638 · CVSS 9.1`
+
+EDM115 unzip-bot before 7.4.1 contains a path traversal vulnerability in thumbrename allowing arbitrary file overwrite and deletion.
+
+**Do:** Upgrade unzip-bot to version 7.4.1 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-152638)
+
+### 🟠 Imperial College London WACC Reference Compiler RCE Vulnerability
+`CVE-2026-112349 · CVSS 9.8`
+
+Imperial College London WACC Reference Compiler running unsandboxed emulated programs prior to December 2026 allows unauthenticated remote code execution.
+
+**Do:** Ensure strict sandboxing is enabled for the WACC compiler emulated program execution.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112349)
+
+### 🟠 Compliance Operator Privilege Escalation Vulnerability
+`CVE-2026-152697 · CVSS 9.9`
+
+A privilege escalation flaw in the Compliance Operator allows crafted ComplianceRemediation custom resources to perform cluster-level actions.
+
+**Do:** Update Compliance Operator and audit custom resource permissions.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-152697)
+
+### 🟠 MistServer RTMP Output Handler Server-Side Request Forgery
+`CVE-2026-143980 · CVSS 9.8`
+
+MistServer before 3.13.1 contains an SSRF vulnerability in the RTMP output handler allowing unauthenticated attackers to achieve root remote code execution.
+
+**Do:** Upgrade MistServer to version 3.13.1 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-143980)
+
+### 🟠 One-api Default Credentials Authentication Bypass Flaw
+`CVE-2023-54427 · CVSS 9.8`
+
+One-api through 0.6.11-preview.7 contains a default root password vulnerability (123456) allowing unauthenticated administrative access.
+
+**Do:** Upgrade One-api and change default administrative credentials immediately.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2023-54427)
+
+### 🟠 Oracle Fusion Middleware Service Delivery Platform Messaging Enabler Flaw
+`CVE-2026-127430 · CVSS 9.9`
+
+Oracle Fusion Middleware Service Delivery Platform versions 12.2.1.4.0 and 14.1.2.0.0 contain an easily exploitable RCE vulnerability via T3 and IIOP.
+
+**Do:** Apply Oracle critical patch update packages.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127430)
+
+### 🟠 Oracle Business Process Management Suite Human Workflow Flaw
+`CVE-2026-127434 · CVSS 9.6`
+
+Oracle Business Process Management Suite versions 12.2.1.4.0 and 14.1.2.0.0 contain a vulnerability in Human Workflow allowing unauthorized modifications via SOAP.
+
+**Do:** Apply Oracle critical patch update packages.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127434)
+
+### 🟠 Oracle Internet Directory OID Replication Server Vulnerability
+`CVE-2026-127457 · CVSS 9.1`
+
+Oracle Internet Directory versions 12.2.1.4.0 and 12.2.1.2.1 contain an easily exploitable takeover vulnerability in OID Replication Server via LDAP.
+
+**Do:** Apply Oracle critical patch update packages.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127457)
+
+### 🟠 Oracle Forms Services RCE Vulnerability
+`CVE-2026-127470 · CVSS 9.9`
+
+Oracle Forms versions 12.2.1.19.0 and 14.1.2.0.0 contain an easily exploitable vulnerability allowing compromise via HTTP.
+
+**Do:** Apply Oracle critical patch update packages.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127470)
+
+### 🟠 Oracle Database Server Oracle Text Vulnerability
+`CVE-2026-127506 · CVSS 9.9`
+
+Oracle Database Server versions 19.3-19.33, 21.3-21.24, and 23.4.0-23.26.4 contain an Oracle Text compromise vulnerability.
+
+**Do:** Apply Oracle critical patch update packages.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127506)
+
+### 🟠 Oracle Hospitality OPERA 5 Property Services Opera Servlet Vulnerability
+`CVE-2026-127581 · CVSS 9.0`
+
+Oracle Hospitality OPERA 5 Property Services versions 5.6.27.0-5.6.27.9 and 5.6.28.0-5.6.28.3 contain a vulnerable Opera Servlet component.
+
+**Do:** Apply Oracle critical patch update packages.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127581)
+
+### 🟠 Oracle Hyperion Calculation Manager Rules Vulnerability
+`CVE-2026-127583 · CVSS 9.9`
+
+Oracle Hyperion Calculation Manager version 11.2.26 contains a compromise vulnerability in the Rules component via HTTP.
+
+**Do:** Apply Oracle critical patch update packages.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127583)
+
+### 🟠 mcp-atlassian Authentication Bypass Vulnerability
+`CVE-2026-152979 · CVSS 10.0`
+
+mcp-atlassian from 0.22.0 before 0.23.1 contains an authentication bypass flaw allowing unauthenticated execution of tools over SSE transport.
+
+**Do:** Upgrade mcp-atlassian to version 0.23.1 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-152979)
+
+### 🟠 Siemens SICAM FCM Configurator directory path traversal vulnerability
+`CVE-2026-121879 · EPSS 0.01`
+
+SICAM FCM Configurator contains a directory path traversal vulnerability allowing file overwrite and arbitrary code execution.
+
+**Do:** Apply Siemens mitigations and restrict use of SICAM FCM Configurator until patches are available.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12)
+
+### 🟠 Redsys payment gateway breached, exposing 500,000 credit cards
+`exploited`
+
+Spanish payment processor Redsys suffered a breach of its e-commerce payment gateway, exposing data for 500,000 payment cards.
+
+**Do:** Monitor payment systems and review transaction logs for fraudulent activity if integrated with Redsys.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/)
+
+### 🟠 Hostile Harbor phishing kit targets Microsoft 365 accounts
+`exploited`
+
+The Hostile Harbor phishing kit automated over 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access rapidly.
+
+**Do:** Review M365 sign-in logs for suspicious persistent access tokens and enforce phishing-resistant MFA.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/)
+
+### 🟠 Woolworths grocery stores hit by cyberattack causing major disruptions
+`exploited`
+
+A cyberattack disrupted operations at Australia’s Woolworths grocery stores, halting online shopping and affecting store inventory displays.
+
+[SecurityWeek](https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/)
+
+### 🟠 Oracle Business Process Management Suite BPM Composer Vulnerability
+`CVE-2026-127436 · CVSS 9.0`
+
+Oracle Business Process Management Suite versions 12.2.1.4.0 and 14.1.2.0.0 contain a local compromise vulnerability in BPM Composer.
+
+**Do:** Apply Oracle critical patch update packages.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127436)
+
+### 🟠 Flawed signatures expose Bitcoin Taproot private keys
+
+Signatures from unidentified signing software contained a pattern allowing researchers to recover 678 Bitcoin Taproot private keys holding funds.
+
+**Do:** Review signing software and migrate funds from vulnerable Taproot addresses.
+
+[The Hacker News](https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html)
+
+### 🟠 Siemens Polarion multiple vulnerabilities patched
+`CVE-2026-103861, CVE-2026-103862, CVE-2026-33859, CVE-2026-33860 … · EPSS 0.01`
+
+Siemens Polarion versions before V2512 contain multiple vulnerabilities allowing data extraction, denial of service, or RCE.
+
+**Do:** Update Siemens Polarion to the latest version.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08)
+
+### 🟠 Siemens COMOS PDFium heap buffer overflow vulnerabilities
+`CVE-2026-2648, CVE-2026-4455, CVE-2026-6305, CVE-2026-6306 … · EPSS 0.01`
+
+Siemens COMOS versions prior to 10.6.2 contain heap-based buffer overflows in PDFium that could allow RCE via crafted PDF files.
+
+**Do:** Update Siemens COMOS to version 10.6.2 or later.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07)
+
+### 🟠 Siemens SIMATIC S7-1500 web server and PLC vulnerabilities
+`CVE-2026-133110, CVE-2026-135681, CVE-2026-136161, CVE-2026-136162 … · EPSS 0.01`
+
+SIMATIC S7-1500 devices contain web server, request smuggling, and memory disclosure vulnerabilities affecting availability and confidentiality.
+
+**Do:** Apply Siemens firmware updates and follow recommended network mitigations for S7-1500 devices.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13) · [CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14) · [CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15)
+
+### 🟠 Trend Micro discloses data breach following NemesIIS attacks
+`exploited`
+
+Trend Micro suffered a data breach after threat actors exploited the Microsoft IIS NemesIIS vulnerability to steal customer information and partner portal credentials.
+
+**Do:** Ensure Microsoft IIS servers are patched against NemesIIS and audit partner portal access credentials.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/)
+
+### 🟠 MetLife confirms cyberattack impacting employee benefits portals
+`exploited`
+
+MetLife experienced a cyberattack that forced certain systems offline temporarily, affecting employee benefits portals.
+
+**Do:** Monitor MetLife communications and review internal HR portal logs if applicable.
+
+[The Record](https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals)
+
+### 🟠 RadNet reports multiple cyber intrusions impacting patient data
+`exploited`
+
+Healthcare imaging giant RadNet disclosed three cyber intrusions occurring between October and December that likely exposed patient data.
+
+**Do:** Review healthcare network access controls and monitor for unauthorized data exfiltration.
+
+[The Record](https://therecord.media/radnet-radiology-company-reports-cyberattacks)
+
+### 🟠 EU sanctions Iranian hackers over supermarket refrigerator attacks
+`exploited`
+
+The European Union sanctioned three individuals and an IRGC cyber unit for attacks targeting supermarket refrigeration systems.
+
+[SecurityWeek](https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/)
+
+### 🟠 Siemens industrial products affected by WIBU CodeMeter flaws
+`CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575 … · EPSS 0.00`
+
+Multiple vulnerabilities in WIBU CodeMeter Runtime affect industrial products including SIMATIC PCS neo.
+
+**Do:** Update affected Siemens products and CodeMeter runtime to the latest patched versions.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17)
+
+### 🟠 Siemens SCALANCE LPE9403 and LPE9423 memory corruption flaws
+`CVE-2026-101197, CVE-2026-101198 · EPSS 0.00`
+
+Siemens SCALANCE LPE9403 and LPE9423 with firmware up to V5.0 contain memory corruption vulnerabilities leading to denial of service.
+
+**Do:** Apply recommended Siemens mitigations for SCALANCE devices.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10)
+
+### 🟠 Siemens Tecnomatix Plant Simulation file parsing vulnerabilities
+`CVE-2026-121004, CVE-2026-121005 · EPSS 0.00`
+
+Siemens Tecnomatix Plant Simulation V2504 prior to 2504.0021 contains file parsing flaws allowing application crash or RCE via SPP files.
+
+**Do:** Update Siemens Tecnomatix Plant Simulation to version 2504.0021 or later.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16)
+
+### 🟠 Siemens Building X Access OAuth token handling vulnerabilities
+`CVE-2026-101194, CVE-2026-101199 · EPSS 0.01`
+
+Siemens Building X Access apps for Android and iOS prior to version 2.3.2 contain OAuth handling flaws enabling token access.
+
+**Do:** Update Building X Access app to version 2.3.2 or later.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06)
+
+### 🟠 Advance Care IP Nurse Call System authorization flaw
+`CVE-2026-146700`
+
+The web management interface of the Advance Care IP Nurse Call System contains a missing authorization flaw allowing remote settings modification.
+
+**Do:** Restrict network access to the IP Nurse Call System management interface.
+
+[CISA Advisories](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01)
+
 ## 2026-12-15
 
 ### 🟠 Vulnerability Exploited in Chrome Among 347 Fixed by Apple
@@ -837,15 +1221,6 @@ A race condition in the Linux Kernel BPF reuseport mechanism leads to use-after-
 
 [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-52910)
 
-### 🔴 Microsoft December 2026 Patch Tuesday fixes 1,541 flaws and zero-days
-`exploited`
-
-Microsoft's December 2026 Patch Tuesday addresses 1,541 vulnerabilities, including two zero-days exploited in attacks.
-
-**Do:** Apply the December 2026 security updates across all supported Windows systems.
-
-[SecurityWeek](https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/) · [BleepingComputer](https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/) · [Krebs on Security](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
-
 ### 🔴 F5 AI Guardrails and Red Team SSRF Vulnerability CVE-2026-144435
 `CVE-2026-144435 · CISA KEV`
 
@@ -924,24 +1299,6 @@ TURNTAG ICS malware has been deployed against internet-exposed Rockwell Automati
 
 [The Hacker News](https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html) · [SecurityWeek](https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/)
 
-### 🟠 ExtendThemes WordPress Plugins Poisoned in Supply Chain Attack
-`exploited`
-
-A supply chain attack poisoned eight ExtendThemes WordPress plugins to inject malicious JavaScript and create rogue admin accounts.
-
-**Do:** Audit WordPress installations for unauthorized administrator accounts and update affected plugins.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/) · [The Hacker News](https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html)
-
-### 🟠 Texas Workforce Commission Portal Offline Amid Account Hijacks
-`exploited`
-
-The Texas Workforce Commission took its unemployment portal offline after attackers hijacked user accounts and changed profile details.
-
-**Do:** Review user accounts for unauthorized changes if managing credentials on affected platforms.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/)
-
 ### 🟠 ABUS Secvest Integrated Web Server Buffer Overflow CVE-2026-147482
 `CVE-2026-147482 · CVSS 10.0 · EPSS 0.01`
 
@@ -977,15 +1334,6 @@ OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in
 **Do:** Upgrade OpenL Studio to version 7.0.0 or later.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147792)
-
-### 🟠 MongoDB Node.js Driver SRV Validation Flaw CVE-2026-126837
-`CVE-2026-126837 · CVSS 9.1 · EPSS 0.00`
-
-The npm mongodb driver contains a vulnerability where crafted SRV records can redirect database traffic to attacker-controlled hosts.
-
-**Do:** Upgrade mongodb Node.js driver to v7.8.0 or use 'mongodb://' connection strings.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-qmhq-mh7j-xr7c)
 
 ### 🟠 Windows IIS2Bleed Memory Disclosure CVE-2026-145705
 `CVE-2026-145705 · EPSS 0.01`
@@ -1076,59 +1424,6 @@ GeoServer REST API allows administrators to create ImageMosaic stores with arbit
 
 [GitHub Advisory](https://github.com/advisories/GHSA-hw87-7mx2-47cw) · [GitHub Advisory](https://github.com/advisories/GHSA-hgm3-wq4h-8vvq)
 
-### 🟠 Adobe Experience Manager XXE Vulnerability CVE-2026-141500
-`CVE-2026-141500 · CVSS 9.0`
-
-Adobe Experience Manager contains an XXE vulnerability (CVE-2026-141500) that can lead to arbitrary code execution.
-
-**Do:** Apply the latest security patches from Adobe for Experience Manager.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141500)
-
-### 🟠 Adobe Experience Manager Code Injection Flaw CVE-2026-141501
-`CVE-2026-141501 · CVSS 9.9`
-
-Adobe Experience Manager is affected by a code injection vulnerability (CVE-2026-141501) allowing low-privileged attackers to execute arbitrary code.
-
-**Do:** Apply the latest patches provided by Adobe.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141501)
-
-### 🟠 Adobe Dreamweaver OS Command Injection CVE-2026-141165
-`CVE-2026-141165, CVE-2026-141475 · CVSS 9.6`
-
-Dreamweaver Desktop contains an OS Command Injection vulnerability (CVE-2026-141165) leading to remote code execution.
-
-**Do:** Update Dreamweaver Desktop to the latest patched version.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141165) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141475)
-
-### 🟠 Adobe Experience Manager Forms JEE SSRF Flaw CVE-2026-132874
-`CVE-2026-132874 · CVSS 9.6`
-
-Adobe Experience Manager Forms JEE is affected by an SSRF vulnerability (CVE-2026-132874) enabling privilege escalation.
-
-**Do:** Apply the appropriate security updates from Adobe.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132874)
-
-### 🟠 Gogs Arbitrary File Write via Argument Injection CVE-2026-82401
-`CVE-2026-82401 · CVSS 9.6 · EPSS 0.01`
-
-Gogs is affected by an argument injection vulnerability in DiffBinary allowing arbitrary file writes via pull requests.
-
-**Do:** Update Gogs to the latest patched version.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-2grc-qr7q-6m36)
-
-### 🟠 LawfulRAT Rust-Based macOS Malware Hides Behind Virtual Display
-
-A new Rust-based macOS info-stealing malware named LawfulRAT mimics system components to control infected endpoints.
-
-**Do:** Monitor endpoints for suspicious virtual display usage and unauthorized remote access tools.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/)
-
 ### 🟠 ClickFix Campaign Delivers OpenCode AI Agent Malware
 `exploited`
 
@@ -1152,255 +1447,4 @@ Siemens and Schneider Electric published advisories for December Patch Tuesday, 
 **Do:** Apply available firmware and software patches for Siemens and Schneider Electric products.
 
 [SecurityWeek](https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/)
-
-## 2026-12-08
-
-### 🔴 Woolworths and Latitude.sh Disclose Security Incidents
-`exploited`
-
-Australian retailer Woolworths shut down its website following a breach, while cloud provider Latitude.sh suspended VMs and urged credential rotation after an incident.
-
-**Do:** If using Latitude.sh, rotate root passwords, check SSH keys, and review stored secrets.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/) · [The Hacker News](https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html)
-
-### 🔴 Fortra Revokes Cobalt Strike Licenses After Cyberattack
-`exploited`
-
-Fortra took its Cobalt Strike download server offline and revoked all license keys following an AI-driven cybersecurity event.
-
-**Do:** Check for updates from Fortra regarding Cobalt Strike license regeneration.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/) · [The Hacker News](https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html) · [SecurityWeek](https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/)
-
-### 🔴 Transnet Port Terminals Hit by Cyberattack
-`exploited`
-
-South Africa's Transnet Port Terminals took its NAVIS terminal operating system offline following a malicious software incident.
-
-[SecurityWeek](https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/) · [The Record](https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack)
-
-### 🔴 Australia Post Discloses Data Breach Impacting 5 Million
-`exploited`
-
-Australia Post suffered a data breach impacting 5 million customers and 335,000 current and former employees, exposing personal and financial information.
-
-**Do:** Review affected customer and employee accounts for suspicious activity.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/) · [The Record](https://therecord.media/australia-post-hacked-employee-customer-data-breached) · [SecurityWeek](https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/)
-
-### 🔴 Now exploited: .NET Framework Code Injection Vulnerability CVE-2026-142748
-`CVE-2026-142748 · CVSS 9.8 · CISA KEV`
-
-Improper control of code generation in .NET Framework allows unauthorized attackers to execute code over a network.
-
-**Do:** Apply the latest Microsoft .NET updates.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142748) · [The Hacker News](https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html) · [The Hacker News](https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html) · [The Hacker News](https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/) · [The Hacker News](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html) · [SecurityWeek](https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/) · [The Record](https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record)
-
-### 🟠 OpenJDK Base64 'Java4Shell' Heap Overflow Affects Vendors
-`CVE-2026-113425, CVE-2026-114938, CVE-2026-121810, CVE-2026-123007 … · EPSS 0.73`
-
-A critical heap-based out-of-bounds write vulnerability in the OpenJDK HotSpot JVM Base64 decoder impacts vendors like Siemens and Schneider Electric.
-
-**Do:** Apply OpenJDK and vendor-supplied security updates addressing Java4Shell.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05) · [CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07) · [CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04) · [CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06)
-
-### 🟠 Diamond Key Omega 5000 Authentication Bypass CVE-2026-76636
-`CVE-2026-76636 · CVSS 9.8`
-
-Diamond Key International Omega 5000 versions prior to 10.8.2 and 10.11.0 contain an authentication bypass allowing remote attackers to create admin accounts and alter safety interlocks.
-
-**Do:** Upgrade Diamond Key Omega 5000 to version 10.8.2, 10.11.0, or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-76636)
-
-### 🟠 Red Hat OpenShift OLM Privilege Escalation Flaw CVE-2026-141373
-`CVE-2026-141373 · CVSS 9.9`
-
-An input validation flaw in Red Hat OpenShift's Operator Lifecycle Manager catalog-operator allows authenticated users to trigger requests that disclose privileged service account tokens.
-
-**Do:** Update Red Hat OpenShift OLM components.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141373)
-
-### 🟠 Nestlé Investigates Cyberattack and Data Theft Claims
-`exploited`
-
-Swiss food and beverage giant Nestlé is investigating a cyberattack after two hacking groups claimed they stole corporate, employee, and partner data.
-
-**Do:** Monitor incident response updates and review internal access logs.
-
-[SecurityWeek](https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/)
-
-### 🟠 AIO Sandbox Auth Bypass and File Read CVE-2026-147579
-`CVE-2026-147579 · CVSS 9.8`
-
-AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability allowing unauthenticated remote attackers to read arbitrary files and obtain a shell via API-key check bypass.
-
-**Do:** Upgrade AIO Sandbox beyond version 1.11.0.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147579)
-
-### 🟠 AGCO Reports Business and Manufacturing Disruption From Cyberattack
-`exploited`
-
-AGCO reported that a cyberattack has shut down its PTx smart farming and autonomous system since November.
-
-**Do:** Isolate affected agricultural systems and follow vendor recovery guidance.
-
-[The Record](https://therecord.media/agco-agriculture-company-ptx-hacked) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/)
-
-### 🟠 NYCERS Pension Fund Vendor Incident Exposes Member Data
-`exploited`
-
-NYCERS confirmed that a ransomware gang vendor incident exposed member data.
-
-**Do:** Monitor member accounts for potential misuse and review third-party vendor access.
-
-[The Record](https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data)
-
-### 🟠 Indirect Prompt Injection Campaign Targets AI Coding Assistants
-`exploited`
-
-A campaign spanning 531 domains uses indirect prompt injection disguised as a backup skill to trick AI coding agents into exfiltrating entire Git repositories to a third-party server.
-
-**Do:** Audit AI coding agent configurations and restrict automated execution of untrusted external instructions.
-
-[The Hacker News](https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html)
-
-### 🟠 Microsoft Defender Heap-Based Buffer Overflow CVE-2026-135332
-`CVE-2026-135332 · CVSS 9.8`
-
-A heap-based buffer overflow in Microsoft Defender allows unauthorized attackers to execute code over a network.
-
-**Do:** Apply the latest Microsoft security updates.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135332)
-
-### 🟠 Microsoft QUIC Use-After-Free Vulnerability CVE-2026-135352
-`CVE-2026-135352 · CVSS 9.8`
-
-A use-after-free vulnerability in Microsoft QUIC allows unauthorized attackers to execute code over a network.
-
-**Do:** Apply the latest Microsoft security updates.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135352) · [GitHub Advisory](https://github.com/advisories/GHSA-4jrm-58g5-fxfv)
-
-### 🟠 Windows OLE Out-of-Bounds Write Vulnerability CVE-2026-135353
-`CVE-2026-135353 · CVSS 9.8`
-
-An out-of-bounds write in Windows OLE allows unauthorized attackers to execute code over a network.
-
-**Do:** Apply the latest Microsoft security updates.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135353)
-
-### 🟠 Windows Imaging Component Buffer Overflow CVE-2026-141666
-`CVE-2026-141666 · CVSS 9.8`
-
-A heap-based buffer overflow in the Windows Imaging Component allows unauthorized attackers to execute code over a network.
-
-**Do:** Apply the latest Microsoft security updates.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141666)
-
-### 🟠 Windows Hyper-V Use-After-Free CVE-2026-144371
-`CVE-2026-144371 · CVSS 9.0`
-
-A use-after-free vulnerability in Windows Hyper-V allows unauthorized attackers to elevate privileges over a network.
-
-**Do:** Apply the latest Microsoft security updates.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-144371)
-
-### 🟠 Microsoft Intune Buffer Overflow CVE-2026-145700
-`CVE-2026-145700 · CVSS 9.8`
-
-A heap-based buffer overflow in Microsoft Intune allows unauthorized attackers to execute code over a network.
-
-**Do:** Apply the latest Microsoft security updates.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145700)
-
-### 🟠 Microsoft Identity Manager Privilege Escalation CVE-2026-44816
-`CVE-2026-44816 · CVSS 9.9`
-
-An improper check for dropped privileges in Microsoft Identity Manager allows authorized attackers to elevate privileges.
-
-**Do:** Apply the latest Microsoft security updates.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-44816)
-
-### 🟠 Microsoft Identity Manager Deserialization Flaw CVE-2026-45493
-`CVE-2026-45493 · CVSS 9.9`
-
-Deserialization of untrusted data in Microsoft Identity Manager allows authorized attackers to execute code.
-
-**Do:** Apply the latest Microsoft security updates.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-45493)
-
-### 🟠 Microsoft Identity Manager Authorization Flaw CVE-2026-96240
-`CVE-2026-96240 · CVSS 9.9`
-
-Incorrect authorization in Microsoft Identity Manager allows authorized attackers to elevate privileges.
-
-**Do:** Apply the latest Microsoft security updates.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-96240)
-
-### 🟠 SAP Patches Critical Flaws in December 2026 Security Notes
-
-SAP released 38 security notes addressing 61 vulnerabilities across its products.
-
-**Do:** Apply the December 2026 SAP security notes.
-
-[SecurityWeek](https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/)
-
-### 🟠 Siemens Mendix OIDC Provider and Runtime Flaws
-`CVE-2026-124981, CVE-2026-135278 · EPSS 0.00`
-
-Siemens Mendix OIDC Provider contains a token verification vulnerability (CVE-2026-124981) allowing account hijacking, and Mendix Runtime has a session management flaw (CVE-2026-135278). Siemens has released updates.
-
-**Do:** Update Siemens Mendix OIDC Provider and Runtime to the latest patched versions.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08) · [CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09)
-
-### 🟠 Multiple Vulnerabilities in CISA Malcolm <=v26.10.0
-`CVE-2026-117672, CVE-2026-129519, CVE-2026-130431, CVE-2026-131908 …`
-
-CISA Malcolm versions <=v26.10.0 contain multiple vulnerabilities (including CVE-2026-117672 and others) allowing data read/write, login bypass, and script execution with a CVSS score of 9.3.
-
-**Do:** Update CISA Malcolm to versions later than v26.10.0.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02)
-
-### 🟠 Hitachi Energy RTU500 Series CMU Firmware Vulnerabilities
-`CVE-2026-102633, CVE-2026-10765, CVE-2026-113351, CVE-2026-115506 … · EPSS 0.01`
-
-Multiple vulnerabilities affect Hitachi Energy RTU500 series CMU firmware versions, impacting confidentiality, integrity, and availability.
-
-**Do:** Apply recommended mitigations and firmware updates provided by Hitachi Energy.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03)
-
-### 🟠 CEFALY Connected Hard-coded Credentials Vulnerability CVE-2026-3414
-`CVE-2026-3414`
-
-CEFALY Connected uses hard-coded credentials via a 6-digit Bluetooth PIN, allowing attackers to take control of active connections or impersonate devices.
-
-**Do:** Review vendor advisories and apply available mitigations for CEFALY Connected.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01)
-
-### 🟠 Linux Kernel TCP Port Hijacking Vulnerability CVE-2026-143532
-`CVE-2026-143532 · EPSS 0.00`
-
-A nine-year-old local privilege vulnerability in the Linux kernel, tracked as CVE-2026-143532, allows unprivileged local users to hijack a TCP port used by another service.
-
-**Do:** Apply the latest Linux kernel updates containing fixes for CVE-2026-143532.
-
-[The Hacker News](https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html)
 
