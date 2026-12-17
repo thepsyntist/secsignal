@@ -2,6 +2,47 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-17
+
+### 🟠 MONAILabel Path Traversal Arbitrary File Write
+`CVE-2026-133968 · CVSS 9.3 · EPSS 0.78 · CISA KEV`
+
+
+
+[GitHub Advisory](https://github.com/advisories/GHSA-qc22-rmgc-vg94)
+
+### 🟠 HestiaCP Web Domain Proxy OS Command Injection (CVE-2026-154143)
+`CVE-2026-154143 · CVSS 9.9`
+
+HestiaCP up to 1.10.5 contains an OS command injection vulnerability in the Web Domain Proxy component via the v_proxy_ext argument. Public exploits are available.
+
+**Do:** Upgrade HestiaCP to version 1.10.6 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-154143)
+
+### 🟠 Linux Kernel kTLS 'Dirty Wrap' Local Root / Container Escape (CVE-2026-145930)
+`CVE-2026-145930`
+
+A vulnerability in the Linux kernel kTLS implementation (CVE-2026-145930) allows unprivileged local users to gain root privileges and escape Docker containers under certain conditions.
+
+**Do:** Apply the latest Linux kernel patches addressing CVE-2026-145930.
+
+[The Hacker News](https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html)
+
+### 🟠 OMEGA Discloses Customer Data Breach via Third-Party Component
+`exploited`
+
+Luxury watchmaker OMEGA suffered a data breach impacting customer personal data after attackers exploited a vulnerability in a third-party component.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/)
+
+### 🟠 Hostelworld Data Breach Exposes Guest Bookings and Contacts
+`exploited`
+
+Hostelworld suffered a data breach after attackers exploited an IT systems vulnerability to access guest booking information and contact details.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/)
+
 ## 2026-12-16
 
 ### 🔴 Cisco ASA and FTD VPN Web Server Heap Buffer Overflow (CVE-2026-131524)
@@ -11,7 +52,7 @@ A heap-based buffer overflow in the VPN web server of Cisco Secure Firewall ASA 
 
 **Do:** Apply Cisco updates immediately to affected ASA and FTD devices and check for signs of compromise.
 
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-131524)
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-131524) · [The Hacker News](https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/)
 
 ### 🔴 Broadcom VMware vCenter Server and ONLYOFFICE Workspace Flaws Added to KEV
 `CVE-2026-123903, CVE-2026-142119 · EPSS 0.21 · CISA KEV`
@@ -38,7 +79,7 @@ A path traversal flaw in the Fortinet FortiWeb GUI allows unauthenticated remote
 
 **Do:** Update FortiWeb immediately, restrict GUI access, and audit administrator accounts.
 
-[SecurityWeek](https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-142383)
+[SecurityWeek](https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-142383) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/)
 
 ### 🔴 Schneider Electric PowerLogic and CODESYS Control Critical Flaws Added to KEV
 `CVE-2026-111497, CVE-2026-127148, CVE-2026-132613 · EPSS 1.00 · CISA KEV`
@@ -74,16 +115,16 @@ Microsoft confirmed that threat actors have deployed a self-spreading worm explo
 
 **Do:** Immediately apply Microsoft security updates mitigating the NemesIIS vulnerability on all IIS web servers.
 
-[The Record](https://therecord.media/nemesiis-autohunt)
+[The Record](https://therecord.media/nemesiis-autohunt) · [The Record](https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS)
 
 ### 🔴 Vercel Next.js Middleware Authorization Bypass Added to KEV (CVE-2025-29927)
-`CVE-2025-29927 · EPSS 0.99 · CISA KEV`
+`CVE-2022-0342, CVE-2022-26771, CVE-2022-32793, CVE-2023-45648 … · EPSS 0.99 · CISA KEV`
 
 Vercel Next.js contains an improper authorization flaw allowing attackers to bypass middleware checks and access protected resources. CISA confirmed active exploitation by adding it to KEV.
 
 **Do:** Update Next.js applications relying on middleware for authorization per vendor instructions.
 
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2025-29927)
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2025-29927) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog)
 
 ### 🔴 Veeam Service Provider Console Path Traversal Added to KEV (CVE-2026-58072)
 `CVE-2026-58072 · EPSS 0.00 · CISA KEV`
@@ -860,7 +901,7 @@ An improper resolution of path equivalence vulnerability in Microsoft Windows In
 
 **Do:** Install the emergency out-of-band security updates from Microsoft.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/) · [The Hacker News](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-105519) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching) · [The Hacker News](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html) · [The Hacker News](https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/) · [The Hacker News](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/) · [The Hacker News](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-105519) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching) · [The Hacker News](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html) · [The Hacker News](https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/) · [The Hacker News](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-145705)
 
 ### 🔴 Palo Alto Networks PAN-OS SAML Signature Validation Flaw CVE-2026-0342
 `CVE-2026-0342 · EPSS 0.00 · CISA KEV`
@@ -1415,269 +1456,4 @@ The local CircleCI MCP server fails to validate Host/Origin headers, allowing DN
 **Do:** Upgrade to a patched version of the CircleCI MCP server.
 
 [GitHub Advisory](https://github.com/advisories/GHSA-jwj7-74jh-p5c4)
-
-## 2026-12-09
-
-### 🔴 F5 BIG-IP APM Eval Injection Vulnerability CVE-2026-145717
-`CVE-2026-131530, CVE-2026-142748, CVE-2026-144435, CVE-2026-145717 … · CISA KEV`
-
-F5 BIG-IP Access Policy Manager contains an eval injection flaw when VDI profiles are configured, allowing unauthenticated remote attackers to execute arbitrary code via crafted requests. It is actively exploited.
-
-**Do:** Apply the vendor patch immediately.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-145717) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching) · [The Hacker News](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html) · [Ars Technica](https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/) · [SecurityWeek](https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/)
-
-### 🔴 Cisco Secure Email Gateway Eval Injection CVE-2026-131530
-`CVE-2026-131530 · CISA KEV`
-
-Cisco AsyncOS for Secure Email Gateway contains an eval injection vulnerability in email-header parsing logic, allowing unauthenticated remote attackers to achieve root-level command execution via crafted emails.
-
-**Do:** Apply the latest Cisco AsyncOS updates.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-131530) · [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html) · [SecurityWeek](https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/)
-
-### 🔴 Ivanti ITSM Remote Code Execution Vulnerability
-`exploited`
-
-Ivanti patched a maximum-severity remote code execution flaw in its IT Service Management platforms, which has already seen active exploit attempts in the wild.
-
-**Do:** Upgrade Ivanti ITSM platforms immediately.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/) · [SecurityWeek](https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/) · [The Hacker News](https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html)
-
-### 🔴 Linux Kernel BPF Reuseport Use-After-Free CVE-2026-52910
-`CVE-2026-52910 · EPSS 0.00 · CISA KEV`
-
-A race condition in the Linux Kernel BPF reuseport mechanism leads to use-after-free and memory corruption, allowing local attackers to escalate privileges to root. The vulnerability is actively exploited.
-
-**Do:** Apply kernel updates provided by your Linux distributor.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-52910)
-
-### 🔴 F5 AI Guardrails and Red Team SSRF Vulnerability CVE-2026-144435
-`CVE-2026-144435 · CISA KEV`
-
-F5 AI Guardrails and Red Team contain a server-side request forgery vulnerability when non-default settings are enabled, allowing authenticated administrators to target local network services.
-
-**Do:** Update F5 AI Guardrails and review non-default settings.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-144435) · [The Hacker News](https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html) · [SecurityWeek](https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/)
-
-### 🔴 ZITADEL Unauthenticated Passkey Enrollment CVE-2026-110796
-`CVE-2026-110796 · CVSS 9.3 · EPSS 0.01`
-
-ZITADEL hosted login UIs allowed unauthenticated attackers knowing a valid login name to register an attacker-controlled passkey before primary factor verification, leading to account takeover.
-
-**Do:** Update ZITADEL to patched versions.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-45f2-5q3r-xgg6)
-
-### 🔴 ZITADEL External IdP Callback Pre-Hijacking CVE-2026-110801
-`CVE-2026-110801 · CVSS 9.1 · EPSS 0.01`
-
-ZITADEL Login V1 UI allowed unauthenticated attackers to pre-create accounts bound to external IdPs using forged identity fields, resulting in account pre-hijacking.
-
-**Do:** Update ZITADEL and review external authentication flows.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-738m-7888-jfv8)
-
-### 🔴 enclave-vm Sandbox Escape via value-sanitizer CVE-2026-85283
-`CVE-2026-103934, CVE-2026-129311, CVE-2026-85283 · CVSS 10.0 · EPSS 0.01`
-
-The enclave-vm package for Node.js contains a sandbox escape vulnerability in value-sanitizer where array mapping leaks host callbacks, allowing arbitrary code execution.
-
-**Do:** Upgrade npm:enclave-vm to a patched release.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-6mpw-63xj-mghh) · [GitHub Advisory](https://github.com/advisories/GHSA-r2vf-x7cg-3g52) · [GitHub Advisory](https://github.com/advisories/GHSA-7h2h-f5h3-mjg5)
-
-### 🔴 enclave-vm Sandbox Escape via callTool Promise CVE-2026-85282
-`CVE-2026-85282 · CVSS 10.0 · EPSS 0.01`
-
-enclave-vm fails to wrap function-call results in its secure proxy, allowing leaked unwrapped host promises and sandbox escape.
-
-**Do:** Upgrade npm:enclave-vm to a patched version.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-grmc-r8vw-226r)
-
-### 🔴 Meta WhatsApp Input Validation Flaw CVE-2026-23871
-`CVE-2026-23871 · EPSS 0.00 · CISA KEV`
-
-WhatsApp contained an improper input validation vulnerability allowing targets' devices to leak IP information to an attacker via crafted Click to WhatsApp ad-reply messages.
-
-**Do:** Update WhatsApp to the latest version.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-23871)
-
-### 🟠 Ivanti, SAP, and WatchGuard Critical Patches
-
-Ivanti, SAP, and WatchGuard released patches for critical enterprise software flaws, including multiple CVSS 10.0 vulnerabilities requiring no authentication.
-
-**Do:** Apply vendor patches for Ivanti, SAP, and WatchGuard products.
-
-[The Hacker News](https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html)
-
-### 🟠 Latitude.sh Breach Affects Customer Servers
-`exploited`
-
-
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/)
-
-### 🟠 TURNTAG Malware Modifies Settings on Internet-Exposed Rockwell PLCs
-`exploited`
-
-TURNTAG ICS malware has been deployed against internet-exposed Rockwell Automation PLCs in water, wastewater, oil and gas, and manufacturing sectors.
-
-**Do:** Ensure industrial control systems and PLCs are not directly exposed to the internet.
-
-[The Hacker News](https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html) · [SecurityWeek](https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/)
-
-### 🟠 ABUS Secvest Integrated Web Server Buffer Overflow CVE-2026-147482
-`CVE-2026-147482 · CVSS 10.0 · EPSS 0.01`
-
-ABUS Secvest up to version 3.01.31 contains a stack-based buffer overflow in its integrated web server, with a public exploit available.
-
-**Do:** Upgrade ABUS Secvest to version 3.01.32.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147482)
-
-### 🟠 JSONPath Plus Sandbox Escape Vulnerability CVE-2026-135499
-`CVE-2026-135499 · CVSS 9.8`
-
-JSONPath Plus before 11.0.1 contains a sandbox escape in its safe evaluator allowing arbitrary JavaScript execution in Node.js processes.
-
-**Do:** Upgrade jsonpath-plus to version 11.0.1 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135499)
-
-### 🟠 OpenL Studio Expression Language Injection CVE-2026-147791
-`CVE-2026-147791 · CVSS 9.8`
-
-OpenL Studio before 7.0.0 contains an expression language injection flaw allowing unauthenticated remote attackers to execute arbitrary OS commands.
-
-**Do:** Upgrade OpenL Studio to version 7.0.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147791)
-
-### 🟠 OpenL Studio Code Injection via Excel Comparison CVE-2026-147792
-`CVE-2026-147792 · CVSS 9.8`
-
-OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in its anonymous Excel comparison endpoint, allowing OS command execution.
-
-**Do:** Upgrade OpenL Studio to version 7.0.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147792)
-
-### 🟠 Windows IIS2Bleed Memory Disclosure CVE-2026-145705
-`CVE-2026-145705 · EPSS 0.01`
-
-A vulnerability dubbed IIS2Bleed in Windows IIS allows unauthenticated remote attackers to read server memory and steal ASP.NET keys, potentially leading to RCE.
-
-**Do:** Apply Microsoft security updates for IIS2Bleed.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/) · [The Hacker News](https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html)
-
-### 🟠 Researchers Chain Four gVisor Flaws for Container Escape and Root Access
-
-A chain of four vulnerabilities in Google's gVisor sandbox allows malicious container images to break out and execute code as root on the host machine in default configurations.
-
-**Do:** Update gVisor to the latest version containing patches for the sandbox escape vulnerabilities.
-
-[The Hacker News](https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html)
-
-### 🟠 glibc Local Privilege Escalation Flaw CVE-2026-136270
-`CVE-2026-136270 · EPSS 0.00`
-
-A long-standing flaw in the GNU C Library (glibc) affecting versions 2.2 and above allows local attackers to gain elevated privileges through setuid programs.
-
-**Do:** Update glibc via Ubuntu or Debian package managers.
-
-[The Hacker News](https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html)
-
-### 🟠 Emperador Ransomware Uses SystemKiller to Disable Security Products
-`exploited`
-
-The Emperador ransomware group is utilizing a custom, Microsoft-signed tool called SystemKiller to disable security products from 30 vendors prior to encrypting files.
-
-**Do:** Monitor for and block SystemKiller tool execution and unauthorized use of Microsoft-signed helper binaries.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/)
-
-### 🟠 International Bank of Commerce Discloses Customer Data Theft
-`exploited`
-
-International Bank of Commerce reported that hackers stole Social Security numbers and account details of customers during a November cybersecurity incident.
-
-**Do:** Monitor accounts for potential fraudulent activity if affected by the breach.
-
-[The Record](https://therecord.media/texas-bank-cyberattack-ransomware)
-
-### 🟠 Munich Re Group Companies Hit by Cyberattacks
-`exploited`
-
-Reinsurance giant Munich Re took internet-facing systems offline globally following cyberattacks and is investigating potential customer data compromise.
-
-**Do:** Audit exposed perimeter systems and review incident response readiness.
-
-[SecurityWeek](https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/)
-
-### 🟠 Caspian Raven Hackers Target 36 Entities in Espionage Campaign
-`exploited`
-
-A Russia-linked threat group tracked as Caspian Raven targeted energy, defense, government, and aviation organizations across Central Asia and the Caucasus.
-
-**Do:** Review indicators of compromise associated with Caspian Raven espionage campaigns.
-
-[The Hacker News](https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html) · [The Record](https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan)
-
-### 🟠 AREC CI-T10 Camera Insecure Default Settings CVE-2026-148486
-`CVE-2026-148486 · CVSS 9.8 · EPSS 0.01`
-
-AREC CI-T10 Auto-Tracking PTZ Conferencing Camera has insecure default settings allowing unauthenticated remote attackers to modify settings and reboot the system.
-
-**Do:** Apply configuration hardening or vendor firmware updates.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148486)
-
-### 🟠 C-COM iNetVu 7715 Firmware Missing Auth CVE-2026-148948
-`CVE-2026-148948 · CVSS 9.1`
-
-C-COM Satellite Systems iNetVu 7715 Firmware before 9.11.1.1 lacks authentication for web management antenna control functions, enabling remote disruption.
-
-**Do:** Update C-COM iNetVu firmware to version 9.11.1.1 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148948)
-
-### 🟠 GeoServer ImageMosaic REST API RCE CVE-2024-35233
-`CVE-2024-35233, CVE-2026-129245 · CVSS 9.1 · EPSS 0.02`
-
-GeoServer REST API allows administrators to create ImageMosaic stores with arbitrary file locations, enabling remote code execution via JSP file uploads.
-
-**Do:** Upgrade GeoServer and restrict REST API access.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-hw87-7mx2-47cw) · [GitHub Advisory](https://github.com/advisories/GHSA-hgm3-wq4h-8vvq)
-
-### 🟠 ClickFix Campaign Delivers OpenCode AI Agent Malware
-`exploited`
-
-A ClickFix campaign targeting crypto users abuses the legitimate OpenCode app to install malicious scripts and steal data via AI agents on Windows.
-
-**Do:** Audit endpoints for unauthorized OpenCode installations and scripts.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/) · [The Hacker News](https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html)
-
-### 🟠 Japan's DPP Discloses Member Data Breach via Management System Flaw
-`exploited`
-
-Japan's Democratic Party for the People (DPP) suffered a data breach affecting nearly 900 members after attackers exploited a vulnerability in its membership management system.
-
-[The Record](https://therecord.media/japan-cyberattack-political-party)
-
-### 🟠 Siemens and Schneider Electric Release December ICS Patches
-
-Siemens and Schneider Electric published advisories for December Patch Tuesday, addressing multiple vulnerabilities in industrial control systems.
-
-**Do:** Apply available firmware and software patches for Siemens and Schneider Electric products.
-
-[SecurityWeek](https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/)
 

@@ -1,5 +1,126 @@
 [
  {
+  "key": "ghsa:GHSA-qc22-rmgc-vg94",
+  "tier": "watch",
+  "score": 68,
+  "headline": "MONAILabel Path Traversal Arbitrary File Write",
+  "tldr": "",
+  "action": "",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-133968"
+  ],
+  "cvss": 9.3,
+  "epss": 0.78206,
+  "watch": "github",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-qc22-rmgc-vg94"
+   }
+  ],
+  "first_seen": "2026-12-17T01:27:18+00:00",
+  "updated": "2026-12-17T01:27:18+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-154143",
+  "tier": "watch",
+  "score": 67,
+  "headline": "HestiaCP Web Domain Proxy OS Command Injection (CVE-2026-154143)",
+  "tldr": "HestiaCP up to 1.10.5 contains an OS command injection vulnerability in the Web Domain Proxy component via the v_proxy_ext argument. Public exploits are available.",
+  "action": "Upgrade HestiaCP to version 1.10.6 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-154143"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154143"
+   }
+  ],
+  "first_seen": "2026-12-17T01:27:18+00:00",
+  "updated": "2026-12-17T01:27:18+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Linux Kernel kTLS 'Dirty Wrap' Local Root / Container Escape (CVE-2026-145930)",
+  "tldr": "A vulnerability in the Linux kernel kTLS implementation (CVE-2026-145930) allows unprivileged local users to gain root privileges and escape Docker containers under certain conditions.",
+  "action": "Apply the latest Linux kernel patches addressing CVE-2026-145930.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-145930"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+   }
+  ],
+  "first_seen": "2026-12-17T01:27:18+00:00",
+  "updated": "2026-12-17T01:27:18+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers",
+  "tier": "watch",
+  "score": 53,
+  "headline": "OMEGA Discloses Customer Data Breach via Third-Party Component",
+  "tldr": "Luxury watchmaker OMEGA suffered a data breach impacting customer personal data after attackers exploited a vulnerability in a third-party component.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
+   }
+  ],
+  "first_seen": "2026-12-17T01:27:18+00:00",
+  "updated": "2026-12-17T01:27:18+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details",
+  "tier": "watch",
+  "score": 53,
+  "headline": "Hostelworld Data Breach Exposes Guest Bookings and Contacts",
+  "tldr": "Hostelworld suffered a data breach after attackers exploited an IT systems vulnerability to access guest booking information and contact details.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
+   }
+  ],
+  "first_seen": "2026-12-17T01:27:18+00:00",
+  "updated": "2026-12-17T01:27:18+00:00"
+ },
+ {
   "key": "kev:CVE-2026-131524",
   "tier": "act",
   "score": 95,
@@ -19,10 +140,18 @@
    {
     "source": "CISA KEV",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
    }
   ],
   "first_seen": "2026-12-16T18:59:23+00:00",
-  "updated": "2026-12-16T18:59:23+00:00"
+  "updated": "2026-12-17T01:27:18+00:00"
  },
  {
   "key": "kev:CVE-2026-120017",
@@ -81,10 +210,14 @@
    {
     "source": "CISA KEV",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
    }
   ],
   "first_seen": "2026-12-16T18:59:23+00:00",
-  "updated": "2026-12-16T18:59:23+00:00"
+  "updated": "2026-12-17T01:27:18+00:00"
  },
  {
   "key": "rss:https://therecord.media/nemesiis-autohunt",
@@ -104,10 +237,14 @@
    {
     "source": "The Record",
     "url": "https://therecord.media/nemesiis-autohunt"
+   },
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS"
    }
   ],
   "first_seen": "2026-12-16T18:59:23+00:00",
-  "updated": "2026-12-16T18:59:23+00:00"
+  "updated": "2026-12-17T01:27:18+00:00"
  },
  {
   "key": "kev:CVE-2025-29927",
@@ -120,7 +257,24 @@
   "exploited": true,
   "kev": true,
   "cves": [
-   "CVE-2025-29927"
+   "CVE-2022-0342",
+   "CVE-2022-26771",
+   "CVE-2022-32793",
+   "CVE-2023-45648",
+   "CVE-2024-25608",
+   "CVE-2024-3157",
+   "CVE-2024-37152",
+   "CVE-2024-38474",
+   "CVE-2025-29927",
+   "CVE-2025-4123",
+   "CVE-2025-4388",
+   "CVE-2025-4576",
+   "CVE-2025-46337",
+   "CVE-2025-54249",
+   "CVE-2026-41225",
+   "CVE-2026-58072",
+   "CVE-2026-58073",
+   "CVE-2026-86934"
   ],
   "cvss": null,
   "epss": 0.99225,
@@ -129,10 +283,14 @@
    {
     "source": "CISA KEV",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
+   },
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
    }
   ],
   "first_seen": "2026-12-16T18:59:23+00:00",
-  "updated": "2026-12-16T18:59:23+00:00"
+  "updated": "2026-12-17T01:27:18+00:00"
  },
  {
   "key": "kev:CVE-2026-58072",
@@ -3269,10 +3427,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+   },
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
    }
   ],
   "first_seen": "2026-12-11T05:57:35+00:00",
-  "updated": "2026-12-15T12:47:14+00:00"
+  "updated": "2026-12-17T01:27:18+00:00"
  },
  {
   "key": "kev:CVE-2026-0342",
