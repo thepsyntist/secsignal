@@ -1,5 +1,453 @@
 [
  {
+  "key": "rss:https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+  "tier": "watch",
+  "score": 69,
+  "headline": "PHP Apache Module Critical Remote Code Execution Flaws",
+  "tldr": "PHP patched 15 security flaws, including two critical RCE vulnerabilities in its Apache module dating back to 2003 and 2005.",
+  "action": "Upgrade PHP to the latest supported patched versions.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
+   }
+  ],
+  "first_seen": "2026-12-17T16:40:33+00:00",
+  "updated": "2026-12-17T16:40:33+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-154890",
+  "tier": "watch",
+  "score": 64,
+  "headline": "OpenShift Data Foundation OLMv0 Role Aggregation Privilege Escalation",
+  "tldr": "A privilege escalation flaw in Operator Lifecycle Manager v0 role aggregation allows namespace-scoped users to access sensitive storage secrets or compromise volume snapshots.",
+  "action": "Upgrade OpenShift Data Foundation and apply vendor-supplied patches for OLMv0 role aggregation.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-154890"
+  ],
+  "cvss": 9.9,
+  "epss": 0.00584,
+  "watch": "kubernetes",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154890"
+   }
+  ],
+  "first_seen": "2026-12-17T16:40:33+00:00",
+  "updated": "2026-12-17T16:40:33+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-154860",
+  "tier": "watch",
+  "score": 64,
+  "headline": "BiJetSoft BIOS Report Hard-Coded Cryptographic Key",
+  "tldr": "BiJetSoft BIOS Report 6.1 and 7.0 contain a hard-coded cryptographic key in the Authentication Remember-Me Cookie Handler, with public exploits available.",
+  "action": "Apply patches from the vendor or restrict access to vulnerable systems.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": false,
+  "cves": [
+   "CVE-2026-154860"
+  ],
+  "cvss": 10.0,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154860"
+   }
+  ],
+  "first_seen": "2026-12-17T16:40:33+00:00",
+  "updated": "2026-12-17T16:40:33+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices",
+  "tier": "watch",
+  "score": 61,
+  "headline": "GhostBroker Android Malware Uses Multiple Exploits to Root Devices",
+  "tldr": "A new Android malware named GhostBroker utilizes over 100 exploits to root compromised devices.",
+  "action": "Avoid downloading unverified investment applications and keep mobile devices updated.",
+  "category": "malware",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"
+   }
+  ],
+  "first_seen": "2026-12-17T16:40:33+00:00",
+  "updated": "2026-12-17T16:40:33+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/italy-fashion-ransomware-cyberattacks",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Italian Luxury Fashion Houses Investigate Ransomware Incidents",
+  "tldr": "Brunello Cucinelli and Loro Piana are investigating suspected ransomware attacks following extortion claims affecting multiple luxury brands.",
+  "action": "Monitor internal systems for unauthorized access and review offline backup integrity.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks"
+   }
+  ],
+  "first_seen": "2026-12-17T16:40:33+00:00",
+  "updated": "2026-12-17T16:40:33+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-147386",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Wasmtime Cranelift Jump Offset Calculation Memory Corruption",
+  "tldr": "An integer overflow flaw in Wasmtime's Cranelift code generator near memory boundaries can lead to memory corruption and potential RCE or DoS.",
+  "action": "Update Wasmtime to a version containing the Cranelift fix.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-147386"
+  ],
+  "cvss": 9.8,
+  "epss": 0.00801,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147386"
+   }
+  ],
+  "first_seen": "2026-12-17T16:40:33+00:00",
+  "updated": "2026-12-17T16:40:33+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-152219",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Cost Management Metrics Operator Credential and Metrics Disclosure",
+  "tldr": "A path concatenation flaw in Cost Management Metrics Operator allows users modifying CostManagementMetricsConfig to redirect uploads containing credentials or cluster usage data.",
+  "action": "Upgrade Cost Management Metrics Operator to the fixed version.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-152219"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152219"
+   }
+  ],
+  "first_seen": "2026-12-17T16:40:33+00:00",
+  "updated": "2026-12-17T16:40:33+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-154142",
+  "tier": "watch",
+  "score": 59,
+  "headline": "HAVELSAN Liman MYS Authorization Bypass Flaw",
+  "tldr": "An incorrect authorization vulnerability in HAVELSAN Liman MYS versions 2.3.5-1136 up to 2.3.7 allows unconstrained access to restricted functionalities.",
+  "action": "Upgrade Liman MYS to version 2.3.7 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-154142"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154142"
+   }
+  ],
+  "first_seen": "2026-12-17T16:40:33+00:00",
+  "updated": "2026-12-17T16:40:33+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-154719",
+  "tier": "watch",
+  "score": 59,
+  "headline": "@remix-run/data-table SQL Injection Vulnerability",
+  "tldr": "A SQL injection flaw in @remix-run/data-table before 1.1.0 via the sql tagged-template helper allows unauthenticated attackers to read, modify, or delete database data.",
+  "action": "Upgrade @remix-run/data-table to version 1.1.0 or higher.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-154719"
+  ],
+  "cvss": 9.8,
+  "epss": 0.00825,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154719"
+   }
+  ],
+  "first_seen": "2026-12-17T16:40:33+00:00",
+  "updated": "2026-12-17T16:40:33+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-154729",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Nette php-generator Code Injection Vulnerability",
+  "tldr": "A code injection flaw in Nette php-generator before 4.2.5 allows attackers to execute arbitrary PHP code via unvalidated array keys used as named arguments.",
+  "action": "Upgrade Nette php-generator to version 4.2.5 or higher.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-154729"
+  ],
+  "cvss": 9.8,
+  "epss": 0.00954,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154729"
+   }
+  ],
+  "first_seen": "2026-12-17T16:40:33+00:00",
+  "updated": "2026-12-17T16:40:33+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-154738",
+  "tier": "watch",
+  "score": 59,
+  "headline": "HeadlessX Missing Authentication in API Proxy Route",
+  "tldr": "A missing authentication vulnerability in HeadlessX before 2.2.0 allows unauthenticated attackers to invoke internal API routes via the dashboard proxy.",
+  "action": "Upgrade HeadlessX to version 2.2.0 or higher.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-154738"
+  ],
+  "cvss": 9.8,
+  "epss": 0.00804,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154738"
+   }
+  ],
+  "first_seen": "2026-12-17T16:40:33+00:00",
+  "updated": "2026-12-17T16:40:33+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-154822",
+  "tier": "watch",
+  "score": 59,
+  "headline": "MintHCM Weak Password Recovery Account Takeover",
+  "tldr": "A weak password recovery flaw in MintHCM before 4.3.6 allows unauthenticated attackers to reset administrator passwords using unrelated tokens.",
+  "action": "Upgrade MintHCM to version 4.3.6 or higher.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-154822"
+  ],
+  "cvss": 9.8,
+  "epss": 0.00678,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154822"
+   }
+  ],
+  "first_seen": "2026-12-17T16:40:33+00:00",
+  "updated": "2026-12-17T16:40:33+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-154827",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Monoscope Unauthenticated SQL Injection Flaw",
+  "tldr": "An SQL injection vulnerability in Monoscope before 0.6.32 via the GET /chart_data_shot endpoint allows unauthenticated attackers to read multi-tenant data.",
+  "action": "Upgrade Monoscope to version 0.6.32 or higher.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-154827"
+  ],
+  "cvss": 9.8,
+  "epss": 0.00756,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154827"
+   }
+  ],
+  "first_seen": "2026-12-17T16:40:33+00:00",
+  "updated": "2026-12-17T16:40:33+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-154998",
+  "tier": "watch",
+  "score": 59,
+  "headline": "AWS Load Balancer Operator Namespace TargetGroupBinding Flaw",
+  "tldr": "An authorization flaw in AWS Load Balancer Operator via OLMv0 role aggregation allows namespace users to bind arbitrary AWS target groups to operator-managed resources.",
+  "action": "Review and update AWS Load Balancer Operator permissions and OpenShift OLM configurations.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-154998"
+  ],
+  "cvss": 9.1,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154998"
+   }
+  ],
+  "first_seen": "2026-12-17T16:40:33+00:00",
+  "updated": "2026-12-17T16:40:33+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-155018",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Edrys Default Secret Authentication Bypass Flaw",
+  "tldr": "Edrys through commit 9aae4c8 contains an authentication bypass via a default secret fallback, allowing attackers to forge tokens and impersonate teachers.",
+  "action": "Update Edrys and ensure custom non-default secrets are configured.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-155018"
+  ],
+  "cvss": 9.3,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155018"
+   }
+  ],
+  "first_seen": "2026-12-17T16:40:33+00:00",
+  "updated": "2026-12-17T16:40:33+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-127225",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Govee Home Android App Embedded Cloud API Signing Secret",
+  "tldr": "The Govee Home Android app through 7.6.21 embeds the secret used to sign cloud API session tokens, allowing unauthenticated account takeovers and data enumeration.",
+  "action": "Upgrade Govee Home Android application to the latest version.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-127225"
+  ],
+  "cvss": 9.3,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127225"
+   }
+  ],
+  "first_seen": "2026-12-17T16:40:33+00:00",
+  "updated": "2026-12-17T16:40:33+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-127226",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Govee Home Cloud API Password-Reset Brute-Force Flaw",
+  "tldr": "The Govee Home cloud API lacked rate limiting on password-reset 4-digit codes, allowing unauthenticated code-guessing attacks until fixed on November 16, 2026.",
+  "action": "Ensure all client applications enforce strict rate limiting on authentication and reset endpoints.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-127226"
+  ],
+  "cvss": 9.3,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127226"
+   }
+  ],
+  "first_seen": "2026-12-17T16:40:33+00:00",
+  "updated": "2026-12-17T16:40:33+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-155113",
+  "tier": "watch",
+  "score": 59,
+  "headline": "AnthonyGress lab-dash Hard-Coded JWT Secret RCE",
+  "tldr": "AnthonyGress lab-dash before 2.0.0 uses a hard-coded JWT signing secret when unconfigured, enabling admin token forgery and remote code execution via Docker.",
+  "action": "Upgrade lab-dash to version 2.0.0+ and ensure the SECRET environment variable is set.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-155113"
+  ],
+  "cvss": 9.4,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155113"
+   }
+  ],
+  "first_seen": "2026-12-17T16:40:33+00:00",
+  "updated": "2026-12-17T16:40:33+00:00"
+ },
+ {
   "key": "rss:https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
   "tier": "act",
   "score": 82,
@@ -198,10 +646,14 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/"
    }
   ],
   "first_seen": "2026-12-16T18:59:23+00:00",
-  "updated": "2026-12-17T01:27:18+00:00"
+  "updated": "2026-12-17T16:40:33+00:00"
  },
  {
   "key": "kev:CVE-2026-120017",
@@ -231,10 +683,14 @@
    {
     "source": "CISA KEV",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
    }
   ],
   "first_seen": "2026-12-16T18:59:23+00:00",
-  "updated": "2026-12-16T18:59:23+00:00"
+  "updated": "2026-12-17T16:40:33+00:00"
  },
  {
   "key": "kev:CVE-2026-142383",
@@ -295,10 +751,14 @@
    {
     "source": "The Record",
     "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
    }
   ],
   "first_seen": "2026-12-16T18:59:23+00:00",
-  "updated": "2026-12-17T01:27:18+00:00"
+  "updated": "2026-12-17T16:40:33+00:00"
  },
  {
   "key": "kev:CVE-2025-29927",
@@ -920,10 +1380,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
+   },
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/germany-android-malware-infection"
    }
   ],
   "first_seen": "2026-12-16T18:59:23+00:00",
-  "updated": "2026-12-16T18:59:23+00:00"
+  "updated": "2026-12-17T16:40:33+00:00"
  },
  {
   "key": "kev:CVE-2026-123903",
@@ -3485,10 +3949,22 @@
    {
     "source": "CISA KEV",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
    }
   ],
   "first_seen": "2026-12-11T05:57:35+00:00",
-  "updated": "2026-12-17T01:27:18+00:00"
+  "updated": "2026-12-17T16:40:33+00:00"
  },
  {
   "key": "kev:CVE-2026-0342",
@@ -16652,108 +17128,6 @@
   "updated": "2026-11-17T22:28:19+00:00"
  },
  {
-  "key": "rss:https://thehackernews.com/2026/11/connectwise-warns-screenconnect-attacks.html",
-  "tier": "act",
-  "score": 92,
-  "headline": "MSP ScreenConnect Servers Targeted in Exploitation Campaign",
-  "tldr": "More than 40 ScreenConnect servers received over 688,000 requests exploiting CVE-2026-84869 to execute guest-pushed files.",
-  "action": "Audit ScreenConnect servers for unauthorized guest-pushed files and apply vendor updates.",
-  "category": "exploitation",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2026-84869"
-  ],
-  "cvss": null,
-  "epss": 0.01173,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/connectwise-warns-screenconnect-attacks.html"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/msp-screenconnect-servers-targeted-in-month-long-campaign/"
-   }
-  ],
-  "first_seen": "2026-11-17T13:35:47+00:00",
-  "updated": "2026-11-17T13:35:47+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/n-able-patches-17-n-central-flaws-as.html",
-  "tier": "act",
-  "score": 82,
-  "headline": "N-able Patches 17 N-central Flaws Including Zero-Days",
-  "tldr": "N-able released N-central 2026.4 Hotfix 3 to patch 17 critical security flaws, including zero-days exploited in the wild to deploy crypto miners.",
-  "action": "Upgrade N-central to 2026.4 Hotfix 3 immediately.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/n-able-patches-17-n-central-flaws-as.html"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/n-able-kills-legacy-apis-patches-17-n-central-zero-days/"
-   }
-  ],
-  "first_seen": "2026-11-17T13:35:47+00:00",
-  "updated": "2026-11-17T13:35:47+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/new-gitdoor-and-graphdoor-backdoors.html",
-  "tier": "act",
-  "score": 74,
-  "headline": "Operation ShadowCloud Deploys GitDoor and GraphDoor Backdoors",
-  "tldr": "Active cyber intrusion campaign targets government sectors in Asia and Africa using Microsoft SharePoint and GitHub for C2.",
-  "action": "Monitor GitHub and SharePoint access logs for abnormal API usage and unauthorized C2 channels.",
-  "category": "malware",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "github",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/new-gitdoor-and-graphdoor-backdoors.html"
-   }
-  ],
-  "first_seen": "2026-11-17T13:35:47+00:00",
-  "updated": "2026-11-17T13:35:47+00:00"
- },
- {
-  "key": "rss:https://www.securityweek.com/access-dental-management-data-breach-impacts-over-340000",
-  "tier": "watch",
-  "score": 61,
-  "headline": "Access Dental Management Discloses Data Breach Impacting 340,000",
-  "tldr": "Hackers breached Access Dental's network and stole personal, health, and insurance information affecting over 340,000 individuals.",
-  "action": "Monitor affected systems and provide notifications as required by regulatory frameworks.",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/access-dental-management-data-breach-impacts-over-340000/"
-   }
-  ],
-  "first_seen": "2026-11-17T13:35:47+00:00",
-  "updated": "2026-11-17T13:35:47+00:00"
- },
- {
   "key": "rss:https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-infects-major-brands-sites-with-malware",
   "tier": "act",
   "score": 74,
@@ -16795,37 +17169,6 @@
   ],
   "first_seen": "2026-11-17T02:58:29+00:00",
   "updated": "2026-11-17T22:28:19+00:00"
- },
- {
-  "key": "rss:https://therecord.media/uber-says-150000-impacted-third-party-breach",
-  "tier": "watch",
-  "score": 58,
-  "headline": "Uber Third-Party Breach Exposes Data of 150,000 People",
-  "tldr": "Hackers compromised a third-party service provider using stolen internal credentials, accessing Uber data including names, addresses, and driver's license numbers for nearly 150,000 individuals.",
-  "action": "",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/uber-data-breach-impacts-150000-people/"
-   },
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/uber-says-150000-impacted-third-party-breach"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people/"
-   }
-  ],
-  "first_seen": "2026-11-17T02:58:29+00:00",
-  "updated": "2026-11-17T13:35:47+00:00"
  },
  {
   "key": "rss:https://www.bleepingcomputer.com/news/security/fandango-says-hackers-stole-payment-card-details-from-checkout-pages",
