@@ -4,6 +4,24 @@
 
 ## 2026-12-17
 
+### 🔴 US Department of Justice Emergency System Breached
+`exploited`
+
+Hackers breached the US Department of Justice emergency communications system, exfiltrating employee phone numbers and text communications. The attack exploited the NemesIIS vulnerability using AI-assisted tools.
+
+**Do:** Investigate systems for NemesIIS exposure and monitor for AI-assisted attacks.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/) · [The Hacker News](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html)
+
+### 🟠 Drupal Core JSON:API Restricted Data Exposure Exploited
+`exploited`
+
+A critical vulnerability in Drupal's core JSON:API module is actively exploited in the wild to expose restricted site data. Fixed versions are available for supported branches and Drupal 10.
+
+**Do:** Upgrade Drupal to the latest patched versions across all supported branches.
+
+[The Hacker News](https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html)
+
 ### 🟠 MONAILabel Path Traversal Arbitrary File Write
 `CVE-2026-133968 · CVSS 9.3 · EPSS 0.78 · CISA KEV`
 
@@ -79,7 +97,7 @@ A path traversal flaw in the Fortinet FortiWeb GUI allows unauthenticated remote
 
 **Do:** Update FortiWeb immediately, restrict GUI access, and audit administrator accounts.
 
-[SecurityWeek](https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-142383) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/)
+[SecurityWeek](https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-142383) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/) · [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html)
 
 ### 🔴 Schneider Electric PowerLogic and CODESYS Control Critical Flaws Added to KEV
 `CVE-2026-111497, CVE-2026-127148, CVE-2026-132613 · EPSS 1.00 · CISA KEV`
