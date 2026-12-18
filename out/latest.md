@@ -2,6 +2,62 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-18
+
+### 🟠 Microsoft Dataverse SQL Injection Privilege Escalation
+`CVE-2026-122186 · CVSS 9.3`
+
+An SQL injection vulnerability in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network.
+
+**Do:** Apply the latest security updates from Microsoft for Dataverse.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122186)
+
+### 🟠 Microsoft Purview Authentication Bypass Privilege Escalation
+`CVE-2026-125148 · CVSS 9.8`
+
+An authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.
+
+**Do:** Apply the latest security updates from Microsoft for Purview.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125148)
+
+### 🟠 DrayTek Vigor2960 Heap-Based Buffer Overflow
+`CVE-2026-155178 · CVSS 9.9`
+
+A heap-based buffer overflow in DrayTek Vigor2960 version 1.5.1.6 allows remote attackers to execute arbitrary code via the app_guest_export function. Public exploits are available.
+
+**Do:** Upgrade DrayTek Vigor2960 to version 1.5.1.7 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155178)
+
+### 🟠 DrayTek Vigor2960 Command Injection Flaw
+`CVE-2026-155181 · CVSS 9.9`
+
+A command injection vulnerability in DrayTek Vigor2960 version 1.5.1.6 allows remote code execution via the doAPMUpload function. Public exploits are available.
+
+**Do:** Upgrade DrayTek Vigor2960 to version 1.5.1.7 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155181)
+
+### 🟠 DrayTek Vigor2960 OS Command Injection in cvmupload
+`CVE-2026-155182 · CVSS 9.9`
+
+An OS command injection vulnerability in DrayTek Vigor2960 version 1.5.1.6 allows remote attackers to execute code via the cvmupload component. Public exploits are available.
+
+**Do:** Upgrade DrayTek Vigor2960 to version 1.5.1.7 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155182)
+
+### 🟠 DrayTek Vigor2960 Remote Command Injection
+`CVE-2026-155183 · CVSS 9.1`
+
+A command injection vulnerability in DrayTek Vigor2960 up to version 1.5.1.6 allows remote code execution via manipulation of the mac_addr argument. Public exploits are available.
+
+**Do:** Upgrade DrayTek Vigor2960 to version 1.5.1.7 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155183)
+
 ## 2026-12-17
 
 ### 🔴 CISA KEV: PingAM, Barracuda ESG, and Drupal Core Exploited
