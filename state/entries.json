@@ -1,5 +1,305 @@
 [
  {
+  "key": "kev:CVE-2026-152070",
+  "tier": "act",
+  "score": 71,
+  "headline": "CVE-2026-152070: Acronis Backup Improper Authorization Vulnerability",
+  "tldr": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see U",
+  "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "category": "",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-152070"
+  ],
+  "cvss": null,
+  "epss": 0.0014,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
+   }
+  ],
+  "first_seen": "2026-12-18T20:38:36+00:00",
+  "updated": "2026-12-18T20:38:36+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-152079",
+  "tier": "act",
+  "score": 71,
+  "headline": "CVE-2026-152079: Acronis Backup OS Command Injection Vulnerability",
+  "tldr": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes).",
+  "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "category": "",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-152079"
+  ],
+  "cvss": null,
+  "epss": 0.00818,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
+   }
+  ],
+  "first_seen": "2026-12-18T20:38:36+00:00",
+  "updated": "2026-12-18T20:38:36+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-146888",
+  "tier": "act",
+  "score": 71,
+  "headline": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+  "tldr": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
+  "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "category": "",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-146888"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+   },
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
+   }
+  ],
+  "first_seen": "2026-12-18T20:38:36+00:00",
+  "updated": "2026-12-18T20:38:36+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-146879",
+  "tier": "act",
+  "score": 71,
+  "headline": "CVE-2026-146879: Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+  "tldr": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of c",
+  "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "category": "",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-146879"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
+   }
+  ],
+  "first_seen": "2026-12-18T20:38:36+00:00",
+  "updated": "2026-12-18T20:38:36+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-146868",
+  "tier": "act",
+  "score": 71,
+  "headline": "CVE-2026-146868: Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+  "tldr": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context ",
+  "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "category": "",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-146868"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
+   }
+  ],
+  "first_seen": "2026-12-18T20:38:36+00:00",
+  "updated": "2026-12-18T20:38:36+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-146859",
+  "tier": "act",
+  "score": 71,
+  "headline": "CVE-2026-146859: Mitel MiCollab OS Command Injection Vulnerability",
+  "tldr": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the c",
+  "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "category": "",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-146859"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
+   }
+  ],
+  "first_seen": "2026-12-18T20:38:36+00:00",
+  "updated": "2026-12-18T20:38:36+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-146857",
+  "tier": "act",
+  "score": 71,
+  "headline": "CVE-2026-146857: Mitel MiCollab SQL Injection Vulnerability",
+  "tldr": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentialit",
+  "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "category": "",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-146857"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
+   }
+  ],
+  "first_seen": "2026-12-18T20:38:36+00:00",
+  "updated": "2026-12-18T20:38:36+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-155117",
+  "tier": "act",
+  "score": 71,
+  "headline": "CVE-2026-155117: Mitel MiCollab Untrusted Search Path Vulnerability",
+  "tldr": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26",
+  "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "category": "",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-155117"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
+   }
+  ],
+  "first_seen": "2026-12-18T20:38:36+00:00",
+  "updated": "2026-12-18T20:38:36+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-155111",
+  "tier": "act",
+  "score": 71,
+  "headline": "CVE-2026-155111: Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+  "tldr": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting i",
+  "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "category": "",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-155111"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
+   }
+  ],
+  "first_seen": "2026-12-18T20:38:36+00:00",
+  "updated": "2026-12-18T20:38:36+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-155112",
+  "tier": "act",
+  "score": 71,
+  "headline": "CVE-2026-155112: Mitel MiCollab OS Command Injection Vulnerability",
+  "tldr": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and av",
+  "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+  "category": "",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-155112"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
+   }
+  ],
+  "first_seen": "2026-12-18T20:38:36+00:00",
+  "updated": "2026-12-18T20:38:36+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales",
+  "tier": "watch",
+  "score": 48,
+  "headline": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+  "tldr": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+  "action": "",
+  "category": "",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+   }
+  ],
+  "first_seen": "2026-12-18T20:38:36+00:00",
+  "updated": "2026-12-18T20:38:36+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+  "tier": "watch",
+  "score": 48,
+  "headline": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+  "tldr": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
+  "action": "",
+  "category": "",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+   }
+  ],
+  "first_seen": "2026-12-18T20:38:36+00:00",
+  "updated": "2026-12-18T20:38:36+00:00"
+ },
+ {
   "key": "rss:https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
   "tier": "act",
   "score": 72,
@@ -708,7 +1008,7 @@
    }
   ],
   "first_seen": "2026-12-17T22:13:42+00:00",
-  "updated": "2026-12-18T16:21:27+00:00"
+  "updated": "2026-12-18T20:38:36+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
@@ -2783,10 +3083,14 @@
    {
     "source": "CISA Advisories",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11"
+   },
+   {
+    "source": "Project Zero",
+    "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html"
    }
   ],
   "first_seen": "2026-12-16T07:01:26+00:00",
-  "updated": "2026-12-16T07:01:26+00:00"
+  "updated": "2026-12-18T20:38:36+00:00"
  },
  {
   "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
@@ -16360,33 +16664,6 @@
   "updated": "2026-11-19T10:28:56+00:00"
  },
  {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials",
-  "tier": "watch",
-  "score": 61,
-  "headline": "Microsoft Agent Framework Releases Poisoned With Credential Stealer",
-  "tldr": "Versions 1.26.1 and 1.26.2 of agent-framework on PyPI steal Azure, Azure DevOps, and GitHub Actions credentials when Python starts. The post Microsoft Agent Framework Releases Poisoned With Credential Stealer appeared first on SecurityWeek .",
-  "action": "",
-  "category": "",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/microsoft-agent-framework-releases-poisoned-with-credential-stealer/"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/"
-   }
-  ],
-  "first_seen": "2026-11-18T17:20:06+00:00",
-  "updated": "2026-11-18T17:20:06+00:00"
- },
- {
   "key": "rss:https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks",
   "tier": "act",
   "score": 53,
@@ -16424,202 +16701,6 @@
   "updated": "2026-11-20T21:52:09+00:00"
  },
  {
-  "key": "nvd:CVE-2026-130675",
-  "tier": "watch",
-  "score": 51,
-  "headline": "CVE-2026-130675: Craft CMS from 5.0.0 before 5.11.4 contains a remote code execution vulnerability in ImageTransforms::n",
-  "tldr": "Craft CMS from 5.0.0 before 5.11.4 contains a remote code execution vulnerability in ImageTransforms::normalizeTransform() that allows attackers to instantiate arbitrary classes by supplying class:null with a __class key. Attackers can reach the method through Craft Commerce's payments/pay redirect template calling customer.photo.getUrl() with a crafted transform to instantiate classes like yii\\rb",
-  "action": "",
-  "category": "",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-130675"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130675"
-   }
-  ],
-  "first_seen": "2026-11-18T17:20:06+00:00",
-  "updated": "2026-11-18T17:20:06+00:00"
- },
- {
-  "key": "nvd:CVE-2018-25443",
-  "tier": "watch",
-  "score": 51,
-  "headline": "CVE-2018-25443: Baidu UEditor 1.4.0 through 1.4.3.3 contains an unrestricted file upload vulnerability in the catchimage",
-  "tldr": "Baidu UEditor 1.4.0 through 1.4.3.3 contains an unrestricted file upload vulnerability in the catchimage action of /ueditor/net/controller.ashx that only validates the Content-Type header. Unauthenticated attackers can supply a source[] URL like x.jpg?.aspx to retain a malicious extension and write an executable .aspx file for remote code execution.",
-  "action": "",
-  "category": "",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2018-25443"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-25443"
-   }
-  ],
-  "first_seen": "2026-11-18T17:20:06+00:00",
-  "updated": "2026-11-18T17:20:06+00:00"
- },
- {
-  "key": "nvd:CVE-2021-48023",
-  "tier": "watch",
-  "score": 51,
-  "headline": "CVE-2021-48023: Weaver E-cology 9.0 contains an unrestricted file upload vulnerability in /page/exportImport/uploadOpera",
-  "tldr": "Weaver E-cology 9.0 contains an unrestricted file upload vulnerability in /page/exportImport/uploadOperation.jsp that allows unauthenticated attackers to upload arbitrary JSP files. Attackers can send a crafted multipart POST request with a JSP webshell written to /page/exportImport/fileTransfer/ to achieve remote code execution.",
-  "action": "",
-  "category": "",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2021-48023"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-48023"
-   }
-  ],
-  "first_seen": "2026-11-18T17:20:06+00:00",
-  "updated": "2026-11-18T17:20:06+00:00"
- },
- {
-  "key": "nvd:CVE-2023-54422",
-  "tier": "watch",
-  "score": 51,
-  "headline": "CVE-2023-54422: iDocView before 13.10.1_20231115 contains an unrestricted file upload vulnerability in the /html/2word e",
-  "tldr": "iDocView before 13.10.1_20231115 contains an unrestricted file upload vulnerability in the /html/2word endpoint that allows unauthenticated attackers to write arbitrary files by supplying a malicious url parameter. Attackers can send a crafted GET request with the url parameter to download linked resources with an unsanitized path and unblocked .jsp extension, achieving remote code execution.",
-  "action": "",
-  "category": "",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2023-54422"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54422"
-   }
-  ],
-  "first_seen": "2026-11-18T17:20:06+00:00",
-  "updated": "2026-11-18T17:20:06+00:00"
- },
- {
-  "key": "nvd:CVE-2026-126755",
-  "tier": "watch",
-  "score": 51,
-  "headline": "CVE-2026-126755: ArangoDB before 3.12.11 contains an authentication bypass vulnerability caused by a parser differential",
-  "tldr": "ArangoDB before 3.12.11 contains an authentication bypass vulnerability caused by a parser differential between the raw path authentication gate and the URL-decoded dispatch logic. Attackers can send requests with a %5f-encoded leading underscore to endpoints like /_db/_system/%5fapi/simple/first-example to reach /_api/* actions as superuser without authentication.",
-  "action": "",
-  "category": "",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-126755"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126755"
-   }
-  ],
-  "first_seen": "2026-11-18T17:20:06+00:00",
-  "updated": "2026-11-18T17:20:06+00:00"
- },
- {
-  "key": "ghsa:GHSA-5hrj-7fc3-cmx9",
-  "tier": "watch",
-  "score": 51,
-  "headline": "rubygems:mustache: Mustache for Ruby: RCE using built-in method access",
-  "tldr": "Affected packages: rubygems:mustache. > [!NOTE] > The vulnerability was fully disclosed to the maintainer in private prior to security advisories were enabled for the project.",
-  "action": "",
-  "category": "",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-130001"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "GitHub Advisory",
-    "url": "https://github.com/advisories/GHSA-5hrj-7fc3-cmx9"
-   }
-  ],
-  "first_seen": "2026-11-18T17:20:06+00:00",
-  "updated": "2026-11-18T17:20:06+00:00"
- },
- {
-  "key": "rss:https://www.securityweek.com/russian-apt-poses-as-employee-of-hacked-firm-to-breach-another-us-organization",
-  "tier": "watch",
-  "score": 48,
-  "headline": "Russian APT Poses as Employee of Hacked Firm to Breach Another US Organization",
-  "tldr": "Star Blizzard weaponized data and identities stolen in late 2025 to phish and compromise a US organization. The post Russian APT Poses as Employee of Hacked Firm to Breach Another US Organization appeared first on SecurityWeek .",
-  "action": "",
-  "category": "",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/russian-apt-poses-as-employee-of-hacked-firm-to-breach-another-us-organization/"
-   }
-  ],
-  "first_seen": "2026-11-18T17:20:06+00:00",
-  "updated": "2026-11-18T17:20:06+00:00"
- },
- {
-  "key": "rss:https://www.securityweek.com/java4shell-vulnerability-puts-many-enterprise-applications-at-risk-of-takeover",
-  "tier": "watch",
-  "score": 48,
-  "headline": "Java4Shell Vulnerability Puts Enterprise Applications at Risk of Takeover",
-  "tldr": "Calif demonstrated remote code execution in Jira, Jenkins and Keycloak, while VulnCheck says real-world RCE requires per-target work The post Java4Shell Vulnerability Puts Enterprise Applications at Risk of Takeover appeared first on SecurityWeek .",
-  "action": "",
-  "category": "",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/java4shell-vulnerability-puts-many-enterprise-applications-at-risk-of-takeover/"
-   }
-  ],
-  "first_seen": "2026-11-18T17:20:06+00:00",
-  "updated": "2026-11-18T17:20:06+00:00"
- },
- {
   "key": "rss:https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications",
   "tier": "act",
   "score": 72,
@@ -16645,79 +16726,5 @@
   ],
   "first_seen": "2026-11-18T07:40:55+00:00",
   "updated": "2026-11-19T10:28:56+00:00"
- },
- {
-  "key": "kev:CVE-2026-115731",
-  "tier": "act",
-  "score": 87,
-  "headline": "Perforce Puppet Enterprise Deserialization Flaw Added to KEV",
-  "tldr": "Perforce Puppet Enterprise contains a deserialization vulnerability (CVE-2026-115731) in report-processing code allowing remote code execution, added to CISA KEV due to active exploitation.",
-  "action": "Apply mitigations and updates provided by Perforce for Puppet Enterprise immediately.",
-  "category": "exploitation",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2026-115731"
-  ],
-  "cvss": null,
-  "epss": 0.00366,
-  "watch": "",
-  "links": [
-   {
-    "source": "CISA Advisories",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog"
-   },
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115731"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/hackers-exploiting-critical-puppet-rce.html"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/critical-perforce-puppet-rce-exploited-in-attacks/"
-   }
-  ],
-  "first_seen": "2026-11-17T22:28:19+00:00",
-  "updated": "2026-11-18T17:20:06+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/oracle-to-patch-11-java-flaws-today-as.html",
-  "tier": "act",
-  "score": 82,
-  "headline": "Critical Oracle Java Base64 Memory Corruption Vulnerability",
-  "tldr": "Oracle Java is affected by a critical memory-corruption vulnerability known as 'Java4Shell' (CVE-2026-114938) in the x86-64 HotSpot JVM Base64 decoder, allowing unauthenticated RCE.",
-  "action": "Identify affected Java installations and apply emergency patches from Oracle.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": false,
-  "cves": [
-   "CVE-2026-114938"
-  ],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "CISA Advisories",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/oracle-to-patch-11-java-flaws-today-as.html"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/cisa-urges-immediate-patching-of.html"
-   }
-  ],
-  "first_seen": "2026-11-17T22:28:19+00:00",
-  "updated": "2026-11-18T17:20:06+00:00"
  }
 ]
