@@ -1,5 +1,341 @@
 [
  {
+  "key": "rss:https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+  "tier": "act",
+  "score": 72,
+  "headline": "LiteLLM Proxy Flaws Enable Admin Takeover and API Key Theft",
+  "tldr": "Vulnerabilities in open-source AI gateway LiteLLM allow callers with any valid key to gain full administrative control and read stored AI provider and master keys.",
+  "action": "Review LiteLLM advisories and apply available patches immediately.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+   }
+  ],
+  "first_seen": "2026-12-18T16:21:27+00:00",
+  "updated": "2026-12-18T16:21:27+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Deloitte Data Breach Exposes Payroll Info of 390,000 Employees",
+  "tldr": "Accounting firm Deloitte revealed that attackers stole payroll data of nearly 390,000 employees during a September security breach.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+   }
+  ],
+  "first_seen": "2026-12-18T16:21:27+00:00",
+  "updated": "2026-12-18T16:21:27+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Polish Energy Giants Orlen and Tauron Report Cyberattacks",
+  "tldr": "Polish energy companies Orlen and Tauron reported disruptive cyberattacks and data breach investigations.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
+   }
+  ],
+  "first_seen": "2026-12-18T16:21:27+00:00",
+  "updated": "2026-12-18T16:21:27+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-154329",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Red Hat OpenShift Logging Operator Privilege Escalation (CVE-2026-154329)",
+  "tldr": "A privilege escalation vulnerability in the Red Hat OpenShift Logging Operator allows tenant users to bind the cluster-wide metadata-reader ClusterRole via custom resources. The issue is resolved in updated operator releases.",
+  "action": "Upgrade Red Hat OpenShift Logging Operator to the latest patched version.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-154329"
+  ],
+  "cvss": 9.9,
+  "epss": 0.00771,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154329"
+   }
+  ],
+  "first_seen": "2026-12-18T16:21:27+00:00",
+  "updated": "2026-12-18T16:21:27+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-155594",
+  "tier": "watch",
+  "score": 67,
+  "headline": "ZITADEL Management API Privilege Escalation (CVE-2026-155594)",
+  "tldr": "ZITADEL 4.2.0 before 4.20.8 fails to validate project-scoped roles in the Management API V1 project-creation endpoint, allowing organization creators to assign themselves IAM_OWNER or SYSTEM_OWNER roles.",
+  "action": "Upgrade ZITADEL to version 4.20.8 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-155594"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155594"
+   }
+  ],
+  "first_seen": "2026-12-18T16:21:27+00:00",
+  "updated": "2026-12-18T16:21:27+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-155597",
+  "tier": "watch",
+  "score": 67,
+  "headline": "ZITADEL User Impersonation Privilege Escalation (CVE-2026-155597)",
+  "tldr": "ZITADEL versions 4.15.2 before 4.20.8 contain a privilege escalation flaw allowing organization administrators to impersonate users across organizations by specifying arbitrary user IDs.",
+  "action": "Upgrade ZITADEL to version 4.20.8 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-155597"
+  ],
+  "cvss": 9.6,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155597"
+   }
+  ],
+  "first_seen": "2026-12-18T16:21:27+00:00",
+  "updated": "2026-12-18T16:21:27+00:00"
+ },
+ {
+  "key": "rss:https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Microsoft Security Scan Triggers Multi-Region Azure Storage Outage",
+  "tldr": "An internal Microsoft security scan exposed a dormant Host Agent bug, causing Azure Storage servers to go offline across multiple regions.",
+  "action": "",
+  "category": "outage",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/"
+   }
+  ],
+  "first_seen": "2026-12-18T16:21:27+00:00",
+  "updated": "2026-12-18T16:21:27+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Apache Traffic Server Patches 39 Vulnerabilities Including CVSS 10.0 Flaws",
+  "tldr": "The Apache Software Foundation fixed 39 security flaws in Apache Traffic Server caching proxy, including critical request-smuggling and access-bypass issues in versions 9.2.17 and 10.2.2.",
+  "action": "Upgrade Apache Traffic Server to version 9.2.17 or 10.2.2.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
+   }
+  ],
+  "first_seen": "2026-12-18T16:21:27+00:00",
+  "updated": "2026-12-18T16:21:27+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Wave of Cyber Incidents Hits Over 20 UK Brands via Shared Suppliers",
+  "tldr": "At least 22 brands in Britain reported data breaches over a 10-day period, impacting customer personal data via shared technology suppliers.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches"
+   }
+  ],
+  "first_seen": "2026-12-18T16:21:27+00:00",
+  "updated": "2026-12-18T16:21:27+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Iranian Hackers Use Fake Think-Tank Sites to Deliver Backdoors",
+  "tldr": "Suspected Iranian threat actors leveraged fake Atlantic Council and CBS News web pages to distribute macOS and Windows backdoors targeting experts.",
+  "action": "",
+  "category": "malware",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
+   }
+  ],
+  "first_seen": "2026-12-18T16:21:27+00:00",
+  "updated": "2026-12-18T16:21:27+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+  "tier": "watch",
+  "score": 60,
+  "headline": "UK ICO Reprimands HMRC Over Unpatched Oracle WebLogic Flaw",
+  "tldr": "",
+  "action": "",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2017-10271"
+  ],
+  "cvss": null,
+  "epss": 0.99994,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+   }
+  ],
+  "first_seen": "2026-12-18T16:21:27+00:00",
+  "updated": "2026-12-18T16:21:27+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-138673",
+  "tier": "watch",
+  "score": 59,
+  "headline": "EticSoft SanalPosPRO PrestaShop Auth Bypass (CVE-2026-138673)",
+  "tldr": "A missing authentication vulnerability in the EticSoft SanalPosPRO PrestaShop Payment Module (versions 10.1.0 before 10.1.1) allows unauthenticated authentication bypass.",
+  "action": "Update SanalPosPRO PrestaShop Payment Module to version 10.1.1 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-138673"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138673"
+   }
+  ],
+  "first_seen": "2026-12-18T16:21:27+00:00",
+  "updated": "2026-12-18T16:21:27+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-155634",
+  "tier": "watch",
+  "score": 59,
+  "headline": "GuruxDLMS.c IPv6 Heap Buffer Overflow (CVE-2026-155634)",
+  "tldr": "GuruxDLMS.c before 9.0.2608.1701 contains a heap-based buffer overflow in cosem_copyIP6Address() allowing remote unauthenticated attackers to crash the application via oversized IPv6 addresses.",
+  "action": "Update GuruxDLMS.c to version 9.0.2608.1701 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-155634"
+  ],
+  "cvss": 9.1,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155634"
+   }
+  ],
+  "first_seen": "2026-12-18T16:21:27+00:00",
+  "updated": "2026-12-18T16:21:27+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-155680",
+  "tier": "watch",
+  "score": 59,
+  "headline": "GuruxDLMS.c Out-of-Bounds Write (CVE-2026-155680)",
+  "tldr": "GuruxDLMS.c before 9.0.2608.1701 contains an out-of-bounds write vulnerability in apdu_parsePDU() allowing remote unauthenticated attackers to overwrite security state via crafted AARQ requests.",
+  "action": "Update GuruxDLMS.c to version 9.0.2608.1701 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-155680"
+  ],
+  "cvss": 9.1,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155680"
+   }
+  ],
+  "first_seen": "2026-12-18T16:21:27+00:00",
+  "updated": "2026-12-18T16:21:27+00:00"
+ },
+ {
   "key": "rss:https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
   "tier": "act",
   "score": 82,
@@ -19,10 +355,18 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
    }
   ],
   "first_seen": "2026-12-18T08:26:34+00:00",
-  "updated": "2026-12-18T08:26:34+00:00"
+  "updated": "2026-12-18T16:21:27+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
@@ -144,10 +488,18 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+   },
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
    }
   ],
   "first_seen": "2026-12-18T08:26:34+00:00",
-  "updated": "2026-12-18T08:26:34+00:00"
+  "updated": "2026-12-18T16:21:27+00:00"
  },
  {
   "key": "nvd:CVE-2026-122186",
@@ -333,10 +685,30 @@
    {
     "source": "CISA KEV",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/"
    }
   ],
   "first_seen": "2026-12-17T22:13:42+00:00",
-  "updated": "2026-12-17T22:13:42+00:00"
+  "updated": "2026-12-18T16:21:27+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",

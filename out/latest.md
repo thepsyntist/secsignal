@@ -11,7 +11,7 @@ A critical authentication bypass in the management REST API of SonicWall SMA 100
 
 **Do:** Apply the latest security updates provided by SonicWall immediately.
 
-[The Hacker News](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html)
+[The Hacker News](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/) · [SecurityWeek](https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/)
 
 ### 🔴 ServiceNow AI Platform Critical Sandbox Escape RCE (CVE-2026-138442)
 `CVE-2026-138442 · exploited`
@@ -22,6 +22,14 @@ A critical sandbox escape vulnerability in the ServiceNow AI Platform allows una
 
 [The Hacker News](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html)
 
+### 🔴 LiteLLM Proxy Flaws Enable Admin Takeover and API Key Theft
+
+Vulnerabilities in open-source AI gateway LiteLLM allow callers with any valid key to gain full administrative control and read stored AI provider and master keys.
+
+**Do:** Review LiteLLM advisories and apply available patches immediately.
+
+[The Hacker News](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html)
+
 ### 🔴 Linksys LN1400, MBE7000, MX6200 JNAP Command Injection
 `CVE-2026-155219 · CVSS 9.1 · exploited`
 
@@ -30,6 +38,20 @@ A remote OS command injection vulnerability in setup.lua of Linksys LN1400, MBE7
 **Do:** Apply vendor patches or restrict management access on affected Linksys routers.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155219)
+
+### 🟠 Deloitte Data Breach Exposes Payroll Info of 390,000 Employees
+`exploited`
+
+Accounting firm Deloitte revealed that attackers stole payroll data of nearly 390,000 employees during a September security breach.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/)
+
+### 🟠 Polish Energy Giants Orlen and Tauron Report Cyberattacks
+`exploited`
+
+Polish energy companies Orlen and Tauron reported disruptive cyberattacks and data breach investigations.
+
+[The Record](https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions)
 
 ### 🟠 Broadcom VMware Critical Heap Out-of-Bounds RCE Flaws
 `CVE-2026-149556`
@@ -48,6 +70,33 @@ Attackers exploited two high-severity privilege escalation flaws in the Acronis 
 **Do:** Upgrade the Acronis Backup plugin for cPanel to version 1.9.3.1039 or later.
 
 [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html)
+
+### 🟠 Red Hat OpenShift Logging Operator Privilege Escalation (CVE-2026-154329)
+`CVE-2026-154329 · CVSS 9.9 · EPSS 0.01`
+
+A privilege escalation vulnerability in the Red Hat OpenShift Logging Operator allows tenant users to bind the cluster-wide metadata-reader ClusterRole via custom resources. The issue is resolved in updated operator releases.
+
+**Do:** Upgrade Red Hat OpenShift Logging Operator to the latest patched version.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-154329)
+
+### 🟠 ZITADEL Management API Privilege Escalation (CVE-2026-155594)
+`CVE-2026-155594 · CVSS 9.9`
+
+ZITADEL 4.2.0 before 4.20.8 fails to validate project-scoped roles in the Management API V1 project-creation endpoint, allowing organization creators to assign themselves IAM_OWNER or SYSTEM_OWNER roles.
+
+**Do:** Upgrade ZITADEL to version 4.20.8 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155594)
+
+### 🟠 ZITADEL User Impersonation Privilege Escalation (CVE-2026-155597)
+`CVE-2026-155597 · CVSS 9.6`
+
+ZITADEL versions 4.15.2 before 4.20.8 contain a privilege escalation flaw allowing organization administrators to impersonate users across organizations by specifying arbitrary user IDs.
+
+**Do:** Upgrade ZITADEL to version 4.20.8 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155597)
 
 ### 🟠 Microsoft Dataverse SQL Injection Privilege Escalation
 `CVE-2026-122186 · CVSS 9.3`
@@ -110,7 +159,69 @@ Attackers used a stolen developer token from a compromised personal computer to 
 
 **Do:** Review internal developer onboarding and endpoint security controls against social engineering campaigns.
 
-[The Hacker News](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/)
+[The Hacker News](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/) · [The Record](https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front) · [SecurityWeek](https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/)
+
+### 🟠 Microsoft Security Scan Triggers Multi-Region Azure Storage Outage
+
+An internal Microsoft security scan exposed a dormant Host Agent bug, causing Azure Storage servers to go offline across multiple regions.
+
+[SecurityWeek](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/)
+
+### 🟠 Apache Traffic Server Patches 39 Vulnerabilities Including CVSS 10.0 Flaws
+
+The Apache Software Foundation fixed 39 security flaws in Apache Traffic Server caching proxy, including critical request-smuggling and access-bypass issues in versions 9.2.17 and 10.2.2.
+
+**Do:** Upgrade Apache Traffic Server to version 9.2.17 or 10.2.2.
+
+[The Hacker News](https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html)
+
+### 🟠 Wave of Cyber Incidents Hits Over 20 UK Brands via Shared Suppliers
+`exploited`
+
+At least 22 brands in Britain reported data breaches over a 10-day period, impacting customer personal data via shared technology suppliers.
+
+[The Record](https://therecord.media/british-brands-report-wave-of-christmas-breaches)
+
+### 🟠 Iranian Hackers Use Fake Think-Tank Sites to Deliver Backdoors
+`exploited`
+
+Suspected Iranian threat actors leveraged fake Atlantic Council and CBS News web pages to distribute macOS and Windows backdoors targeting experts.
+
+[The Hacker News](https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html)
+
+### 🟠 UK ICO Reprimands HMRC Over Unpatched Oracle WebLogic Flaw
+`CVE-2017-10271 · EPSS 1.00 · CISA KEV`
+
+
+
+[The Record](https://therecord.media/british-tax-agency-hacked-and-never-told-victims)
+
+### 🟠 EticSoft SanalPosPRO PrestaShop Auth Bypass (CVE-2026-138673)
+`CVE-2026-138673 · CVSS 9.8`
+
+A missing authentication vulnerability in the EticSoft SanalPosPRO PrestaShop Payment Module (versions 10.1.0 before 10.1.1) allows unauthenticated authentication bypass.
+
+**Do:** Update SanalPosPRO PrestaShop Payment Module to version 10.1.1 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138673)
+
+### 🟠 GuruxDLMS.c IPv6 Heap Buffer Overflow (CVE-2026-155634)
+`CVE-2026-155634 · CVSS 9.1`
+
+GuruxDLMS.c before 9.0.2608.1701 contains a heap-based buffer overflow in cosem_copyIP6Address() allowing remote unauthenticated attackers to crash the application via oversized IPv6 addresses.
+
+**Do:** Update GuruxDLMS.c to version 9.0.2608.1701 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155634)
+
+### 🟠 GuruxDLMS.c Out-of-Bounds Write (CVE-2026-155680)
+`CVE-2026-155680 · CVSS 9.1`
+
+GuruxDLMS.c before 9.0.2608.1701 contains an out-of-bounds write vulnerability in apdu_parsePDU() allowing remote unauthenticated attackers to overwrite security state via crafted AARQ requests.
+
+**Do:** Update GuruxDLMS.c to version 9.0.2608.1701 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155680)
 
 ## 2026-12-17
 
@@ -121,7 +232,7 @@ CISA added three actively exploited vulnerabilities to its KEV catalog, includin
 
 **Do:** Review CISA KEV and apply vendor patches immediately for PingAM, Barracuda ESG, and Drupal Core.
 
-[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-151754) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-154269) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-133146)
+[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-151754) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-154269) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-133146) · [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html) · [SecurityWeek](https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/) · [SecurityWeek](https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/) · [SecurityWeek](https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/)
 
 ### 🔴 US Department of Justice Emergency System Breached
 `exploited`
