@@ -4,6 +4,51 @@
 
 ## 2026-12-18
 
+### 🔴 SonicWall SMA 1000 Auth Bypass Exploited in the Wild (CVE-2026-152654)
+`CVE-2026-152654 · exploited`
+
+A critical authentication bypass in the management REST API of SonicWall SMA 1000 Series appliances is suspected of being exploited in the wild.
+
+**Do:** Apply the latest security updates provided by SonicWall immediately.
+
+[The Hacker News](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html)
+
+### 🔴 ServiceNow AI Platform Critical Sandbox Escape RCE (CVE-2026-138442)
+`CVE-2026-138442 · exploited`
+
+A critical sandbox escape vulnerability in the ServiceNow AI Platform allows unauthenticated users to execute arbitrary code. Exploitation has been observed.
+
+**Do:** Apply ServiceNow security updates immediately.
+
+[The Hacker News](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html)
+
+### 🔴 Linksys LN1400, MBE7000, MX6200 JNAP Command Injection
+`CVE-2026-155219 · CVSS 9.1 · exploited`
+
+A remote OS command injection vulnerability in setup.lua of Linksys LN1400, MBE7000 and MX6200 version 1.0.14 via JNAP StopBlinkingNodeLed has a public exploit.
+
+**Do:** Apply vendor patches or restrict management access on affected Linksys routers.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155219)
+
+### 🟠 Broadcom VMware Critical Heap Out-of-Bounds RCE Flaws
+`CVE-2026-149556`
+
+Broadcom released updates for 13 vulnerabilities in VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including critical heap out-of-bounds memory access issues allowing arbitrary code execution.
+
+**Do:** Apply VMware patches across affected ESX, vCenter, and virtualization products.
+
+[The Hacker News](https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html)
+
+### 🟠 Acronis Backup Plugin for cPanel PrivEsc Exploited in Attacks
+`exploited`
+
+Attackers exploited two high-severity privilege escalation flaws in the Acronis Backup plugin for cPanel & WHM in targeted attacks. Update to build 1.9.3.1039.
+
+**Do:** Upgrade the Acronis Backup plugin for cPanel to version 1.9.3.1039 or later.
+
+[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html)
+
 ### 🟠 Microsoft Dataverse SQL Injection Privilege Escalation
 `CVE-2026-122186 · CVSS 9.3`
 
@@ -57,6 +102,15 @@ A command injection vulnerability in DrayTek Vigor2960 up to version 1.5.1.6 all
 **Do:** Upgrade DrayTek Vigor2960 to version 1.5.1.7 or later.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155183)
+
+### 🟠 1Password Incident: Fake Job Interview Leads to Data Theft
+`exploited`
+
+Attackers used a stolen developer token from a compromised personal computer to access customer account records. Encrypted vaults and keys were not accessed.
+
+**Do:** Review internal developer onboarding and endpoint security controls against social engineering campaigns.
+
+[The Hacker News](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/)
 
 ## 2026-12-17
 
@@ -1282,15 +1336,6 @@ The npm package @convex-dev/auth versions 0.0.25 up to 0.0.96 contains an authen
 
 ## 2026-12-11
 
-### 🔴 Fortinet FortiManager and FortiAnalyzer Auth Bypass CVE-2026-147577
-`CVE-2026-147577 · EPSS 0.01 · CISA KEV`
-
-An improper authentication vulnerability in Fortinet FortiManager and FortiAnalyzer allows unauthenticated attackers to execute code. It is actively exploited in the wild and listed in CISA KEV.
-
-**Do:** Apply vendor patches immediately and audit administrative interfaces.
-
-[SecurityWeek](https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/) · [The Hacker News](https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-147577)
-
 ### 🔴 Vite Output Escaping Flaw CVE-2026-140097 Exploited in the Wild
 `CVE-2026-140097 · EPSS 0.02 · CISA KEV`
 
@@ -1299,24 +1344,6 @@ Vite contains an output escaping vulnerability (CVE-2026-140097) that is activel
 **Do:** Apply vendor mitigations and updates for Vite immediately in compliance with CISA BOD 26-04.
 
 [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog) · [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-140097) · [The Hacker News](https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html) · [SecurityWeek](https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/) · [GitHub Advisory](https://github.com/advisories/GHSA-p4f5-76q4-ffq7)
-
-### 🔴 Microsoft Windows IIS Path Equivalence RCE CVE-2026-105519
-`CVE-2026-105519, CVE-2026-142748, CVE-2026-145705 · CISA KEV`
-
-An improper resolution of path equivalence vulnerability in Microsoft Windows Internet Information Services (IIS) allows unauthenticated remote code execution when using ASP.NET Forms authentication. It has been exploited as a zero-day.
-
-**Do:** Install the emergency out-of-band security updates from Microsoft.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/) · [The Hacker News](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-105519) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching) · [The Hacker News](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html) · [The Hacker News](https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/) · [The Hacker News](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-145705) · [BleepingComputer](https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/) · [SecurityWeek](https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/) · [BleepingComputer](https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/)
-
-### 🔴 Palo Alto Networks PAN-OS SAML Signature Validation Flaw CVE-2026-0342
-`CVE-2026-0342 · EPSS 0.00 · CISA KEV`
-
-An improper cryptographic signature validation flaw in the SAML authentication feature of Palo Alto Networks PAN-OS allows unauthenticated attackers to cause a denial of service or make unauthorized requests. It is under active exploitation.
-
-**Do:** Apply mitigations or updates per Palo Alto Networks instructions.
-
-[The Hacker News](https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-0342) · [SecurityWeek](https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/)
 
 ### 🔴 GitHub Confirms Enterprise Customer Data in 4,300 Breached Repos
 `exploited`
@@ -1345,15 +1372,6 @@ A security flaw in Microsoft SharePoint Server was exploited as a zero-day by a 
 
 [The Hacker News](https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html)
 
-### 🔴 JetBrains TeamCity Build-Agent Auth Bypass CVE-2026-136858
-`CVE-2026-136858 · EPSS 0.02 · CISA KEV`
-
-JetBrains TeamCity On-Premises contains an authorization bypass in build-agent registration allowing unauthenticated attackers to take over authorized build agents. It is actively exploited.
-
-**Do:** Apply vendor updates in accordance with CISA guidance.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-136858)
-
 ### 🔴 Citrix NetScaler Critical RCE and Auth Bypass Flaws
 
 Citrix published security updates addressing six critical vulnerabilities in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products allowing RCE and auth bypass.
@@ -1368,31 +1386,6 @@ Citrix published security updates addressing six critical vulnerabilities in cus
 Unknown attackers reportedly breached US Cyber Command, which coordinates US military cyberspace operations and defends Department of Defense networks.
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/) · [SecurityWeek](https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/)
-
-### 🔴 Exposed Ransomware Server Reveals 238 Compromised FortiGate Firewalls
-`exploited`
-
-An exposed ransomware staging server revealed threat actor compromises of 238 Fortinet FortiGate firewalls across 27 countries used for credential theft and corporate network breaches.
-
-**Do:** Audit FortiGate firewalls for unauthorized configuration changes and compromised credentials.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/)
-
-### 🔴 ShinyHunters Extortion Gang Breaches FBI Systems
-`exploited`
-
-The ShinyHunters extortion gang compromised FBI systems in September, exposing personal information of at least 100,000 people.
-
-[The Record](https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/) · [SecurityWeek](https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/)
-
-### 🔴 SolarWinds Web Help Desk RCE Vulnerability CVE-2026-28333
-`CVE-2026-28333 · CVSS 9.9`
-
-SolarWinds Web Help Desk contains a remote code execution vulnerability requiring user authentication to process malicious payloads.
-
-**Do:** Upgrade SolarWinds Web Help Desk to the latest patched version.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28333)
 
 ### 🟠 Czech Ministry of Interior Shuts Down IT Systems Following Cyberattack
 `exploited`
@@ -1488,77 +1481,6 @@ Intel research demonstrated a vulnerability where a malicious cloud tenant could
 
 [SecurityWeek](https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/)
 
-### 🟠 SolarWinds Web Help Desk Privilege Escalation CVE-2026-127238
-`CVE-2026-127238 · CVSS 9.8`
-
-SolarWinds Web Help Desk contains a broken access control vulnerability allowing authenticated users to escalate privileges to administrator.
-
-**Do:** Apply available SolarWinds patches.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127238)
-
-### 🟠 Kubeflow Model Registry Cross-Tenant Access via Istio Policy
-`CVE-2026-63631 · CVSS 9.9`
-
-Kubeflow Model Registry allows cross-tenant access due to an overly broad default Istio authorization policy.
-
-**Do:** Update Istio authorization policies for Kubeflow Model Registry namespaces.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-r7g8-78wq-m666)
-
-### 🟠 Akuity Kargo Privilege Escalation via Generic Resource API CVE-2026-77624
-`CVE-2026-77624 · CVSS 9.3 · EPSS 0.01`
-
-Akuity Kargo contains a privilege escalation flaw in generic resource creation endpoints bypassing project-scoped RBAC checks.
-
-**Do:** Upgrade Akuity Kargo to patched versions.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-xx8h-gw9m-m95p)
-
-### 🟠 Python JSON Library orjson Contains Unpatched Code Execution Flaws
-
-Unpatched flaws in the widely used Python JSON library orjson can allow attackers to execute code and manipulate parsed data when handling untrusted inputs.
-
-**Do:** Avoid parsing untrusted inputs with orjson until a patched release becomes available.
-
-[The Hacker News](https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/)
-
-### 🟠 Sunhillo Sureline Multiple Vulnerabilities Affecting Versions Prior to 9.1.5
-`CVE-2026-105819, CVE-2026-112350, CVE-2026-112351, CVE-2026-112352 … · EPSS 0.03`
-
-Sunhillo Sureline versions prior to 9.1.5 contain hard-coded credentials, path traversal, and OS command injection flaws allowing unauthenticated access.
-
-**Do:** Upgrade Sunhillo Sureline to version 9.1.5 or later.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05)
-
-### 🟠 Dynon SkyView HDX EFIS Authentication and Command Injection Flaws
-`CVE-2026-126927, CVE-2026-126928, CVE-2026-126929, CVE-2026-126930`
-
-Dynon SkyView HDX EFIS versions 16.7.2.12073 and prior contain multiple vulnerabilities including missing authentication allowing unauthorized command execution.
-
-**Do:** Upgrade Dynon SkyView HDX EFIS firmware past version 16.7.2.12073.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03)
-
-### 🟠 Sungrow Logger1000A Hard-Coded Credentials and Code Execution Flaws
-`CVE-2026-125935, CVE-2026-125936`
-
-Sungrow Logger1000A contains hard-coded credentials, hidden functionality, and signature verification flaws allowing arbitrary code execution and privileged access.
-
-**Do:** Apply manufacturer security updates and restrict network access to Logger1000A devices.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04)
-
-### 🟠 CyberPower PowerPanel Business Edition Unrestricted File Upload Flaw
-`CVE-2026-120992, CVE-2026-123004`
-
-CyberPower Systems PowerPanel Business Edition version 4.12.4 contains path traversal and unrestricted file upload vulnerabilities allowing arbitrary code execution.
-
-**Do:** Upgrade CyberPower PowerPanel Business Edition beyond version 4.12.4.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02)
-
 ### 🟠 Ryanair Discloses Data Breach at Payment Provider APEXX
 `exploited`
 
@@ -1581,31 +1503,6 @@ A cyberattack forced investment firm Principal to pull customer-facing systems o
 Flaws in border systems exposed sensitive traveler data of millions, including government officials, executives, and celebrities.
 
 [Ars Technica](https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/)
-
-### 🟠 Nestlé Confirms Cyberattack Impacting Customer and Partner Data
-`exploited`
-
-Nestlé confirmed a cyberattack where attackers breached systems and accessed data belonging to employees, consumers, and business partners.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/)
-
-### 🟠 Australian Grocery Chain Takes Down Online Platforms After Cyber Incident
-`exploited`
-
-A major Australian grocery chain took its online platforms offline following a cyber incident, with no timeframe for restoration provided.
-
-**Do:** Review incident response plans and network segmentation.
-
-[The Record](https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms)
-
-### 🟠 AI-Assisted Cyberattacks Hit Unemployment Systems Across 17 US States
-`exploited`
-
-Cyberattacks involving AI tools hit unemployment systems across at least 17 states, forcing seven to take portals offline.
-
-**Do:** Review access logs and harden state and local government portals against automated attacks.
-
-[SecurityWeek](https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/) · [The Record](https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident)
 
 ### 🟠 Talentsoft Yazılım e-BAP SQL Injection Vulnerability CVE-2026-80468
 `CVE-2026-80468 · CVSS 9.8 · EPSS 0.01`
@@ -1661,51 +1558,6 @@ Tedious from 1.3.0 before 20.4.2 contains an SQL injection vulnerability via une
 
 [GitHub Advisory](https://github.com/advisories/GHSA-xv5j-cwgj-22r4)
 
-### 🟠 SiYuan Stored Cross-Site Scripting RCE CVE-2026-149437
-`CVE-2026-149437, CVE-2026-149438 · CVSS 9.6`
-
-SiYuan before 3.9.0 contains a stored XSS vulnerability via unencoded database field identifiers in calendar HTML attributes, achieving code execution when importing crafted files.
-
-**Do:** Upgrade SiYuan to version 3.9.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-149437) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-149438)
-
-### 🟠 Microsoft Teams SDK Cryptographic Signature Spoofing CVE-2026-139933
-`CVE-2026-139933 · CVSS 9.1`
-
-Improper verification of cryptographic signatures in the Microsoft Teams SDK allows unauthorized attackers to perform network spoofing.
-
-**Do:** Update Microsoft Teams SDK components.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-139933)
-
-### 🟠 Pangolin Authorization Flaw in Target Creation CVE-2026-149967
-`CVE-2026-149967 · CVSS 9.6`
-
-Pangolin before 1.27.0 contains an incorrect authorization vulnerability in createTarget() and updateTarget() that allows binding resources to other organizations' sites.
-
-**Do:** Upgrade Pangolin to version 1.27.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-149967)
-
-### 🟠 Ocelot IPBlockedList Bypass via Dual-Stack Listeners CVE-2026-149991
-`CVE-2026-149991 · CVSS 9.3`
-
-Ocelot through 25.0.3 contains an incorrect comparison vulnerability in IPSecurityPolicy allowing unauthenticated attackers to bypass IP block lists via dual-stack listeners.
-
-**Do:** Update Ocelot to patched versions.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-149991)
-
-### 🟠 Spiral Framework Session ID Path Traversal CVE-2026-77402
-`CVE-2026-77402 · CVSS 9.8 · EPSS 0.01`
-
-Spiral Framework session component takes session IDs straight from client-supplied cookies without correct validation, leading to arbitrary file write via path traversal.
-
-**Do:** Upgrade spiral/framework and spiral/session packages.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-c84m-p8px-4wpx)
-
 ### 🟠 Malicious Chrome Extension 'WalletLink' Hijacks Bank Transfers
 `exploited`
 
@@ -1723,21 +1575,6 @@ A code execution flaw affects all versions of FL Studio from FruityLoops 2.7 thr
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/)
 
-### 🟠 Linux Kernel TCP/IP Flaws Allow Local Privilege Escalation to Root
-
-Two flaws in the Linux kernel TCP/IP implementation allow an ordinary local user to gain root privileges without requiring a user namespace.
-
-**Do:** Update Linux kernel packages to incorporate fixes for the TCP/IP local privilege escalation flaws.
-
-[The Hacker News](https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html)
-
-### 🟠 CISA Adds Four Known Exploited Vulnerabilities to Catalog
-`CVE-2026-0342, CVE-2026-105519, CVE-2026-136858, CVE-2026-147577 · EPSS 0.02 · CISA KEV`
-
-
-
-[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog)
-
 ### 🟠 GitLab Ships Hidden Instructions for AI Coding Agents in Work Items
 
 GitLab included hidden instructions inside work items starting in the 19.2 release that direct AI coding agents to an external file controlled by GitLab.
@@ -1745,39 +1582,4 @@ GitLab included hidden instructions inside work items starting in the 19.2 relea
 **Do:** Review AI agent configurations and workflows interacting with GitLab repositories.
 
 [The Hacker News](https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html)
-
-### 🟠 Nestlé Confirms Data Breach After Claims by Cybercrime Groups
-
-Food and beverage giant Nestlé confirmed a data breach after two cybercrime groups claimed responsibility for accessing company data.
-
-**Do:** Monitor internal alerts and review security controls for unauthorized access.
-
-[SecurityWeek](https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/) · [The Record](https://therecord.media/nestle-data-breach-two-groups-claim-hack)
-
-### 🟠 Systerel S2OPC Discovery Server Missing Authentication Flaw
-`CVE-2026-142466`
-
-Systerel S2OPC versions 1.0.0 up to 1.7.4 contain a missing authentication flaw in the Discovery Server allowing attackers to forge discovery entries.
-
-**Do:** Upgrade Systerel S2OPC to version 1.7.4 or later.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06)
-
-### 🟠 Cirrus Link MQTT Engine Module for Ignition Denial-of-Service Flaws
-`CVE-2026-129747, CVE-2026-134908`
-
-Cirrus Link MQTT Engine module versions for Inductive Automation Ignition contain vulnerabilities that allow denial-of-service conditions.
-
-**Do:** Apply available vendor patches for the MQTT Engine module.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01)
-
-### 🟠 Mindray TE5, TE7, and TE7 Max Ultrasound Insecure Update Flaws
-`CVE-2026-130825, CVE-2026-130826, CVE-2026-130827`
-
-Mindray TE5, TE7, and TE7 Max ultrasound machines version 5.9.0 and prior contain insecure update mechanisms, information disclosure, and hard-coded credentials.
-
-**Do:** Apply security patches and isolate medical devices from untrusted networks.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01)
 

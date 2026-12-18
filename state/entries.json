@@ -1,5 +1,155 @@
 [
  {
+  "key": "rss:https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+  "tier": "act",
+  "score": 82,
+  "headline": "SonicWall SMA 1000 Auth Bypass Exploited in the Wild (CVE-2026-152654)",
+  "tldr": "A critical authentication bypass in the management REST API of SonicWall SMA 1000 Series appliances is suspected of being exploited in the wild.",
+  "action": "Apply the latest security updates provided by SonicWall immediately.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": false,
+  "cves": [
+   "CVE-2026-152654"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "sonicwall",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+   }
+  ],
+  "first_seen": "2026-12-18T08:26:34+00:00",
+  "updated": "2026-12-18T08:26:34+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+  "tier": "act",
+  "score": 77,
+  "headline": "ServiceNow AI Platform Critical Sandbox Escape RCE (CVE-2026-138442)",
+  "tldr": "A critical sandbox escape vulnerability in the ServiceNow AI Platform allows unauthenticated users to execute arbitrary code. Exploitation has been observed.",
+  "action": "Apply ServiceNow security updates immediately.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": false,
+  "cves": [
+   "CVE-2026-138442"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+   }
+  ],
+  "first_seen": "2026-12-18T08:26:34+00:00",
+  "updated": "2026-12-18T08:26:34+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-155219",
+  "tier": "act",
+  "score": 72,
+  "headline": "Linksys LN1400, MBE7000, MX6200 JNAP Command Injection",
+  "tldr": "A remote OS command injection vulnerability in setup.lua of Linksys LN1400, MBE7000 and MX6200 version 1.0.14 via JNAP StopBlinkingNodeLed has a public exploit.",
+  "action": "Apply vendor patches or restrict management access on affected Linksys routers.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": false,
+  "cves": [
+   "CVE-2026-155219"
+  ],
+  "cvss": 9.1,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155219"
+   }
+  ],
+  "first_seen": "2026-12-18T08:26:34+00:00",
+  "updated": "2026-12-18T08:26:34+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Broadcom VMware Critical Heap Out-of-Bounds RCE Flaws",
+  "tldr": "Broadcom released updates for 13 vulnerabilities in VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including critical heap out-of-bounds memory access issues allowing arbitrary code execution.",
+  "action": "Apply VMware patches across affected ESX, vCenter, and virtualization products.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-149556"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "vmware",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+   }
+  ],
+  "first_seen": "2026-12-18T08:26:34+00:00",
+  "updated": "2026-12-18T08:26:34+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Acronis Backup Plugin for cPanel PrivEsc Exploited in Attacks",
+  "tldr": "Attackers exploited two high-severity privilege escalation flaws in the Acronis Backup plugin for cPanel & WHM in targeted attacks. Update to build 1.9.3.1039.",
+  "action": "Upgrade the Acronis Backup plugin for cPanel to version 1.9.3.1039 or later.",
+  "category": "exploitation",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+   }
+  ],
+  "first_seen": "2026-12-18T08:26:34+00:00",
+  "updated": "2026-12-18T08:26:34+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+  "tier": "watch",
+  "score": 66,
+  "headline": "1Password Incident: Fake Job Interview Leads to Data Theft",
+  "tldr": "Attackers used a stolen developer token from a compromised personal computer to access customer account records. Encrypted vaults and keys were not accessed.",
+  "action": "Review internal developer onboarding and endpoint security controls against social engineering campaigns.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+   }
+  ],
+  "first_seen": "2026-12-18T08:26:34+00:00",
+  "updated": "2026-12-18T08:26:34+00:00"
+ },
+ {
   "key": "nvd:CVE-2026-122186",
   "tier": "watch",
   "score": 67,
@@ -16098,56 +16248,6 @@
   "updated": "2026-11-18T17:20:06+00:00"
  },
  {
-  "key": "rss:https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites",
-  "tier": "act",
-  "score": 82,
-  "headline": "Optimizely Third-Party Script Vulnerability Used to Serve Malware",
-  "tldr": "At least 178 major websites unknowingly served malware via compromised Optimizely integrations, injecting data-stealing payloads to visitors over a 24-hour period.",
-  "action": "Audit third-party script integrations and enforce strict Content Security Policy (CSP) headers.",
-  "category": "supply_chain",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "Ars Technica",
-    "url": "https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/"
-   },
-   {
-    "source": "Krebs on Security",
-    "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/"
-   }
-  ],
-  "first_seen": "2026-11-18T07:40:55+00:00",
-  "updated": "2026-11-18T07:40:55+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html",
-  "tier": "act",
-  "score": 77,
-  "headline": "Microsoft Agent Framework PyPI Package Compromised with Credential Stealer",
-  "tldr": "Threat actors compromised Microsoft's agent-framework PyPI package (versions 1.26.1 and 1.26.2) to deploy a cloud credential stealer on Python startup.",
-  "action": "Remove affected versions of agent-framework and rotate compromised cloud credentials immediately.",
-  "category": "supply_chain",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html"
-   }
-  ],
-  "first_seen": "2026-11-18T07:40:55+00:00",
-  "updated": "2026-11-18T07:40:55+00:00"
- },
- {
   "key": "rss:https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications",
   "tier": "act",
   "score": 72,
@@ -16173,54 +16273,6 @@
   ],
   "first_seen": "2026-11-18T07:40:55+00:00",
   "updated": "2026-11-19T10:28:56+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/russian-cold-relic-hackers-use-stolen.html",
-  "tier": "watch",
-  "score": 69,
-  "headline": "COLD RELIC Hackers Exploit Stolen Google Workspace Data in Breaches",
-  "tldr": "Russian state-sponsored group Cold Relic weaponized a single cloud compromise to breach a second U.S. organization using stolen Google Workspace data.",
-  "action": "Audit Google Workspace access logs, enforce phishing-resistant MFA, and monitor for unauthorized token usage.",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/russian-cold-relic-hackers-use-stolen.html"
-   }
-  ],
-  "first_seen": "2026-11-18T07:40:55+00:00",
-  "updated": "2026-11-18T07:40:55+00:00"
- },
- {
-  "key": "nvd:CVE-2026-131852",
-  "tier": "watch",
-  "score": 67,
-  "headline": "OwnTracks Recorder Format String RCE Vulnerability",
-  "tldr": "OwnTracks Recorder before 1.0.5 contains a format string vulnerability in json_response() allowing unauthenticated attackers to execute code and leak memory via malicious tid values.",
-  "action": "Upgrade OwnTracks Recorder to version 1.0.5 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-131852"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131852"
-   }
-  ],
-  "first_seen": "2026-11-18T07:40:55+00:00",
-  "updated": "2026-11-18T07:40:55+00:00"
  },
  {
   "key": "kev:CVE-2026-115731",
@@ -16295,32 +16347,5 @@
   ],
   "first_seen": "2026-11-17T22:28:19+00:00",
   "updated": "2026-11-18T17:20:06+00:00"
- },
- {
-  "key": "rss:https://therecord.media/nsa-net-disruptions",
-  "tier": "watch",
-  "score": 61,
-  "headline": "NSA Classified Internal Network Faces Unspecified Disruptions",
-  "tldr": "The NSA reported disruptions to its classified internal network NSA Net, leading to staggered arrivals at its headquarters.",
-  "action": "",
-  "category": "outage",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/nsa-net-disruptions"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/classified-communications-network-at-the-national-security-agency-goes-down-defense-official-says/"
-   }
-  ],
-  "first_seen": "2026-11-17T22:28:19+00:00",
-  "updated": "2026-11-18T07:40:55+00:00"
  }
 ]
