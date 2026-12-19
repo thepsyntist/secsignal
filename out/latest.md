@@ -4,6 +4,24 @@
 
 ## 2026-12-19
 
+### 🟠 LinkPi ENC1 Missing Authentication Remote Command Injection
+`CVE-2026-155911 · CVSS 9.8`
+
+LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication flaw in /link/relay.php allowing unauthenticated attackers to execute shell commands as root.
+
+**Do:** Restrict network access to LinkPi ENC1 management interfaces and apply vendor firmware updates.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155911)
+
+### 🟠 LinkPi ENC1 Unauthenticated OS Command Injection
+`CVE-2026-155912 · CVSS 9.8`
+
+LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in /link/upgrade.php allowing root command execution.
+
+**Do:** Restrict network access to LinkPi ENC1 interfaces and apply vendor firmware updates.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155912)
+
 ### 🟠 FreshBooks and State Department Take Systems Offline Due to Incidents
 
 FreshBooks took its cloud accounting platform offline following a security threat, while the State Department disconnected systems amid a cybersecurity investigation.
@@ -20,6 +38,33 @@ Quest Diagnostics confirmed a data breach impacting approximately 2.45 million i
 **Do:** Notify potentially impacted individuals and review internal access controls.
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/)
+
+### 🟠 IBM Netezza Appliance CallHome and NPS Format String RCE
+`CVE-2026-128891 · CVSS 9.8`
+
+IBM Netezza Appliance CallHome, NPS, and Cyclops contain a format string vulnerability allowing remote code execution due to an unbounded '%s' placeholder.
+
+**Do:** Apply available patches or updates provided by IBM for Netezza appliances.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128891)
+
+### 🟠 Agenta Default Credentials Admin Takeover Flaw
+`CVE-2026-155908 · CVSS 9.8`
+
+Agenta before 0.133.2 contains a default credentials vulnerability allowing unauthenticated remote attackers to gain administrator access when AGENTA_AUTH_KEY is unset.
+
+**Do:** Upgrade Agenta to version 0.133.2 or later and ensure AGENTA_AUTH_KEY is properly configured.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155908)
+
+### 🟠 llama.cpp Out-of-Bounds Read and Write Vulnerability
+`CVE-2026-155920 · CVSS 9.8`
+
+llama.cpp builds b12658 through b13467 contain an out-of-bounds read and write vulnerability in deserialize_tensor() allowing attackers to read and write server process memory.
+
+**Do:** Update llama.cpp beyond build b13467.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155920)
 
 ## 2026-12-18
 
@@ -178,7 +223,7 @@ Attackers exploited two high-severity privilege escalation flaws in the Acronis 
 
 **Do:** Upgrade the Acronis Backup plugin for cPanel to version 1.9.3.1039 or later.
 
-[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html)
+[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html) · [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html)
 
 ### 🟠 Red Hat OpenShift Logging Operator Privilege Escalation (CVE-2026-154329)
 `CVE-2026-154329 · CVSS 9.9 · EPSS 0.01`

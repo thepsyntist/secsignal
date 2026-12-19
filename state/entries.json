@@ -1,5 +1,130 @@
 [
  {
+  "key": "nvd:CVE-2026-155911",
+  "tier": "watch",
+  "score": 67,
+  "headline": "LinkPi ENC1 Missing Authentication Remote Command Injection",
+  "tldr": "LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication flaw in /link/relay.php allowing unauthenticated attackers to execute shell commands as root.",
+  "action": "Restrict network access to LinkPi ENC1 management interfaces and apply vendor firmware updates.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-155911"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155911"
+   }
+  ],
+  "first_seen": "2026-12-19T08:03:18+00:00",
+  "updated": "2026-12-19T08:03:18+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-155912",
+  "tier": "watch",
+  "score": 67,
+  "headline": "LinkPi ENC1 Unauthenticated OS Command Injection",
+  "tldr": "LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in /link/upgrade.php allowing root command execution.",
+  "action": "Restrict network access to LinkPi ENC1 interfaces and apply vendor firmware updates.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-155912"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155912"
+   }
+  ],
+  "first_seen": "2026-12-19T08:03:18+00:00",
+  "updated": "2026-12-19T08:03:18+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-128891",
+  "tier": "watch",
+  "score": 59,
+  "headline": "IBM Netezza Appliance CallHome and NPS Format String RCE",
+  "tldr": "IBM Netezza Appliance CallHome, NPS, and Cyclops contain a format string vulnerability allowing remote code execution due to an unbounded '%s' placeholder.",
+  "action": "Apply available patches or updates provided by IBM for Netezza appliances.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-128891"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128891"
+   }
+  ],
+  "first_seen": "2026-12-19T08:03:18+00:00",
+  "updated": "2026-12-19T08:03:18+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-155908",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Agenta Default Credentials Admin Takeover Flaw",
+  "tldr": "Agenta before 0.133.2 contains a default credentials vulnerability allowing unauthenticated remote attackers to gain administrator access when AGENTA_AUTH_KEY is unset.",
+  "action": "Upgrade Agenta to version 0.133.2 or later and ensure AGENTA_AUTH_KEY is properly configured.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-155908"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155908"
+   }
+  ],
+  "first_seen": "2026-12-19T08:03:18+00:00",
+  "updated": "2026-12-19T08:03:18+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-155920",
+  "tier": "watch",
+  "score": 59,
+  "headline": "llama.cpp Out-of-Bounds Read and Write Vulnerability",
+  "tldr": "llama.cpp builds b12658 through b13467 contain an out-of-bounds read and write vulnerability in deserialize_tensor() allowing attackers to read and write server process memory.",
+  "action": "Update llama.cpp beyond build b13467.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-155920"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155920"
+   }
+  ],
+  "first_seen": "2026-12-19T08:03:18+00:00",
+  "updated": "2026-12-19T08:03:18+00:00"
+ },
+ {
   "key": "rss:https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation",
   "tier": "watch",
   "score": 61,
@@ -824,10 +949,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
    }
   ],
   "first_seen": "2026-12-18T08:26:34+00:00",
-  "updated": "2026-12-18T08:26:34+00:00"
+  "updated": "2026-12-19T08:03:18+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
