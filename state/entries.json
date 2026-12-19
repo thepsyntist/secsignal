@@ -953,10 +953,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
    }
   ],
   "first_seen": "2026-12-18T08:26:34+00:00",
-  "updated": "2026-12-19T08:03:18+00:00"
+  "updated": "2026-12-19T14:18:21+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
@@ -16180,77 +16184,6 @@
   "updated": "2026-11-20T13:06:30+00:00"
  },
  {
-  "key": "ghsa:GHSA-8fh7-7q4q-cq52",
-  "tier": "watch",
-  "score": 67,
-  "headline": "Miren Runtime Authentication Bypass in RPC Layer",
-  "tldr": "Miren Runtime RPC server fails to verify client certificates against the cluster CA, allowing any network-reachable party to present a self-signed cert and gain superuser access.",
-  "action": "Upgrade Miren Runtime to a patched version and restrict network access to the RPC listener.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-75521"
-  ],
-  "cvss": 10.0,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "GitHub Advisory",
-    "url": "https://github.com/advisories/GHSA-8fh7-7q4q-cq52"
-   }
-  ],
-  "first_seen": "2026-11-19T10:28:56+00:00",
-  "updated": "2026-11-19T10:28:56+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/ruby-releases-fixes-for-7-regex-and.html",
-  "tier": "watch",
-  "score": 64,
-  "headline": "Ruby Fixes Regex and String Memory-Safety Flaws",
-  "tldr": "Ruby released fixes for seven memory-safety flaws in its regex engine and string case-conversion code, with PoCs showing RCE potential for five of them.",
-  "action": "Update Ruby to the latest fixed versions.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/ruby-releases-fixes-for-7-regex-and.html"
-   }
-  ],
-  "first_seen": "2026-11-19T10:28:56+00:00",
-  "updated": "2026-11-19T10:28:56+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/researcher-demonstrates-database-rce.html",
-  "tier": "watch",
-  "score": 56,
-  "headline": "Database RCE Exploits Affecting PostgreSQL, MySQL and Oracle",
-  "tldr": "A researcher published proof-of-concept exploits against memory-corruption bugs in PostgreSQL, MySQL, ClickHouse, and Oracle allowing low-privilege database accounts to run code.",
-  "action": "Review database permissions and apply vendor patches for underlying memory-corruption issues.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/researcher-demonstrates-database-rce.html"
-   }
-  ],
-  "first_seen": "2026-11-19T10:28:56+00:00",
-  "updated": "2026-11-19T10:28:56+00:00"
- },
- {
   "key": "rss:https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims",
   "tier": "watch",
   "score": 48,
@@ -16276,38 +16209,6 @@
   ],
   "first_seen": "2026-11-19T10:28:56+00:00",
   "updated": "2026-11-19T20:46:29+00:00"
- },
- {
-  "key": "rss:https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-  "tier": "watch",
-  "score": 55,
-  "headline": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-  "tldr": "",
-  "action": "",
-  "category": "advisory",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2024-10441",
-   "CVE-2026-40217",
-   "CVE-2026-90436",
-   "CVE-2026-90817"
-  ],
-  "cvss": null,
-  "epss": 0.1702,
-  "watch": "",
-  "links": [
-   {
-    "source": "CISA Advisories",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html"
-   }
-  ],
-  "first_seen": "2026-11-19T00:28:47+00:00",
-  "updated": "2026-11-19T10:28:56+00:00"
  },
  {
   "key": "rss:https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks",
@@ -16345,32 +16246,5 @@
   ],
   "first_seen": "2026-11-18T17:20:06+00:00",
   "updated": "2026-11-20T21:52:09+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications",
-  "tier": "act",
-  "score": 72,
-  "headline": "Java4Shell Critical RCE Vulnerability in OpenJDK and Enterprise Apps",
-  "tldr": "A critical vulnerability dubbed Java4Shell in OpenJDK allows unauthenticated attackers to execute remote code on major enterprise applications like Jenkins, Jira, Confluence, and Keycloak.",
-  "action": "Apply emergency patches for OpenJDK and affected enterprise applications as provided by vendors.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications/"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/java4shell-exploitation-attempts-begin-as-vendors-rush-out-advisories/"
-   }
-  ],
-  "first_seen": "2026-11-18T07:40:55+00:00",
-  "updated": "2026-11-19T10:28:56+00:00"
  }
 ]

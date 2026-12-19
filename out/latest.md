@@ -223,7 +223,7 @@ Attackers exploited two high-severity privilege escalation flaws in the Acronis 
 
 **Do:** Upgrade the Acronis Backup plugin for cPanel to version 1.9.3.1039 or later.
 
-[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html) · [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html)
+[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html) · [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html) · [SecurityWeek](https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/)
 
 ### 🟠 Red Hat OpenShift Logging Operator Privilege Escalation (CVE-2026-154329)
 `CVE-2026-154329 · CVSS 9.9 · EPSS 0.01`
