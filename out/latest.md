@@ -22,6 +22,15 @@ LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155912)
 
+### 🟠 Fake fixes in GitHub issues push malware via PowerShell
+`exploited`
+
+Threat actors are replying to GitHub bug reports in OpenAI Codex, Anthropic Claude Code, and other repositories with fake fixes that trick users into running PowerShell malware.
+
+**Do:** Warn developers not to execute untrusted PowerShell scripts or commands suggested in GitHub issue comments.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/)
+
 ### 🟠 FreshBooks and State Department Take Systems Offline Due to Incidents
 
 FreshBooks took its cloud accounting platform offline following a security threat, while the State Department disconnected systems amid a cybersecurity investigation.
@@ -65,6 +74,13 @@ llama.cpp builds b12658 through b13467 contain an out-of-bounds read and write v
 **Do:** Update llama.cpp beyond build b13467.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155920)
+
+### 🟠 Konami data breach exposes up to 2.24 million accounts
+`exploited`
+
+Konami disclosed a data breach affecting up to 2.24 million accounts dating back to 2003 on its online store, Konami Style.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/)
 
 ## 2026-12-18
 
@@ -1564,50 +1580,4 @@ External-secrets-operator contains a flaw allowing users with secret management 
 A data breach at Fenris Creations exposed EVE Online player data, allowing threat actors to link in-game characters to real-world identities.
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/)
-
-## 2026-12-12
-
-### 🟠 HashiCorp Confirms HCP Terraform Breach and Outage
-`exploited`
-
-HashiCorp confirmed that a breach of its HCP Terraform service impacted a small subset of customers following unauthorized access, leaving the service offline.
-
-**Do:** Check for direct notifications from HashiCorp and review HCP Terraform environments.
-
-[The Hacker News](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)
-
-### 🟠 NemesIIS Attackers Use ARTEX AI for Secret Hunting
-`exploited`
-
-Attackers exploiting the NemesIIS flaw in classic ASP.NET used the ARTEX AI framework to search compromised servers for machine keys and database credentials to maintain post-patch access.
-
-**Do:** Audit ASP.NET servers for compromise and rotate machine keys and credentials.
-
-[The Hacker News](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html) · [SecurityWeek](https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/)
-
-### 🟠 Microsoft Details ShadowWraith Windows Backdoor
-`exploited`
-
-Russia-linked Turla espionage group is using ShadowWraith, a Windows backdoor that compiles and runs C# source code in memory on infected machines.
-
-**Do:** Monitor for anomalous in-memory C# compilation and execution associated with ShadowWraith.
-
-[The Hacker News](https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html)
-
-### 🟠 Ledger Bitcoin App and Crypto App Signing Flaw
-
-A signing flaw in Ledger devices affects Taproot accounts using Ledger Bitcoin apps older than version 2.6.0 and seven other apps, risking private key derivation after sufficient signed transactions. Affected users are advised to update and move funds.
-
-**Do:** Install available updates for Ledger apps and move funds from at-risk accounts.
-
-[The Hacker News](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html)
-
-### 🟠 Convex-dev/auth Account Takeover via Brute-Force Flaw
-`CVSS 9.3`
-
-The npm package @convex-dev/auth versions 0.0.25 up to 0.0.96 contains an authentication weakness allowing account takeover via brute-force attacks on verification codes. Users should update to version 0.0.98 or later.
-
-**Do:** Update @convex-dev/auth to version 0.0.98 or later.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-hmvv-g278-4x95)
 

@@ -1,5 +1,51 @@
 [
  {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware",
+  "tier": "watch",
+  "score": 66,
+  "headline": "Fake fixes in GitHub issues push malware via PowerShell",
+  "tldr": "Threat actors are replying to GitHub bug reports in OpenAI Codex, Anthropic Claude Code, and other repositories with fake fixes that trick users into running PowerShell malware.",
+  "action": "Warn developers not to execute untrusted PowerShell scripts or commands suggested in GitHub issue comments.",
+  "category": "supply_chain",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "github",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+   }
+  ],
+  "first_seen": "2026-12-19T18:33:26+00:00",
+  "updated": "2026-12-19T18:33:26+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003",
+  "tier": "watch",
+  "score": 53,
+  "headline": "Konami data breach exposes up to 2.24 million accounts",
+  "tldr": "Konami disclosed a data breach affecting up to 2.24 million accounts dating back to 2003 on its online store, Konami Style.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+   }
+  ],
+  "first_seen": "2026-12-19T18:33:26+00:00",
+  "updated": "2026-12-19T18:33:26+00:00"
+ },
+ {
   "key": "nvd:CVE-2026-155911",
   "tier": "watch",
   "score": 67,
