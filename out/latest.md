@@ -2,6 +2,25 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-19
+
+### 🟠 FreshBooks and State Department Take Systems Offline Due to Incidents
+
+FreshBooks took its cloud accounting platform offline following a security threat, while the State Department disconnected systems amid a cybersecurity investigation.
+
+**Do:** Monitor affected vendor status pages and check internal audit logs for unauthorized access.
+
+[Ars Technica](https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/)
+
+### 🟠 Quest Diagnostics Data Breach Exposes 2.45 Million Patient Records
+`exploited`
+
+Quest Diagnostics confirmed a data breach impacting approximately 2.45 million individuals, exposing personal and medical information.
+
+**Do:** Notify potentially impacted individuals and review internal access controls.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/)
+
 ## 2026-12-18
 
 ### 🔴 SonicWall SMA 1000 Auth Bypass Exploited in the Wild (CVE-2026-152654)
@@ -40,13 +59,13 @@ A remote OS command injection vulnerability in setup.lua of Linksys LN1400, MBE7
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155219)
 
 ### 🔴 CVE-2026-152070: Acronis Backup Improper Authorization Vulnerability
-`CVE-2026-152070 · EPSS 0.00 · CISA KEV`
+`CVE-2026-146857, CVE-2026-146859, CVE-2026-146868, CVE-2026-146879 … · EPSS 0.00 · CISA KEV`
 
 Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see U
 
 **Do:** Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
 
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-152070)
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-152070) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog)
 
 ### 🔴 CVE-2026-152079: Acronis Backup OS Command Injection Vulnerability
 `CVE-2026-152079 · EPSS 0.01 · CISA KEV`
@@ -1546,253 +1565,4 @@ The npm package @convex-dev/auth versions 0.0.25 up to 0.0.96 contains an authen
 **Do:** Update @convex-dev/auth to version 0.0.98 or later.
 
 [GitHub Advisory](https://github.com/advisories/GHSA-hmvv-g278-4x95)
-
-## 2026-12-11
-
-### 🔴 Vite Output Escaping Flaw CVE-2026-140097 Exploited in the Wild
-`CVE-2026-140097 · EPSS 0.02 · CISA KEV`
-
-Vite contains an output escaping vulnerability (CVE-2026-140097) that is actively exploited in the wild to deploy shellcode and C2 frameworks. CISA has added it to the KEV catalog.
-
-**Do:** Apply vendor mitigations and updates for Vite immediately in compliance with CISA BOD 26-04.
-
-[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog) · [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-140097) · [The Hacker News](https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html) · [SecurityWeek](https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/) · [GitHub Advisory](https://github.com/advisories/GHSA-p4f5-76q4-ffq7)
-
-### 🔴 GitHub Confirms Enterprise Customer Data in 4,300 Breached Repos
-`exploited`
-
-A May supply chain attack on GitHub resulted in the breach of approximately 4,300 internal repositories, exposing enterprise customer data and business contacts.
-
-**Do:** Review communications from GitHub if notified as an affected enterprise customer.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/) · [The Hacker News](https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html) · [SecurityWeek](https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/)
-
-### 🔴 F5 Warns of Zero-Days Exploited in BIG-IP APM and AI Security
-`exploited`
-
-F5 Networks warned customers to patch zero-day vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that are actively exploited in attacks.
-
-**Do:** Apply patches for F5 BIG-IP APM and AI security products immediately.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/)
-
-### 🔴 Microsoft SharePoint Zero-Day Exploited by China-Nexus Group
-`exploited`
-
-A security flaw in Microsoft SharePoint Server was exploited as a zero-day by a China-nexus cyber espionage cluster two months before being patched.
-
-**Do:** Apply Microsoft SharePoint security updates and audit for indicators of compromise.
-
-[The Hacker News](https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html)
-
-### 🔴 Citrix NetScaler Critical RCE and Auth Bypass Flaws
-
-Citrix published security updates addressing six critical vulnerabilities in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products allowing RCE and auth bypass.
-
-**Do:** Upgrade Citrix NetScaler products to the latest patched versions.
-
-[The Hacker News](https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html) · [The Record](https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare)
-
-### 🔴 Reports Indicate US Cyber Command and Pentagon Targeted in Breach
-`exploited`
-
-Unknown attackers reportedly breached US Cyber Command, which coordinates US military cyberspace operations and defends Department of Defense networks.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/) · [SecurityWeek](https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/)
-
-### 🟠 Czech Ministry of Interior Shuts Down IT Systems Following Cyberattack
-`exploited`
-
-The Ministry of the Interior in Czechia took its IT systems offline as a precaution after experiencing a serious and powerful cyberattack.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/)
-
-### 🟠 Avant Data Breach Impacts Close to 11 Million People
-`exploited`
-
-A data breach at Avant impacted nearly 11 million individuals, ranking among the largest disclosures of the year.
-
-[SecurityWeek](https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/)
-
-### 🟠 Paragon Spyware Targets Thai Opposition Leader's iPhone
-`exploited`
-
-The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked using spyware developed by Paragon that survived restarts and iOS updates.
-
-**Do:** Ensure iOS devices are fully updated and monitor for signs of targeted spyware.
-
-[The Hacker News](https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html)
-
-### 🟠 Incus Privilege Escalation via Environment Variable Injection
-`CVE-2026-150314 · CVSS 9.9`
-
-Incus before 7.7.0 contains a privilege escalation vulnerability allowing restricted users to execute code as host root by injecting environment variables.
-
-**Do:** Upgrade Incus to version 7.7.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-150314)
-
-### 🟠 Incus Host Device Access Vulnerability CVE-2026-150320
-`CVE-2026-150320 · CVSS 9.9`
-
-Incus before 7.7.0 contains a vulnerability allowing restricted project users to read and write host devices via device nodes.
-
-**Do:** Upgrade Incus to version 7.7.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-150320)
-
-### 🟠 Incus Root Code Execution via File API and SFTP Helper
-`CVE-2026-150336 · CVSS 9.9`
-
-Incus before 7.7.0 contains a file API and SFTP helper flaw allowing project-restricted clients to run code as root on the host.
-
-**Do:** Upgrade Incus to version 7.7.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-150336)
-
-### 🟠 Incus Configuration Injection Vulnerability CVE-2026-150338
-`CVE-2026-150338 · CVSS 9.9`
-
-Incus before 7.7.0 contains a configuration injection vulnerability allowing clients to bypass project restrictions using liblxc configuration files.
-
-**Do:** Upgrade Incus to version 7.7.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-150338)
-
-### 🟠 Incus Path Traversal and Symlink Flaw CVE-2026-150340
-`CVE-2026-150340 · CVSS 9.9`
-
-Incus before 7.7.0 contains a path traversal and symlink-following flaw allowing project-scoped clients to read and write arbitrary host files as root.
-
-**Do:** Upgrade Incus to version 7.7.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-150340)
-
-### 🟠 Incus Certificate Trust Handling Flaws CVE-2026-150342
-`CVE-2026-150342 · CVSS 9.9`
-
-Incus before 7.7.0 contains certificate trust handling flaws allowing restricted TLS clients to gain root-equivalent control of projects and instances.
-
-**Do:** Upgrade Incus to version 7.7.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-150342)
-
-### 🟠 .NET QUIC Remote Code Execution Vulnerability CVE-2026-135352
-`CVSS 9.8`
-
-A vulnerability in MsQuic receive-path reference handling affects .NET QUIC support on Windows runtime packages.
-
-**Do:** Update affected Microsoft.NETCore.App.Runtime packages according to vendor guidance.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-xgmw-vgg5-rr4v)
-
-### 🟠 Intel Etherscape Network Card VM Escape Vulnerability
-
-Intel research demonstrated a vulnerability where a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers.
-
-**Do:** Apply available microcode and driver updates from Intel.
-
-[SecurityWeek](https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/)
-
-### 🟠 Ryanair Discloses Data Breach at Payment Provider APEXX
-`exploited`
-
-Irish airline Ryanair disclosed that a data breach at its third-party payment service provider APEXX exposed personal information of approximately 500,000 passengers.
-
-**Do:** Monitor for fraudulent activity if you are an affected passenger.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/) · [SecurityWeek](https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/)
-
-### 🟠 Cyberattack on Principal Financial Group Disrupts Access
-`exploited`
-
-A cyberattack forced investment firm Principal to pull customer-facing systems offline, barring millions from accessing retirement accounts.
-
-[The Record](https://therecord.media/principal-investments-cyberattack-disruption-for-customers)
-
-### 🟠 Border Systems Flaws Expose Passport Data of World Leaders
-`exploited`
-
-Flaws in border systems exposed sensitive traveler data of millions, including government officials, executives, and celebrities.
-
-[Ars Technica](https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/)
-
-### 🟠 Talentsoft Yazılım e-BAP SQL Injection Vulnerability CVE-2026-80468
-`CVE-2026-80468 · CVSS 9.8 · EPSS 0.01`
-
-An SQL injection vulnerability in Talentsoft Yazılım e-BAP before 49555 allows attackers to execute arbitrary SQL commands.
-
-**Do:** Upgrade Talentsoft Yazılım e-BAP to version 49555 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-80468)
-
-### 🟠 Incus Network Restriction Bypass Flaw CVE-2026-150330
-`CVE-2026-150330 · CVSS 9.1`
-
-Incus before 7.7.0 contains restriction check flaws allowing project clients and instance root users to manipulate host interfaces and other projects' networks.
-
-**Do:** Upgrade Incus to version 7.7.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-150330)
-
-### 🟠 Incus Storage Volume Restriction Bypass CVE-2026-150346
-`CVE-2026-150346 · CVSS 9.9`
-
-Incus before 7.7.0 fails to enforce block.create_options restrictions on instance root volumes, allowing access to host files.
-
-**Do:** Upgrade Incus to version 7.7.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-150346)
-
-### 🟠 Incus Authorization Bypass for Custom Volumes CVE-2026-150350
-`CVE-2026-150350 · CVSS 9.9`
-
-Incus before 7.7.0 contains an authorization bypass allowing restricted clients to create custom volumes in the default project.
-
-**Do:** Upgrade Incus to version 7.7.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-150350)
-
-### 🟠 Tedious SQL Injection Vulnerability CVE-2026-150443
-`CVE-2026-150443 · CVSS 9.8`
-
-Tedious from 1.3.0 before 20.4.2 contains an SQL injection vulnerability via unescaped closing brackets in BulkLoad.addColumn().
-
-**Do:** Upgrade tedious to version 20.4.2 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-150443)
-
-### 🟠 CircleCI MCP Server Remote Transport Authentication Bypass
-`CVE-2026-95858 · CVSS 9.0 · EPSS 0.00`
-
-@circleci/mcp-server-circleci's shared-token deployment mode fails to properly restrict unauthenticated access from non-browser clients when configured with request auth disabled.
-
-**Do:** Ensure CircleCI MCP server ports are restricted to trusted networks and review auth configurations.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-xv5j-cwgj-22r4)
-
-### 🟠 Malicious Chrome Extension 'WalletLink' Hijacks Bank Transfers
-`exploited`
-
-Attackers are using a malicious Chrome extension called WalletLink on Windows computers to silently alter online banking recipients and reroute payments.
-
-**Do:** Audit browser extensions across endpoints and remove unauthorized or suspicious extensions.
-
-[The Hacker News](https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html)
-
-### 🟠 Image-Line FL Studio Project File Code Execution Vulnerability
-
-A code execution flaw affects all versions of FL Studio from FruityLoops 2.7 through 2026.1, allowing arbitrary code execution when opening a crafted .flp project file.
-
-**Do:** Update FL Studio to the latest patched version.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/)
-
-### 🟠 GitLab Ships Hidden Instructions for AI Coding Agents in Work Items
-
-GitLab included hidden instructions inside work items starting in the 19.2 release that direct AI coding agents to an external file controlled by GitLab.
-
-**Do:** Review AI agent configurations and workflows interacting with GitLab repositories.
-
-[The Hacker News](https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html)
 
