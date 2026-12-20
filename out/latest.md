@@ -144,7 +144,7 @@ Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilit
 
 **Do:** Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
 
-[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-146888)
+[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-146888) · [SecurityWeek](https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/)
 
 ### 🔴 CVE-2026-146879: Mitel MiCollab Use of Hard-coded Credentials Vulnerability
 `CVE-2026-146879 · CISA KEV`
@@ -1537,47 +1537,4 @@ D-Link E15 version 1.20 contains an OS command injection vulnerability in the DH
 **Do:** Apply vendor patches or restrict network access to vulnerable D-Link E15 routers.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-150724)
-
-### 🟠 Letta insecure default PostgreSQL superuser configuration
-`CVE-2026-150649 · CVSS 9.8`
-
-Letta through 0.16.8 contains an insecure default configuration in compose.yaml exposing the letta_db PostgreSQL superuser on port 5432 with default credentials, allowing remote attackers to run OS commands.
-
-**Do:** Update Letta configuration to change default database credentials and restrict PostgreSQL port exposure.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-150649)
-
-### 🟠 Incus authentication bypass via forwarded cluster requests
-`CVE-2026-150683 · CVSS 9.9`
-
-Incus before 7.7.0 contains an authentication bypass flaw allowing restricted TLS certificate holders to impersonate other users using forwarded cluster request headers.
-
-**Do:** Upgrade Incus to version 7.7.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-150683)
-
-### 🟠 Incus privilege escalation via trust entry manipulation
-`CVE-2026-150684 · CVSS 9.9`
-
-Incus before 7.7.0 contains a privilege escalation vulnerability allowing restricted CA-issued clients to bypass project restrictions and gain server control.
-
-**Do:** Upgrade Incus to version 7.7.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-150684)
-
-### 🟠 external-secrets-operator service account token exposure
-`CVE-2026-130877 · CVSS 9.9`
-
-External-secrets-operator contains a flaw allowing users with secret management permissions to force the controller to send its internal service account token to an attacker destination.
-
-**Do:** Audit external-secrets-operator permissions and update to a patched release.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130877)
-
-### 🟠 EVE Online data breach exposes players' real-world identities
-`exploited`
-
-A data breach at Fenris Creations exposed EVE Online player data, allowing threat actors to link in-game characters to real-world identities.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/)
 
