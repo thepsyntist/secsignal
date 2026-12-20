@@ -2,6 +2,89 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-20
+
+### 🔴 xoa-updater Unauthenticated WebSocket RCE Flaw
+`CVE-2026-91974 · CVSS 9.8 · EPSS 0.01`
+
+xoa-updater before 0.53.0 lacks authentication on the /api/updater WebSocket endpoint, allowing unauthenticated attackers to execute arbitrary code as root.
+
+**Do:** Upgrade xoa-updater to version 0.53.0 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91974)
+
+### 🟠 IBM TRIRIGA Application Platform Deserialization RCE
+`CVE-2026-108370 · CVSS 9.8 · EPSS 0.01`
+
+IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 allows unauthenticated remote code execution due to deserialization of untrusted data.
+
+**Do:** Apply available vendor patches or updates for IBM TRIRIGA Application Platform 5.0.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-108370)
+
+### 🟠 Oracle OpenGrok Unauthenticated Takeover Vulnerability
+`CVE-2026-127465 · CVSS 9.8 · EPSS 0.01`
+
+Oracle OpenGrok version 1.15.0 contains an easily exploitable vulnerability allowing unauthenticated network attackers to completely take over the application.
+
+**Do:** Upgrade Oracle OpenGrok to a patched version.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127465)
+
+### 🟠 Wallos Database Information Disclosure Vulnerability
+`CVE-2026-156015 · CVSS 9.3 · EPSS 0.01`
+
+Wallos before 5.11.3 allows unauthenticated attackers to download the SQLite database containing sensitive credentials and password hashes on Apache deployments.
+
+**Do:** Upgrade Wallos to 5.11.3 or later and secure the web root configuration.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156015)
+
+### 🟠 Grokability Snipe-IT Remote User Auth Bypass
+`CVE-2026-156125 · CVSS 9.8 · EPSS 0.01`
+
+Grokability Snipe-IT before 8.8.1 contains an authentication bypass in LoginController::loginViaRemoteUser allowing unauthenticated attackers to hijack superuser sessions by spoofing HTTP headers.
+
+**Do:** Upgrade Snipe-IT to version 8.8.1 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156125)
+
+### 🟠 AVideo Socket Callback XSS Vulnerability
+`CVE-2026-156043 · CVSS 9.3 · EPSS 0.00`
+
+AVideo before 29.11.0 contains an XSS vulnerability via socket-callback escaping sanitizers failing to handle arrays and double quotes, allowing unauthenticated attackers to execute JavaScript.
+
+**Do:** Upgrade AVideo to version 29.11.0 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156043)
+
+### 🟠 AVideo WebSocket XSS Account Takeover Flaw
+`CVE-2026-156044 · CVSS 9.3 · EPSS 0.01`
+
+AVideo before 29.11.0 contains an XSS flaw via anonymous socket clients relaying forged live-on callback messages, enabling account takeover.
+
+**Do:** Upgrade AVideo to version 29.11.0 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156044)
+
+### 🟠 ToolJet SSRF Denylist Bypass via IPv6 Literals
+`CVE-2026-156112 · CVSS 9.3 · EPSS 0.00`
+
+ToolJet before 4.0.6-LTS contains an SSRF denylist bypass in validateUrlForSSRF, allowing attackers to reach internal loopback services and cloud metadata credentials using bracketed IPv6 literals.
+
+**Do:** Upgrade ToolJet to version 4.0.6-LTS or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156112)
+
+### 🟠 IBM Financial Transaction Manager XSS Flaw
+`CVE-2026-18088 · CVSS 9.3 · EPSS 0.00`
+
+IBM Financial Transaction Manager versions 4.0.6.0 through 4.0.11.2 contain a cross-site scripting vulnerability allowing remote information disclosure and unauthorized actions.
+
+**Do:** Apply the latest iFix or update provided by IBM for FTM.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-18088)
+
 ## 2026-12-19
 
 ### 🟠 LinkPi ENC1 Missing Authentication Remote Command Injection
