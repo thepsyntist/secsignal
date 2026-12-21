@@ -1,5 +1,28 @@
 [
  {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts",
+  "tier": "act",
+  "score": 77,
+  "headline": "Keycloak Critical Authentication Bypass Exploit",
+  "tldr": "A critical authentication bypass vulnerability in Keycloak is being actively exploited to hijack user and administrator accounts without passwords or MFA.",
+  "action": "Apply the latest security patches for Keycloak immediately and monitor for unauthorized administrative logins.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+   }
+  ],
+  "first_seen": "2026-12-21T05:52:04+00:00",
+  "updated": "2026-12-21T05:52:04+00:00"
+ },
+ {
   "key": "nvd:CVE-2026-91974",
   "tier": "act",
   "score": 75,

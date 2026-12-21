@@ -2,6 +2,17 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-21
+
+### 🔴 Keycloak Critical Authentication Bypass Exploit
+`exploited`
+
+A critical authentication bypass vulnerability in Keycloak is being actively exploited to hijack user and administrator accounts without passwords or MFA.
+
+**Do:** Apply the latest security patches for Keycloak immediately and monitor for unauthorized administrative logins.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/)
+
 ## 2026-12-20
 
 ### 🔴 xoa-updater Unauthenticated WebSocket RCE Flaw
@@ -1609,15 +1620,4 @@ Hackers stole patient information from MedCom servers managed by a third-party s
 **Do:** Notify affected individuals and audit third-party managed database security.
 
 [SecurityWeek](https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/)
-
-## 2026-12-13
-
-### 🟠 D-Link E15 DHMAPI OS Command Injection Vulnerability
-`CVE-2026-150724 · CVSS 9.1`
-
-D-Link E15 version 1.20 contains an OS command injection vulnerability in the DHMAPI component via the NTPServer argument in /bin/httpd. A public exploit is available.
-
-**Do:** Apply vendor patches or restrict network access to vulnerable D-Link E15 routers.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-150724)
 
