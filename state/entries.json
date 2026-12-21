@@ -1,5 +1,420 @@
 [
  {
+  "key": "nvd:CVE-2026-156316",
+  "tier": "act",
+  "score": 72,
+  "headline": "Floci CodeBuild Emulation Privilege Escalation Flaw",
+  "tldr": "Floci versions 1.5.10 up to 2.7.0 contain an improper privilege management vulnerability allowing unauthenticated attackers to run privileged build containers and execute commands as root on the Docker host.",
+  "action": "Upgrade Floci to 2.7.0 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-156316"
+  ],
+  "cvss": 9.8,
+  "epss": 0.00963,
+  "watch": "docker",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156316"
+   }
+  ],
+  "first_seen": "2026-12-21T15:43:17+00:00",
+  "updated": "2026-12-21T15:43:17+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Fake AI Agent Skills on skills.sh Spread Windows Infostealer",
+  "tldr": "Thousands of fake skills flooded the skills.sh coding agent directory to install a Windows information stealer via artificial ranking inflation.",
+  "action": "Audit AI coding agent skill installations and restrict untrusted third-party skill repositories.",
+  "category": "supply_chain",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+   }
+  ],
+  "first_seen": "2026-12-21T15:43:17+00:00",
+  "updated": "2026-12-21T15:43:17+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Unmerged Pull Requests Execute Malicious Code in Open-Source Builds",
+  "tldr": "Unmerged pull requests on open-source projects including Gemini CLI, Genesis, and tRPC executed malicious code in build environments, exposing test API keys.",
+  "action": "Audit CI/CD pipeline permissions and restrict build execution on unmerged or untrusted pull requests.",
+  "category": "supply_chain",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+   }
+  ],
+  "first_seen": "2026-12-21T15:43:17+00:00",
+  "updated": "2026-12-21T15:43:17+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-156530",
+  "tier": "watch",
+  "score": 67,
+  "headline": "OpenPanel Sandbox Escape and Remote Code Execution",
+  "tldr": "OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator, allowing project members with write access to execute host-realm code.",
+  "action": "Upgrade OpenPanel to 3.38.0 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-156530"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156530"
+   }
+  ],
+  "first_seen": "2026-12-21T15:43:17+00:00",
+  "updated": "2026-12-21T15:43:17+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-156532",
+  "tier": "watch",
+  "score": 67,
+  "headline": "OpenPanel Image Decoding Memory Corruption Flaw",
+  "tldr": "OpenPanel before 3.16.2 contains a memory corruption vulnerability in image processing endpoints via libvips, allowing remote unauthenticated attackers to execute code in the API container.",
+  "action": "Upgrade OpenPanel to 3.16.2 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-156532"
+  ],
+  "cvss": 9.5,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156532"
+   }
+  ],
+  "first_seen": "2026-12-21T15:43:17+00:00",
+  "updated": "2026-12-21T15:43:17+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-156554",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Daptin Authentication Bypass via Olric Cache Listener",
+  "tldr": "Daptin before 0.13.85 contains an authentication bypass vulnerability allowing unauthenticated attackers to impersonate administrators by writing forged tokens to an exposed cache listener.",
+  "action": "Upgrade Daptin to 0.13.85 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-156554"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156554"
+   }
+  ],
+  "first_seen": "2026-12-21T15:43:17+00:00",
+  "updated": "2026-12-21T15:43:17+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-156569",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Webmin PAM Conversation Authentication Bypass Flaw",
+  "tldr": "Webmin through 2.680 contains an authentication bypass vulnerability in miniserv's PAM conversation login via whitespace field injection, allowing unauthenticated attackers to gain root sessions and execute OS commands.",
+  "action": "Upgrade Webmin beyond 2.680.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-156569"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156569"
+   }
+  ],
+  "first_seen": "2026-12-21T15:43:17+00:00",
+  "updated": "2026-12-21T15:43:17+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-156570",
+  "tier": "watch",
+  "score": 67,
+  "headline": "gpt4free Missing Authentication in MCP Endpoint",
+  "tldr": "gpt4free through 9.2.8 contains a missing authentication vulnerability in the POST /mcp JSON-RPC endpoint, allowing unauthenticated remote attackers to execute shell commands via the shell_execute tool in containerized deployments.",
+  "action": "Upgrade gpt4free and ensure G4F_API_KEY is configured with safe mode enabled.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-156570"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156570"
+   }
+  ],
+  "first_seen": "2026-12-21T15:43:17+00:00",
+  "updated": "2026-12-21T15:43:17+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-156301",
+  "tier": "watch",
+  "score": 64,
+  "headline": "HeadlessX Default Credentials Vulnerability",
+  "tldr": "HeadlessX before 2.2.0 exposes PostgreSQL and Redis with default or weak credentials in its Docker Compose stack, allowing unauthenticated attackers to read or alter API keys and job states.",
+  "action": "Upgrade HeadlessX to 2.2.0 or later and secure database credentials.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-156301"
+  ],
+  "cvss": 9.8,
+  "epss": 0.00719,
+  "watch": "docker",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156301"
+   }
+  ],
+  "first_seen": "2026-12-21T15:43:17+00:00",
+  "updated": "2026-12-21T15:43:17+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-156317",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Floci Lambda Hot-Reload Path Traversal Flaw",
+  "tldr": "Floci versions 1.5.8 up to 2.7.0 contain a path traversal vulnerability in Lambda hot-reload, allowing unauthenticated attackers to bind-mount arbitrary host paths and read or write host files.",
+  "action": "Upgrade Floci to 2.7.0 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-156317"
+  ],
+  "cvss": 9.8,
+  "epss": 0.00936,
+  "watch": "docker",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156317"
+   }
+  ],
+  "first_seen": "2026-12-21T15:43:17+00:00",
+  "updated": "2026-12-21T15:43:17+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/eurostar-cyberattack-europe-trains",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Eurostar Discloses Data Breach via Third-Party Supplier",
+  "tldr": "European railway operator Eurostar disclosed a data breach affecting customer personal and travel information following a security incident at a third-party software provider.",
+  "action": "",
+  "category": "breach",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+   },
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/eurostar-cyberattack-europe-trains"
+   }
+  ],
+  "first_seen": "2026-12-21T15:43:17+00:00",
+  "updated": "2026-12-21T15:43:17+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Coinbase Customer KYC Data Exposed via AU10TIX Breach",
+  "tldr": "Cryptocurrency exchange Coinbase reported that attackers who breached identity verification provider AU10TIX stole customer KYC verification information.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
+   }
+  ],
+  "first_seen": "2026-12-21T15:43:17+00:00",
+  "updated": "2026-12-21T15:43:17+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Nestlé Data Breach Exposes Over 1 Million Accounts",
+  "tldr": "Attackers breached Swiss food and beverage giant Nestlé, stealing email addresses and personal information of more than 1 million accounts.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+   }
+  ],
+  "first_seen": "2026-12-21T15:43:17+00:00",
+  "updated": "2026-12-21T15:43:17+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Cyberattack Disrupts Libyan State-Owned Telecom LTT",
+  "tldr": "Libya Telecom and Technology (LTT) suffered a cyberattack disrupting government and public telecommunication services.",
+  "action": "",
+  "category": "outage",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted"
+   }
+  ],
+  "first_seen": "2026-12-21T15:43:17+00:00",
+  "updated": "2026-12-21T15:43:17+00:00"
+ },
+ {
+  "key": "rss:https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million",
+  "tier": "watch",
+  "score": 61,
+  "headline": "HM Revenue and Customs Discloses 2023 Breach Impacting 8.5 Million",
+  "tldr": "British tax agency HMRC disclosed a 2023 data breach affecting 8.5 million people caused by an unpatched Oracle WebLogic vulnerability.",
+  "action": "Ensure all Oracle WebLogic instances and enterprise software are fully patched against known vulnerabilities.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/"
+   }
+  ],
+  "first_seen": "2026-12-21T15:43:17+00:00",
+  "updated": "2026-12-21T15:43:17+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-156537",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Guard Core Authentication Bypass Vulnerability",
+  "tldr": "Guard Core before 3.13.0 contains an authentication bypass vulnerability where validate_auth_header accepts any Bearer or Basic prefixed value without validation, allowing unauthenticated access to protected endpoints.",
+  "action": "Upgrade Guard Core to 3.13.0 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-156537"
+  ],
+  "cvss": 9.3,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156537"
+   }
+  ],
+  "first_seen": "2026-12-21T15:43:17+00:00",
+  "updated": "2026-12-21T15:43:17+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-156577",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Alerta Missing Authorization in Permission Decorator",
+  "tldr": "Alerta 8.6.0 before 9.1.1 contains a missing authorization vulnerability allowing unauthenticated attackers to reach write and admin API routes, list users, and reset administrator passwords when specific options are enabled.",
+  "action": "Upgrade Alerta to 9.1.1 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-156577"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156577"
+   }
+  ],
+  "first_seen": "2026-12-21T15:43:17+00:00",
+  "updated": "2026-12-21T15:43:17+00:00"
+ },
+ {
   "key": "rss:https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts",
   "tier": "act",
   "score": 77,
@@ -288,10 +703,14 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/"
    }
   ],
   "first_seen": "2026-12-19T18:33:26+00:00",
-  "updated": "2026-12-19T18:33:26+00:00"
+  "updated": "2026-12-21T15:43:17+00:00"
  },
  {
   "key": "nvd:CVE-2026-155911",
@@ -463,10 +882,18 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/"
    }
   ],
   "first_seen": "2026-12-19T01:23:51+00:00",
-  "updated": "2026-12-19T01:23:51+00:00"
+  "updated": "2026-12-21T15:43:17+00:00"
  },
  {
   "key": "kev:CVE-2026-152070",
@@ -970,10 +1397,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/"
    }
   ],
   "first_seen": "2026-12-18T16:21:27+00:00",
-  "updated": "2026-12-18T16:21:27+00:00"
+  "updated": "2026-12-21T15:43:17+00:00"
  },
  {
   "key": "rss:https://therecord.media/british-brands-report-wave-of-christmas-breaches",
@@ -15008,58 +15439,6 @@
   "updated": "2026-11-23T20:19:04+00:00"
  },
  {
-  "key": "rss:https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-  "tier": "act",
-  "score": 74,
-  "headline": "MONAI Label Arbitrary File Write Zero-Day Exploited by AI Agents",
-  "tldr": "China-linked threat actors used autonomous AI agents to discover and exploit a zero-day arbitrary file write vulnerability in MONAI Label 0.8.5 and earlier, gaining root access to a university server.",
-  "action": "Upgrade MONAI Label beyond version 0.8.5 or restrict network access to the server.",
-  "category": "exploitation",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/"
-   }
-  ],
-  "first_seen": "2026-11-21T12:47:02+00:00",
-  "updated": "2026-11-21T12:47:02+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
-  "tier": "watch",
-  "score": 56,
-  "headline": "GnuPG GPGME Memory Bug CVE-2026-129975",
-  "tldr": "A memory bug in GPGME versions prior to 2.3.0, triggered by a malicious OpenPGP key with a long user ID, could expose application data. Fixed versions have been released.",
-  "action": "Upgrade GPGME to version 2.3.0 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-129975"
-  ],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html"
-   }
-  ],
-  "first_seen": "2026-11-21T12:47:02+00:00",
-  "updated": "2026-11-21T12:47:02+00:00"
- },
- {
   "key": "rss:https://www.bleepingcomputer.com/news/microsoft/n-able-says-recent-security-breach-led-to-major-service-outage",
   "tier": "act",
   "score": 69,
@@ -15108,57 +15487,5 @@
   ],
   "first_seen": "2026-11-20T21:52:09+00:00",
   "updated": "2026-11-24T17:55:10+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html",
-  "tier": "act",
-  "score": 87,
-  "headline": "Now exploited: VMware vCenter Authentication Bypass Exploited as Zero-Day",
-  "tldr": "A critical authentication bypass flaw in VMware vCenter was exploited as a zero-day by a China-linked espionage group before Broadcom released patches.",
-  "action": "Apply the latest updates for VMware vCenter across all supported branches immediately.",
-  "category": "exploitation",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2025-42884",
-   "CVE-2026-123890",
-   "CVE-2026-129448",
-   "CVE-2026-76466"
-  ],
-  "cvss": null,
-  "epss": null,
-  "watch": "vmware",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt/"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html"
-   },
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123890"
-   },
-   {
-    "source": "CISA Advisories",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html"
-   }
-  ],
-  "first_seen": "2026-11-19T20:46:29+00:00",
-  "updated": "2026-11-21T12:47:02+00:00"
  }
 ]
