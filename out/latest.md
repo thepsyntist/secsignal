@@ -13,6 +13,15 @@ A critical authentication bypass vulnerability in Keycloak is being actively exp
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/)
 
+### 🔴 Ivanti Cloud ITSM Offline After Credential Theft Attack
+`exploited`
+
+Ivanti suspended its cloud-hosted IT Service Management service after attackers accessed shared customer credentials, which were then used to target a limited number of customer Microsoft 365 environments.
+
+**Do:** Audit Microsoft 365 environments for unauthorized access and rotate credentials shared with Ivanti Cloud ITSM.
+
+[The Hacker News](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html)
+
 ### 🔴 Floci CodeBuild Emulation Privilege Escalation Flaw
 `CVE-2026-156316 · CVSS 9.8 · EPSS 0.01`
 
@@ -21,6 +30,24 @@ Floci versions 1.5.10 up to 2.7.0 contain an improper privilege management vulne
 **Do:** Upgrade Floci to 2.7.0 or later.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156316)
+
+### 🟠 Yazio Data Breach Exposes Personal Data of 26.5 Million Users
+`exploited`
+
+Calorie-tracking app Yazio suffered a data breach in an internal analytics environment, exposing personal information belonging to over 26 million users.
+
+**Do:** Notify affected users and monitor for credential stuffing or targeted phishing.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/)
+
+### 🟠 ARTEX Framework Targets US Chipmakers and Federal Agencies
+`exploited`
+
+A China-linked threat activity is using the ARTEX offensive framework to target U.S. semiconductor manufacturers, federal organizations, and media entities.
+
+**Do:** Monitor networks for indicators associated with the ARTEX framework and review perimeter defenses.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/)
 
 ### 🟠 Fake AI Agent Skills on skills.sh Spread Windows Infostealer
 `exploited`
@@ -39,6 +66,15 @@ Unmerged pull requests on open-source projects including Gemini CLI, Genesis, an
 **Do:** Audit CI/CD pipeline permissions and restrict build execution on unmerged or untrusted pull requests.
 
 [The Hacker News](https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html)
+
+### 🟠 mcp-python-interpreter Missing Authentication RCE Vulnerability
+`CVE-2026-155815 · CVSS 9.8`
+
+Versions 1.2.4 through 1.2.5 of mcp-python-interpreter contain a missing authentication flaw in the HTTP and SSE transports, exposing the run_python_code tool to unauthenticated remote code execution.
+
+**Do:** Upgrade mcp-python-interpreter beyond 1.2.5 or restrict network binding and enable authentication.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155815)
 
 ### 🟠 OpenPanel Sandbox Escape and Remote Code Execution
 `CVE-2026-156530 · CVSS 9.9`
@@ -85,6 +121,14 @@ gpt4free through 9.2.8 contains a missing authentication vulnerability in the PO
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156570)
 
+### 🟠 Google Messages RCS Attachment Zero-Click RCE Vulnerability
+
+A vulnerability in how Google Messages handles incoming RCS attachments allows chained weaknesses to achieve zero-click code execution inside the app on Android devices.
+
+**Do:** Update Google Messages to the latest patched version.
+
+[The Hacker News](https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html) · [The Hacker News](https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html)
+
 ### 🟠 HeadlessX Default Credentials Vulnerability
 `CVE-2026-156301 · CVSS 9.8 · EPSS 0.01`
 
@@ -103,6 +147,15 @@ Floci versions 1.5.8 up to 2.7.0 contain a path traversal vulnerability in Lambd
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156317)
 
+### 🟠 Silver Fox Threat Group Targets Belarus with ValleyRAT
+`exploited`
+
+The Silver Fox threat actor has been observed targeting Belarus via Telegram phishing campaigns to deploy the ValleyRAT remote access trojan.
+
+**Do:** Block known indicators of compromise for ValleyRAT and train users against Telegram-based phishing lures.
+
+[The Hacker News](https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html)
+
 ### 🟠 Eurostar Discloses Data Breach via Third-Party Supplier
 
 European railway operator Eurostar disclosed a data breach affecting customer personal and travel information following a security incident at a third-party software provider.
@@ -114,7 +167,7 @@ European railway operator Eurostar disclosed a data breach affecting customer pe
 
 Cryptocurrency exchange Coinbase reported that attackers who breached identity verification provider AU10TIX stole customer KYC verification information.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/)
 
 ### 🟠 Nestlé Data Breach Exposes Over 1 Million Accounts
 `exploited`
@@ -284,7 +337,7 @@ Quest Diagnostics confirmed a data breach impacting approximately 2.45 million i
 
 **Do:** Notify potentially impacted individuals and review internal access controls.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/) · [SecurityWeek](https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/) · [SecurityWeek](https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/) · [SecurityWeek](https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/) · [SecurityWeek](https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/) · [The Record](https://therecord.media/quest-cyberattack-data-sec)
 
 ### 🟠 IBM Netezza Appliance CallHome and NPS Format String RCE
 `CVE-2026-128891 · CVSS 9.8`
