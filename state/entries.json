@@ -1,5 +1,201 @@
 [
  {
+  "key": "rss:https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+  "tier": "act",
+  "score": 77,
+  "headline": "Apple Patches MobileBackup Zero-Day Exploit",
+  "tldr": "Apple released iOS and iPadOS updates addressing CVE-2026-145459 in MobileBackup, suspected of exploitation in targeted attacks via malicious SQLite databases.",
+  "action": "Update Apple devices to the latest iOS and iPadOS versions.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": false,
+  "cves": [
+   "CVE-2026-145459"
+  ],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+   }
+  ],
+  "first_seen": "2026-12-22T06:49:52+00:00",
+  "updated": "2026-12-22T06:49:52+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+  "tier": "act",
+  "score": 74,
+  "headline": "Microsoft Links Ivanti Credential Abuse to Storm-3429",
+  "tldr": "Microsoft disclosed an AI-assisted campaign tracked as Storm-3429 targeting Ivanti service principals and application integrations under Entra ID tenants.",
+  "action": "Audit Entra ID tenants for unauthorized application integrations and service principal modifications.",
+  "category": "exploitation",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "ivanti",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+   }
+  ],
+  "first_seen": "2026-12-22T06:49:52+00:00",
+  "updated": "2026-12-22T06:49:52+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+  "tier": "watch",
+  "score": 69,
+  "headline": "ClickDimensions Platform Offline After App Secrets Abuse",
+  "tldr": "Marketing automation platform Click took its service offline following unauthorized abuse of customer application secrets across 18 tenants.",
+  "action": "Rotate customer application secrets and review tenant activity logs if using Click.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+   }
+  ],
+  "first_seen": "2026-12-22T06:49:52+00:00",
+  "updated": "2026-12-22T06:49:52+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-156964",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Khoj VNC Default Configuration Remote Root Execution",
+  "tldr": "Khoj 1.42.0 before 2.0.0 exposes VNC port 5900 with a hard-coded password and passwordless sudo, allowing unauthenticated remote root code execution.",
+  "action": "Upgrade Khoj to 2.0.0 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-156964"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "sudo",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156964"
+   }
+  ],
+  "first_seen": "2026-12-22T06:49:52+00:00",
+  "updated": "2026-12-22T06:49:52+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-156925",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Ikaros Spring Boot Actuator Missing Authentication",
+  "tldr": "Ikaros 0.11.0 before 1.2.7 has a missing authentication flaw allowing unauthenticated access to Spring Boot Actuator endpoints, exposing plaintext super-master passwords.",
+  "action": "Upgrade Ikaros to 1.2.7 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-156925"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156925"
+   }
+  ],
+  "first_seen": "2026-12-22T06:49:52+00:00",
+  "updated": "2026-12-22T06:49:52+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-156935",
+  "tier": "watch",
+  "score": 59,
+  "headline": "SModelS DatabaseServer Eval Injection RCE",
+  "tldr": "SModelS before 3.3.0 contains an eval injection vulnerability in DatabaseServer.lookUpResult(), allowing unauthenticated attackers to execute code via crafted query packets.",
+  "action": "Upgrade SModelS to 3.3.0 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-156935"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156935"
+   }
+  ],
+  "first_seen": "2026-12-22T06:49:52+00:00",
+  "updated": "2026-12-22T06:49:52+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-157031",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Redis-commander Missing Authentication Flaw",
+  "tldr": "Redis-commander 0.7.0 before 1.0.2 has a missing authentication vulnerability in createApp() when SSO JWT is configured without static credentials, allowing full database access.",
+  "action": "Upgrade Redis-commander to 1.0.2 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-157031"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157031"
+   }
+  ],
+  "first_seen": "2026-12-22T06:49:52+00:00",
+  "updated": "2026-12-22T06:49:52+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-157032",
+  "tier": "watch",
+  "score": 59,
+  "headline": "OpenSign OTP Brute-Force Account Takeover Flaw",
+  "tldr": "OpenSign before 3.3.1 lacks rate limiting on the AuthLoginAsMail function, allowing attackers to brute-force 4-digit OTPs and take over administrator accounts.",
+  "action": "Upgrade OpenSign to 3.3.1 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-157032"
+  ],
+  "cvss": 9.3,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157032"
+   }
+  ],
+  "first_seen": "2026-12-22T06:49:52+00:00",
+  "updated": "2026-12-22T06:49:52+00:00"
+ },
+ {
   "key": "rss:https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
   "tier": "act",
   "score": 74,
@@ -15512,29 +15708,6 @@
   ],
   "first_seen": "2026-11-22T09:55:02+00:00",
   "updated": "2026-11-22T09:55:02+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets",
-  "tier": "watch",
-  "score": 66,
-  "headline": "Rackspace Spot Cloud Platform Breach Exposes Kubernetes Secrets",
-  "tldr": "Rackspace notified customers that compromised credentials led to a breach of its Rackspace Spot platform, enabling attackers to deploy unauthorized workloads and access Kubernetes secrets in customer clusters.",
-  "action": "Audit Rackspace Spot environments, rotate compromised credentials, and check Kubernetes clusters for unauthorized workloads.",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "kubernetes",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/"
-   }
-  ],
-  "first_seen": "2026-11-22T02:19:04+00:00",
-  "updated": "2026-11-22T02:19:04+00:00"
  },
  {
   "key": "rss:https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database",
