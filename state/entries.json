@@ -1,5 +1,497 @@
 [
  {
+  "key": "ghsa:GHSA-6454-5x88-m6jw",
+  "tier": "act",
+  "score": 75,
+  "headline": "vm2 Host Promise Species Handling Sandbox Escape",
+  "tldr": "vm2 fails to sanitize rejection reasons on host-realm promises returned by exposed async APIs, allowing sandbox escape and RCE.",
+  "action": "Update vm2 or migrate away from unsupported vm2 packages.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-93606"
+  ],
+  "cvss": 10.0,
+  "epss": 0.00518,
+  "watch": "",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-6454-5x88-m6jw"
+   }
+  ],
+  "first_seen": "2026-12-22T21:32:39+00:00",
+  "updated": "2026-12-22T21:32:39+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-j89j-5m6r-cr2q",
+  "tier": "act",
+  "score": 75,
+  "headline": "vm2 Nullish this-receiver Host Function Sandbox Escape",
+  "tldr": "When host functions are called without a receiver in sloppy mode, vm2 passes the host global object back, allowing sandboxed scripts to access process and execute host commands.",
+  "action": "Ensure all exposed host functions use strict mode or update vm2.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-93603"
+  ],
+  "cvss": 10.0,
+  "epss": 0.00528,
+  "watch": "",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-j89j-5m6r-cr2q"
+   }
+  ],
+  "first_seen": "2026-12-22T21:32:39+00:00",
+  "updated": "2026-12-22T21:32:39+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-156911",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Edimax BR-6428nS formUpload Signature Verification Flaw",
+  "tldr": "Edimax BR-6428nS 1.16 contains a remote code execution vulnerability in the formUpload function of /bin/webs due to improper cryptographic signature verification.",
+  "action": "Apply vendor patches or replace vulnerable Edimax routers.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-156911"
+  ],
+  "cvss": 10.0,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156911"
+   }
+  ],
+  "first_seen": "2026-12-22T21:32:39+00:00",
+  "updated": "2026-12-22T21:32:39+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-157914",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Lucee Admin.cfc Missing Authentication RCE Flaw",
+  "tldr": "Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 contains a missing authentication vulnerability in Admin.cfc invoke() allowing unauthenticated attackers to create scheduled tasks and execute code.",
+  "action": "Upgrade Lucee to version 5.4.4.22, 6.0.1.1, or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-157914"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157914"
+   }
+  ],
+  "first_seen": "2026-12-22T21:32:39+00:00",
+  "updated": "2026-12-22T21:32:39+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-119015",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Adobe Experience Manager Forms Code Injection Flaw",
+  "tldr": "Adobe Experience Manager Forms is affected by an Improper Control of Generation of Code vulnerability that allows low-privileged attackers to execute arbitrary code.",
+  "action": "Apply the latest security updates from Adobe.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-119015"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119015"
+   }
+  ],
+  "first_seen": "2026-12-22T21:32:39+00:00",
+  "updated": "2026-12-22T21:32:39+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-119016",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Adobe Experience Manager Forms Deserialization Flaw",
+  "tldr": "Adobe Experience Manager Forms is affected by a Deserialization of Untrusted Data vulnerability that allows low-privileged attackers to execute arbitrary code.",
+  "action": "Apply the latest security updates from Adobe.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-119016"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119016"
+   }
+  ],
+  "first_seen": "2026-12-22T21:32:39+00:00",
+  "updated": "2026-12-22T21:32:39+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-156255",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Linksys Velop LN1100 container.cgi Path Traversal Flaw",
+  "tldr": "Linksys Velop LN1100 1.0.9.216616 contains a path traversal vulnerability in /cgi-bin/container.cgi via the c_name argument, with public exploits available.",
+  "action": "Apply firmware updates or restrict access to the web interface.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-156255"
+  ],
+  "cvss": 9.9,
+  "epss": 0.01165,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156255"
+   }
+  ],
+  "first_seen": "2026-12-22T21:32:39+00:00",
+  "updated": "2026-12-22T21:32:39+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-157089",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Four-Faith F-NR100 Hard-Coded Credentials Flaw",
+  "tldr": "Four-Faith F-NR100 2.0 contains hard-coded credentials that can be exploited remotely, with public exploits available.",
+  "action": "Change default credentials and restrict management interface access.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-157089"
+  ],
+  "cvss": 10.0,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157089"
+   }
+  ],
+  "first_seen": "2026-12-22T21:32:39+00:00",
+  "updated": "2026-12-22T21:32:39+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-cj6c-8r52-wgg4",
+  "tier": "watch",
+  "score": 67,
+  "headline": "AbstractIntegratedModule P2P Layer Pickle Deserialization",
+  "tldr": "AbstractIntegratedModule has a pre-auth deserialization vulnerability in its P2P layer where pickle.loads() is called before signature verification.",
+  "action": "Upgrade AbstractIntegratedModule to a patched version.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-97386"
+  ],
+  "cvss": 9.2,
+  "epss": 0.00989,
+  "watch": "",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-cj6c-8r52-wgg4"
+   }
+  ],
+  "first_seen": "2026-12-22T21:32:39+00:00",
+  "updated": "2026-12-22T21:32:39+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-f4gj-9m66-8rcx",
+  "tier": "watch",
+  "score": 67,
+  "headline": "OpenAM XACML Policy Import Remote Code Execution",
+  "tldr": "OpenAM's XACML policy import endpoint instantiates arbitrary classes from attacker-controlled XML without an allowlist, leading to RCE.",
+  "action": "Upgrade OpenAM entitlements component to a patched version.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-63468"
+  ],
+  "cvss": 9.1,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-f4gj-9m66-8rcx"
+   }
+  ],
+  "first_seen": "2026-12-22T21:32:39+00:00",
+  "updated": "2026-12-22T21:32:39+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-jg5c-8mvg-5wph",
+  "tier": "watch",
+  "score": 67,
+  "headline": "pnpm v12 Global Virtual Store Path Traversal Flaw",
+  "tldr": "On the Rust pnpm v12 install path, a dependency's version string is copied verbatim into the store path without traversal checks, allowing files to be written outside the store.",
+  "action": "Upgrade pnpm to a patched version.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-145650"
+  ],
+  "cvss": 10.0,
+  "epss": 0.01372,
+  "watch": "",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-jg5c-8mvg-5wph"
+   }
+  ],
+  "first_seen": "2026-12-22T21:32:39+00:00",
+  "updated": "2026-12-22T21:32:39+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Dicker Data Confirms Microsoft Cloud CSP Breach",
+  "tldr": "Dicker Data confirmed that hackers breached its Microsoft Cloud Solution Provider management environments and accessed several tenancies.",
+  "action": "Audit Microsoft CSP tenancies and review access logs for unauthorized activity.",
+  "category": "breach",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+   }
+  ],
+  "first_seen": "2026-12-22T21:32:39+00:00",
+  "updated": "2026-12-22T21:32:39+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Guitar Center Discloses Black Friday Payment Card Breach",
+  "tldr": "Guitar Center disclosed a cyberattack on its e-commerce system on November 27 that compromised payment card info for 4.3 million individuals.",
+  "action": "Monitor payment cards for fraudulent activity and review e-commerce security controls.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach"
+   }
+  ],
+  "first_seen": "2026-12-22T21:32:39+00:00",
+  "updated": "2026-12-22T21:32:39+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+  "tier": "watch",
+  "score": 61,
+  "headline": "W3C Resets Passwords After HTML Validator Breach",
+  "tldr": "The World Wide Web Consortium reset all account passwords after an attacker broke into its network via a public HTML validator and copied hashed passwords.",
+  "action": "Reset passwords if you maintain an account on W3C systems.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+   }
+  ],
+  "first_seen": "2026-12-22T21:32:39+00:00",
+  "updated": "2026-12-22T21:32:39+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-156546",
+  "tier": "watch",
+  "score": 59,
+  "headline": "OpenStack meta-operator Privilege Escalation Flaw",
+  "tldr": "An authenticated user with standard edit or admin rights in one project can create a matching resource that causes the meta-operator to rewrite cluster-wide role bindings and admission webhook configurations.",
+  "action": "Upgrade OpenStack meta-operator to the latest patched version.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-156546"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156546"
+   }
+  ],
+  "first_seen": "2026-12-22T21:32:39+00:00",
+  "updated": "2026-12-22T21:32:39+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-157933",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Hanko LinkAccount Improper Authentication Flaw",
+  "tldr": "Hanko before 3.1.0 contains an improper authentication vulnerability in LinkAccount() that skips email verification for OAuth/OIDC logins, allowing account takeover.",
+  "action": "Upgrade Hanko to version 3.1.0 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-157933"
+  ],
+  "cvss": 9.3,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157933"
+   }
+  ],
+  "first_seen": "2026-12-22T21:32:39+00:00",
+  "updated": "2026-12-22T21:32:39+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-158189",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Multicluster Global Hub Initialization Privilege Escalation",
+  "tldr": "A tenant-created MulticlusterGlobalHub or MulticlusterGlobalHubAgent can cause ServiceAccounts in the tenant's namespace to receive broad cluster permissions.",
+  "action": "Upgrade Multicluster Global Hub to a patched version.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-158189"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158189"
+   }
+  ],
+  "first_seen": "2026-12-22T21:32:39+00:00",
+  "updated": "2026-12-22T21:32:39+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-158192",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Agent Sandbox Router Unauthenticated Cross-Namespace Access",
+  "tldr": "In allow-all configurations, a caller reaching the Agent Sandbox router can name another tenant's sandbox and proxy requests into it, bypassing network isolation.",
+  "action": "Review and update Agent Sandbox router configurations.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-158192"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158192"
+   }
+  ],
+  "first_seen": "2026-12-22T21:32:39+00:00",
+  "updated": "2026-12-22T21:32:39+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-5hgj-6j53-p729",
+  "tier": "watch",
+  "score": 59,
+  "headline": "OpenAM Groovy Script Sandbox Escape RCE Flaw",
+  "tldr": "OpenAM sandboxes Groovy scripts using a runtime-only interceptor, allowing compile-time AST annotations to execute arbitrary code during script validation.",
+  "action": "Restrict script validation/creation rights and apply patches.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-62261"
+  ],
+  "cvss": 9.9,
+  "epss": 0.01072,
+  "watch": "",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-5hgj-6j53-p729"
+   }
+  ],
+  "first_seen": "2026-12-22T21:32:39+00:00",
+  "updated": "2026-12-22T21:32:39+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/uk-labor-party-data-breach",
+  "tier": "watch",
+  "score": 53,
+  "headline": "UK Labour Party Confirms Member Data Accessed",
+  "tldr": "The UK Labour Party confirmed in an email to members that personal data belonging to members and supporters was compromised in a cyber incident.",
+  "action": "Notify affected members and review internal access controls.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/uk-labor-party-data-breach"
+   }
+  ],
+  "first_seen": "2026-12-22T21:32:39+00:00",
+  "updated": "2026-12-22T21:32:39+00:00"
+ },
+ {
   "key": "rss:https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
   "tier": "watch",
   "score": 69,
@@ -147,13 +639,14 @@
   "key": "rss:https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
   "tier": "act",
   "score": 77,
-  "headline": "Apple Patches MobileBackup Zero-Day Exploit",
+  "headline": "Now exploited: Apple Patches MobileBackup Zero-Day Exploit",
   "tldr": "Apple released iOS and iPadOS updates addressing CVE-2026-145459 in MobileBackup, suspected of exploitation in targeted attacks via malicious SQLite databases.",
   "action": "Update Apple devices to the latest iOS and iPadOS versions.",
   "category": "vulnerability",
   "exploited": true,
-  "kev": false,
+  "kev": true,
   "cves": [
+   "CVE-2026-138442",
    "CVE-2026-145459"
   ],
   "cvss": null,
@@ -171,10 +664,22 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
+   },
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+   },
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+   },
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
    }
   ],
   "first_seen": "2026-12-22T06:49:52+00:00",
-  "updated": "2026-12-22T15:56:42+00:00"
+  "updated": "2026-12-22T21:32:39+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
@@ -396,10 +901,14 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/"
    }
   ],
   "first_seen": "2026-12-21T23:05:38+00:00",
-  "updated": "2026-12-21T23:05:38+00:00"
+  "updated": "2026-12-22T21:32:39+00:00"
  },
  {
   "key": "rss:https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies",
@@ -542,10 +1051,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
    }
   ],
   "first_seen": "2026-12-21T15:43:17+00:00",
-  "updated": "2026-12-21T15:43:17+00:00"
+  "updated": "2026-12-22T21:32:39+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
@@ -15803,29 +16316,6 @@
   ],
   "first_seen": "2026-11-22T23:39:15+00:00",
   "updated": "2026-11-23T20:19:04+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach",
-  "tier": "watch",
-  "score": 61,
-  "headline": "Cleverbridge Data Breach Exposes Credit Card Numbers and CVVs",
-  "tldr": "E-commerce platform Cleverbridge suffered a data breach exposing customer payment card information, including credit card numbers and CVV security codes.",
-  "action": "Review statements for unauthorized transactions if you made purchases via Cleverbridge.",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/"
-   }
-  ],
-  "first_seen": "2026-11-22T17:53:02+00:00",
-  "updated": "2026-11-22T17:53:02+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
