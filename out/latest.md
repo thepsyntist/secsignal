@@ -11,7 +11,7 @@ Apple released iOS and iPadOS updates addressing CVE-2026-145459 in MobileBackup
 
 **Do:** Update Apple devices to the latest iOS and iPadOS versions.
 
-[The Hacker News](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html)
+[The Hacker News](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html) · [SecurityWeek](https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/)
 
 ### 🔴 Microsoft Links Ivanti Credential Abuse to Storm-3429
 `exploited`
@@ -22,6 +22,15 @@ Microsoft disclosed an AI-assisted campaign tracked as Storm-3429 targeting Ivan
 
 [The Hacker News](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html)
 
+### 🟠 PyMilvus PyPI Package Version 3.0.6 Ships With Credential Stealer
+`exploited`
+
+Version 3.0.6 of the PyMilvus Python SDK on PyPI was found shipping with a credential stealer via its release pipeline.
+
+**Do:** Audit environments for PyMilvus version 3.0.6 and rotate exposed developer credentials.
+
+[The Hacker News](https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html)
+
 ### 🟠 ClickDimensions Platform Offline After App Secrets Abuse
 `exploited`
 
@@ -31,6 +40,32 @@ Marketing automation platform Click took its service offline following unauthori
 
 [The Hacker News](https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html)
 
+### 🟠 Red Hat OpenShift AI Privilege Escalation Flaw
+`CVE-2026-11599 · CVSS 9.9`
+
+A flaw in Red Hat OpenShift AI odh-model-controller allows users with standard edit permissions to escalate privileges to cluster-admin by setting a malicious URL annotation.
+
+**Do:** Update Red Hat OpenShift AI to the latest patched version.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-11599)
+
+### 🟠 USPS Confirms Cyberattack Claimed by The Cabal Extortion Group
+`exploited`
+
+The United States Postal Service confirmed a cyberattack after extortion group The Cabal claimed to have stolen customer, employee, and financial data.
+
+**Do:** Monitor USPS communications and follow internal security advisories if interacting with postal services.
+
+[The Record](https://therecord.media/usps-contained-cyberattack-after-suspicious-activity) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/)
+
+### 🟠 OpenWrt Patches Critical uhttpd Web Interface Authentication Flaw
+
+OpenWrt released version 25.12.7 to fix a critical vulnerability in uhttpd allowing unauthenticated root command execution.
+
+**Do:** Upgrade OpenWrt to version 25.12.7 immediately.
+
+[The Hacker News](https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html)
+
 ### 🟠 Khoj VNC Default Configuration Remote Root Execution
 `CVE-2026-156964 · CVSS 9.8`
 
@@ -39,6 +74,22 @@ Khoj 1.42.0 before 2.0.0 exposes VNC port 5900 with a hard-coded password and pa
 **Do:** Upgrade Khoj to 2.0.0 or later.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156964)
+
+### 🟠 Cyberattack Disrupst Major Russian Pharmacy Chains
+`exploited`
+
+Four major Russian pharmacy chains suspended operations following a suspected cyberattack, disrupting prescription pickups and online orders.
+
+[The Record](https://therecord.media/russia-pharmacies-cyberattack-outage)
+
+### 🟠 AdvancedMD Takes Cloud Platform Offline After Cyberattack
+`exploited`
+
+AdvancedMD took its cloud healthcare platform offline after detecting unauthorized activity, impacting US medical practices.
+
+**Do:** Check AdvancedMD status and follow vendor guidance before restoring connectivity.
+
+[SecurityWeek](https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/)
 
 ### 🟠 Ikaros Spring Boot Actuator Missing Authentication
 `CVE-2026-156925 · CVSS 9.8`
@@ -94,7 +145,7 @@ Ivanti suspended its cloud-hosted IT Service Management service after attackers 
 
 **Do:** Audit Microsoft 365 environments for unauthorized access and rotate credentials shared with Ivanti Cloud ITSM.
 
-[The Hacker News](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html)
+[The Hacker News](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html) · [SecurityWeek](https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/)
 
 ### 🔴 Floci CodeBuild Emulation Privilege Escalation Flaw
 `CVE-2026-156316 · CVSS 9.8 · EPSS 0.01`
@@ -248,7 +299,7 @@ Cryptocurrency exchange Coinbase reported that attackers who breached identity v
 
 Attackers breached Swiss food and beverage giant Nestlé, stealing email addresses and personal information of more than 1 million accounts.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/) · [SecurityWeek](https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/)
 
 ### 🟠 Cyberattack Disrupts Libyan State-Owned Telecom LTT
 `exploited`
@@ -264,7 +315,7 @@ British tax agency HMRC disclosed a 2023 data breach affecting 8.5 million peopl
 
 **Do:** Ensure all Oracle WebLogic instances and enterprise software are fully patched against known vulnerabilities.
 
-[SecurityWeek](https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/)
+[SecurityWeek](https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/) · [The Record](https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism)
 
 ### 🟠 Guard Core Authentication Bypass Vulnerability
 `CVE-2026-156537 · CVSS 9.3`
@@ -1777,44 +1828,4 @@ Germany's BSI hijacked command-and-control channels of the Keenadu supply-chain 
 **Do:** Audit inventory for uncertified low-cost Android devices and block network traffic associated with Keenadu C2.
 
 [The Hacker News](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html) · [The Record](https://therecord.media/germany-android-malware-infection)
-
-## 2026-12-15
-
-### 🟠 Vulnerability Exploited in Chrome Among 347 Fixed by Apple
-`exploited`
-
-Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .
-
-[SecurityWeek](https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/)
-
-### 🟠 US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days
-`exploited`
-
-Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek .
-
-[SecurityWeek](https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/)
-
-### 🟠 Barnes & Noble discloses data breach exposing customer info
-
-US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/)
-
-### 🟠 Hackers poison Popup Maker plugin feed to backdoor WordPress websites
-
-Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/)
-
-### 🟠 Official Windows Mailbird installer compromised to push malware
-
-An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/)
-
-### 🟠 G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities
-
-This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Cyber incidents affecting SMEs can disrupt business operations, harm economic stability, and reduce organizational resili
-
-[CISA Advisories](https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises)
 
