@@ -1,5 +1,82 @@
 [
  {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks",
+  "tier": "act",
+  "score": 90,
+  "headline": "ServiceNow AI Platform Sandbox Escape Zero-Day Exploited",
+  "tldr": "ServiceNow warned of a critical sandbox escape zero-day vulnerability in its AI Platform being exploited in the wild, allowing unauthenticated remote code execution.",
+  "action": "Apply emergency patches provided by ServiceNow immediately.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+   }
+  ],
+  "first_seen": "2026-12-23T11:37:05+00:00",
+  "updated": "2026-12-23T11:37:05+00:00"
+ },
+ {
+  "key": "rss:https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Trellix Patches Critical HX Appliance Flaws",
+  "tldr": "Trellix patched three critical vulnerabilities in its HX appliance line, with potential links to zero-day attacks.",
+  "action": "Update Trellix HX appliances to the latest patched versions.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+   }
+  ],
+  "first_seen": "2026-12-23T11:37:05+00:00",
+  "updated": "2026-12-23T11:37:05+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Voya Financial Data Breach Exposes Advisor Personal Data",
+  "tldr": "Voya Financial disclosed a data breach after attackers accessed two online portals in October and stole personal data, including Social Security numbers, of financial advisors.",
+  "action": "Monitor accounts and review access logs for Voya portals.",
+  "category": "breach",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
+   }
+  ],
+  "first_seen": "2026-12-23T11:37:05+00:00",
+  "updated": "2026-12-23T11:37:05+00:00"
+ },
+ {
   "key": "nvd:CVE-2026-157164",
   "tier": "act",
   "score": 72,
@@ -897,10 +974,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
    }
   ],
   "first_seen": "2026-12-22T06:49:52+00:00",
-  "updated": "2026-12-22T06:49:52+00:00"
+  "updated": "2026-12-23T11:37:05+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
@@ -16460,29 +16541,6 @@
   ],
   "first_seen": "2026-11-23T20:19:04+00:00",
   "updated": "2026-11-23T20:19:04+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited",
-  "tier": "act",
-  "score": 82,
-  "headline": "Cisco Expressway RCE Flaw Actively Exploited",
-  "tldr": "CISA added a critical Cisco Expressway RCE vulnerability to its KEV catalog after confirming active exploitation in the wild.",
-  "action": "Apply the latest security updates from Cisco immediately.",
-  "category": "exploitation",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "cisco",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/"
-   }
-  ],
-  "first_seen": "2026-11-23T07:51:04+00:00",
-  "updated": "2026-11-23T07:51:04+00:00"
  },
  {
   "key": "rss:https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices",
