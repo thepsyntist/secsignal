@@ -1,5 +1,203 @@
 [
  {
+  "key": "nvd:CVE-2026-157164",
+  "tier": "act",
+  "score": 72,
+  "headline": "CyberPanel Cloud API OS Command Injection Flaw",
+  "tldr": "usmannasir CyberPanel up to 1.9.1 contains a remote OS command injection vulnerability in the Cloud API highAvailability module. Public exploits are available.",
+  "action": "Upgrade CyberPanel or restrict access to the Cloud API.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": false,
+  "cves": [
+   "CVE-2026-157164"
+  ],
+  "cvss": 9.1,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157164"
+   }
+  ],
+  "first_seen": "2026-12-23T02:33:03+00:00",
+  "updated": "2026-12-23T02:33:03+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Sompo Japan Insurance Breach Exposes 27.57 Million Records",
+  "tldr": "Sompo Japan Insurance confirmed a cybersecurity incident may have exposed up to 27.57 million customer data records.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+   }
+  ],
+  "first_seen": "2026-12-23T02:33:03+00:00",
+  "updated": "2026-12-23T02:33:03+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-158243",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Kodbox Authentication Bypass Vulnerability",
+  "tldr": "Kodbox before 1.71.04 contains an authentication bypass via Host header spoofing in KodSSO::checkToken(), allowing unauthenticated attackers to access Adminer.",
+  "action": "Upgrade Kodbox to 1.71.04 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-158243"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158243"
+   }
+  ],
+  "first_seen": "2026-12-23T02:33:03+00:00",
+  "updated": "2026-12-23T02:33:03+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-158251",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Proxmox VE libpve-network-api-perl Command Injection Flaw",
+  "tldr": "Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability allowing SDN administrators to execute root commands.",
+  "action": "Upgrade Proxmox VE libpve-network-api-perl to 1.6.16 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-158251"
+  ],
+  "cvss": 9.4,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158251"
+   }
+  ],
+  "first_seen": "2026-12-23T02:33:03+00:00",
+  "updated": "2026-12-23T02:33:03+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-158278",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Outstatic Media Route Stored XSS Vulnerability",
+  "tldr": "Outstatic 1.5.0-canary.0 before 2.2.6 has a cross-site scripting vulnerability in the media route that can steal editor sessions and GitHub tokens via crafted files.",
+  "action": "Upgrade Outstatic to 2.2.6 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-158278"
+  ],
+  "cvss": 9.3,
+  "epss": null,
+  "watch": "github",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158278"
+   }
+  ],
+  "first_seen": "2026-12-23T02:33:03+00:00",
+  "updated": "2026-12-23T02:33:03+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-158271",
+  "tier": "watch",
+  "score": 59,
+  "headline": "rConfig Core and Pro Vue Template Injection Flaw",
+  "tldr": "rConfig Core 8.x before 8.3.10 and Pro 8.x before 8.5.1 contain a client-side Vue template injection vulnerability allowing script execution.",
+  "action": "Upgrade rConfig Core to 8.3.10+ and Pro to 8.5.1+.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-158271"
+  ],
+  "cvss": 9.3,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158271"
+   }
+  ],
+  "first_seen": "2026-12-23T02:33:03+00:00",
+  "updated": "2026-12-23T02:33:03+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-158298",
+  "tier": "watch",
+  "score": 59,
+  "headline": "ovos-tts-plugin-cotovia OS Command Injection Flaw",
+  "tldr": "ovos-tts-plugin-cotovia before 0.5.1a1 contains an OS command injection vulnerability via unsanitized spoken text passed to shell execution.",
+  "action": "Upgrade ovos-tts-plugin-cotovia to 0.5.1a1 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-158298"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158298"
+   }
+  ],
+  "first_seen": "2026-12-23T02:33:03+00:00",
+  "updated": "2026-12-23T02:33:03+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-158339",
+  "tier": "watch",
+  "score": 59,
+  "headline": "NASA F Prime CfdpManager Path Traversal Flaw",
+  "tldr": "NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the CFDP receive path allowing arbitrary file creation or overwriting.",
+  "action": "Upgrade NASA F Prime beyond version 4.4.2.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-158339"
+  ],
+  "cvss": 9.1,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158339"
+   }
+  ],
+  "first_seen": "2026-12-23T02:33:03+00:00",
+  "updated": "2026-12-23T02:33:03+00:00"
+ },
+ {
   "key": "ghsa:GHSA-6454-5x88-m6jw",
   "tier": "act",
   "score": 75,

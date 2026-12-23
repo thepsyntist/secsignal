@@ -2,6 +2,78 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-23
+
+### 🔴 CyberPanel Cloud API OS Command Injection Flaw
+`CVE-2026-157164 · CVSS 9.1 · exploited`
+
+usmannasir CyberPanel up to 1.9.1 contains a remote OS command injection vulnerability in the Cloud API highAvailability module. Public exploits are available.
+
+**Do:** Upgrade CyberPanel or restrict access to the Cloud API.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-157164)
+
+### 🟠 Sompo Japan Insurance Breach Exposes 27.57 Million Records
+`exploited`
+
+Sompo Japan Insurance confirmed a cybersecurity incident may have exposed up to 27.57 million customer data records.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/)
+
+### 🟠 Kodbox Authentication Bypass Vulnerability
+`CVE-2026-158243 · CVSS 9.8`
+
+Kodbox before 1.71.04 contains an authentication bypass via Host header spoofing in KodSSO::checkToken(), allowing unauthenticated attackers to access Adminer.
+
+**Do:** Upgrade Kodbox to 1.71.04 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158243)
+
+### 🟠 Proxmox VE libpve-network-api-perl Command Injection Flaw
+`CVE-2026-158251 · CVSS 9.4`
+
+Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability allowing SDN administrators to execute root commands.
+
+**Do:** Upgrade Proxmox VE libpve-network-api-perl to 1.6.16 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158251)
+
+### 🟠 Outstatic Media Route Stored XSS Vulnerability
+`CVE-2026-158278 · CVSS 9.3`
+
+Outstatic 1.5.0-canary.0 before 2.2.6 has a cross-site scripting vulnerability in the media route that can steal editor sessions and GitHub tokens via crafted files.
+
+**Do:** Upgrade Outstatic to 2.2.6 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158278)
+
+### 🟠 rConfig Core and Pro Vue Template Injection Flaw
+`CVE-2026-158271 · CVSS 9.3`
+
+rConfig Core 8.x before 8.3.10 and Pro 8.x before 8.5.1 contain a client-side Vue template injection vulnerability allowing script execution.
+
+**Do:** Upgrade rConfig Core to 8.3.10+ and Pro to 8.5.1+.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158271)
+
+### 🟠 ovos-tts-plugin-cotovia OS Command Injection Flaw
+`CVE-2026-158298 · CVSS 9.8`
+
+ovos-tts-plugin-cotovia before 0.5.1a1 contains an OS command injection vulnerability via unsanitized spoken text passed to shell execution.
+
+**Do:** Upgrade ovos-tts-plugin-cotovia to 0.5.1a1 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158298)
+
+### 🟠 NASA F Prime CfdpManager Path Traversal Flaw
+`CVE-2026-158339 · CVSS 9.1`
+
+NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the CFDP receive path allowing arbitrary file creation or overwriting.
+
+**Do:** Upgrade NASA F Prime beyond version 4.4.2.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158339)
+
 ## 2026-12-22
 
 ### 🔴 Now exploited: Apple Patches MobileBackup Zero-Day Exploit
