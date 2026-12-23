@@ -13,6 +13,60 @@ ServiceNow warned of a critical sandbox escape zero-day vulnerability in its AI 
 
 [SecurityWeek](https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/)
 
+### 🔴 Quantum CatDV Server SQL Injection Flaw
+`CVE-2026-156442 · EPSS 0.00 · CISA KEV`
+
+Quantum CatDV Server contains an SQL injection vulnerability allowing authenticated privileged users to impact confidentiality and integrity, now confirmed exploited in the wild.
+
+**Do:** Apply vendor mitigations for CVE-2026-156442 immediately.
+
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-156442)
+
+### 🔴 Quantum CatDV Server Authentication Bypass
+`CVE-2026-156441 · EPSS 0.01 · CISA KEV`
+
+Quantum CatDV Server contains a missing authentication vulnerability allowing remote unauthenticated attackers to create administrator accounts, now confirmed exploited in the wild.
+
+**Do:** Apply vendor mitigations for CVE-2026-156441 immediately.
+
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-156441)
+
+### 🔴 Six Apart Movable Type OS Command Injection Flaw
+`CVE-2026-125615 · EPSS 0.26 · CISA KEV`
+
+Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi, allowing remote unauthenticated attackers to execute arbitrary system commands, confirmed exploited in the wild.
+
+**Do:** Apply vendor mitigations for CVE-2026-125615 immediately.
+
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-125615)
+
+### 🔴 Six Apart Movable Type Information Disclosure Flaw
+`CVE-2026-144980 · EPSS 0.01 · CISA KEV`
+
+Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API, allowing remote unauthenticated attackers to obtain sensitive information, confirmed exploited in the wild.
+
+**Do:** Apply vendor mitigations for CVE-2026-144980 immediately.
+
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-144980)
+
+### 🔴 CISA Adds Four Exploited Vulnerabilities to KEV Catalog
+`CVE-2026-125615, CVE-2026-144980, CVE-2026-156441, CVE-2026-156442 · EPSS 0.26 · CISA KEV`
+
+CISA added four actively exploited vulnerabilities affecting Six Apart Movable Type and Quantum CatDV Server to its KEV catalog.
+
+**Do:** Review CISA KEV catalog additions and apply required mitigations.
+
+[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog)
+
+### 🔴 InsForge OAuth Authentication Bypass Flaw
+`CVE-2026-158879 · CVSS 9.3`
+
+InsForge through 2.3.5 contains an authentication bypass in findOrCreateThirdPartyUser() linking OAuth identities by unverified email, allowing persistent session hijacking.
+
+**Do:** Upgrade InsForge beyond version 2.3.5.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158879)
+
 ### 🔴 CyberPanel Cloud API OS Command Injection Flaw
 `CVE-2026-157164 · CVSS 9.1 · exploited`
 
@@ -21,6 +75,24 @@ usmannasir CyberPanel up to 1.9.1 contains a remote OS command injection vulnera
 **Do:** Upgrade CyberPanel or restrict access to the Cloud API.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-157164)
+
+### 🟠 DigiCert and Barnes & Noble Compromised via Third-Party Scripts
+`exploited`
+
+Third-party scripts used by DigiCert and Barnes & Noble were compromised to plant malicious code stealing payment card data.
+
+**Do:** Audit third-party script integrations and check for unauthorized external script execution.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/)
+
+### 🟠 Compromised News Sites Deploy DarkSword and Coruna Exploit Chains
+`exploited`
+
+A cluster of news sites, including Khaleej Times, was observed serving Coruna and DarkSword exploit chains to steal iPhone credentials and data.
+
+**Do:** Avoid visiting compromised news sites from vulnerable mobile devices and ensure iOS is fully updated.
+
+[The Hacker News](https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html)
 
 ### 🟠 Trellix Patches Critical HX Appliance Flaws
 `exploited`
@@ -36,7 +108,70 @@ Trellix patched three critical vulnerabilities in its HX appliance line, with po
 
 Sompo Japan Insurance confirmed a cybersecurity incident may have exposed up to 27.57 million customer data records.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/) · [SecurityWeek](https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/)
+
+### 🟠 Smart Gateways Smart Meter Gateway Default Credentials
+`CVE-2026-158779 · CVSS 9.8`
+
+Smart Gateways Smart Meter Gateway firmware through 2026120201 contains default administrative credentials (admin:smartgateways) that remain active after commissioning.
+
+**Do:** Change default credentials on Smart Gateways Smart Meter Gateway devices.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158779)
+
+### 🟠 Milvus Missing Authentication Configuration Flaw
+`CVE-2026-158813 · CVSS 9.8`
+
+Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleAlterConfig() allowing unauthenticated attackers to write arbitrary etcd configuration keys.
+
+**Do:** Upgrade Milvus to versions 2.6.25, 3.0.3, or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158813)
+
+### 🟠 tick-stock-panel Code Injection Flaw
+`CVE-2026-158897 · CVSS 9.8`
+
+tick-stock-panel before 0.1.86 contains a code injection vulnerability allowing unauthenticated attackers to bypass strategy code safety checks and execute arbitrary Python code.
+
+**Do:** Upgrade tick-stock-panel to version 0.1.86 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158897)
+
+### 🟠 IBM Verify and Security Verify Access Command Injection
+`CVE-2026-125351 · CVSS 9.8`
+
+IBM Verify Identity Access 11.0-11.0.3.2 Interim Fix 001 and Security Verify Access 10.0-10.0.9.4 Interim Fix 001 contain a template engine command injection vulnerability.
+
+**Do:** Apply IBM interim fixes and patches.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125351)
+
+### 🟠 IBM Verify and Security Verify Access Deserialization Flaw
+`CVE-2026-16995 · CVSS 9.0`
+
+IBM Security Verify Access and Verify Identity Access Appliance versions contain an unsafe Java object deserialization vulnerability allowing remote code execution.
+
+**Do:** Apply IBM patches for CVE-2026-16995.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-16995)
+
+### 🟠 IBM Verify and Security Verify Access Auth Bypass Flaw
+`CVE-2026-17205 · CVSS 9.8`
+
+IBM Security Verify Access and Verify Identity Access Appliance versions contain an authentication bypass vulnerability due to improper authentication and certificate validation.
+
+**Do:** Apply IBM patches for CVE-2026-17205.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-17205)
+
+### 🟠 goshs Missing Authentication Command Execution Flaw
+`CVE-2026-158987 · CVSS 9.8`
+
+goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard allowing unauthenticated command execution when basic auth credentials are empty.
+
+**Do:** Upgrade goshs to version 2.1.9 or later and ensure credentials are set.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158987)
 
 ### 🟠 Kodbox Authentication Bypass Vulnerability
 `CVE-2026-158243 · CVSS 9.8`
@@ -56,6 +191,23 @@ Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injectio
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158251)
 
+### 🟠 MongoDB Ops Manager Admin Password Reset Vulnerability
+`CVE-2026-155101 · EPSS 0.00`
+
+A critical flaw (CVE-2026-155101) in MongoDB Ops Manager allows unauthenticated attackers to reset admin passwords on installations with self-registration enabled.
+
+**Do:** Disable self-registration in MongoDB Ops Manager and apply vendor patches immediately.
+
+[The Hacker News](https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html)
+
+### 🟠 Grafana SQL Expressions Critical Arbitrary Code Execution Flaw
+
+A critical vulnerability in Grafana allows users with the Viewer role or unauthenticated visitors to execute arbitrary code as the Grafana process.
+
+**Do:** Upgrade Grafana to patched versions immediately.
+
+[The Hacker News](https://thehackernews.com/2026/12/grafana-patches-critical-sql.html)
+
 ### 🟠 Outstatic Media Route Stored XSS Vulnerability
 `CVE-2026-158278 · CVSS 9.3`
 
@@ -65,6 +217,51 @@ Outstatic 1.5.0-canary.0 before 2.2.6 has a cross-site scripting vulnerability i
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158278)
 
+### 🟠 itch.io Discloses Data Breach Affecting Early Accounts
+`exploited`
+
+Indie game marketplace itch.io disclosed a data breach involving account information registered before April 2015 and older server source code.
+
+**Do:** Review accounts for potential credential reuse if registered prior to April 2015.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/)
+
+### 🟠 Fidelity International UK Reports Data Breach
+`exploited`
+
+The British arm of Fidelity International reported a data breach amid a wave of cyber incidents targeting UK investment platforms.
+
+**Do:** Monitor UK investment account security.
+
+[The Record](https://therecord.media/fidelity-uk-investment-platform-data-breach)
+
+### 🟠 Cegid Investigates Security Incident Affecting Services
+`exploited`
+
+Accounting and payroll software provider Cegid is investigating a security incident affecting two of its services.
+
+**Do:** Monitor Cegid software deployments for security advisories.
+
+[The Record](https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm)
+
+### 🟠 Gaming and Software Download Sites Compromised to Deliver Malware
+`exploited`
+
+An operator used an AI-powered pentesting tool to compromise five gaming and software download sites, replacing legitimate downloads with remote access malware.
+
+**Do:** Audit software and game downloads from affected sites for malware.
+
+[The Hacker News](https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html)
+
+### 🟠 Redis Confirms Unauthorized Access Using Stolen Credentials
+`exploited`
+
+Redis confirmed that credentials exposed in a recent breach of its development systems were used to gain unauthorized access.
+
+**Do:** Rotate all internal development credentials and audit access logs.
+
+[The Hacker News](https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html)
+
 ### 🟠 Voya Financial Data Breach Exposes Advisor Personal Data
 
 Voya Financial disclosed a data breach after attackers accessed two online portals in October and stole personal data, including Social Security numbers, of financial advisors.
@@ -72,6 +269,24 @@ Voya Financial disclosed a data breach after attackers accessed two online porta
 **Do:** Monitor accounts and review access logs for Voya portals.
 
 [SecurityWeek](https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/)
+
+### 🟠 IBM Verify and Security Verify Access Crypto Flaw
+`CVE-2026-13261 · CVSS 9.1`
+
+IBM Security Verify Access and Verify Identity Access in certain configurations provide weaker than expected cryptographic validation.
+
+**Do:** Apply official IBM updates and review cryptographic configurations.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-13261)
+
+### 🟠 Sandboxed Containers Operator PeerPod API Authorization Flaw
+`CVE-2026-158191 · CVSS 9.9`
+
+Sandboxed Containers Operator PeerPod API contains a potential authorization concern where tenant-controlled references may be processed by a reconciler beyond the tenant namespace.
+
+**Do:** Review Sandboxed Containers Operator configuration and updates.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158191)
 
 ### 🟠 rConfig Core and Pro Vue Template Injection Flaw
 `CVE-2026-158271 · CVSS 9.3`
@@ -99,6 +314,14 @@ NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the 
 **Do:** Upgrade NASA F Prime beyond version 4.4.2.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158339)
+
+### 🟠 DNSSEC Validation Flaw Affects BIND, Knot Resolver, and PowerDNS
+
+A DNSSEC validation flaw in BIND, Knot Resolver, and PowerDNS Recursor allows resolvers to authenticate forged answers for nonexistent names.
+
+**Do:** Apply patches for BIND, Knot Resolver, and PowerDNS Recursor.
+
+[The Hacker News](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)
 
 ## 2026-12-22
 
@@ -296,7 +519,7 @@ The World Wide Web Consortium reset all account passwords after an attacker brok
 
 **Do:** Reset passwords if you maintain an account on W3C systems.
 
-[The Hacker News](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html)
+[The Hacker News](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/)
 
 ### 🟠 Cyberattack Disrupst Major Russian Pharmacy Chains
 `exploited`
@@ -1488,239 +1711,4 @@ LPD-MAX LPD-503 devices have an exposed dangerous method or function vulnerabili
 **Do:** Restrict network access to LPD-503 devices and isolate management interfaces.
 
 [CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04)
-
-## 2026-12-16
-
-### 🔴 Cisco ASA and FTD VPN Web Server Heap Buffer Overflow (CVE-2026-131524)
-`CVE-2026-131524 · CVSS 10.0 · CISA KEV`
-
-A heap-based buffer overflow in the VPN web server of Cisco Secure Firewall ASA and FTD allows unauthenticated remote attackers to execute code as root via crafted HTTP requests. Exploitation has been confirmed via CISA KEV.
-
-**Do:** Apply Cisco updates immediately to affected ASA and FTD devices and check for signs of compromise.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-131524) · [The Hacker News](https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/) · [SecurityWeek](https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/)
-
-### 🔴 SAP NetWeaver AS ABAP Authentication Bypass Exploited in Wild (CVE-2026-120017)
-`CVE-2026-120017 · EPSS 0.00 · CISA KEV`
-
-An improper signature verification flaw in SAP NetWeaver AS ABAP and ABAP Platform allows unauthenticated attackers to impersonate privileged accounts and achieve full system compromise. Threat actors are actively exploiting it in the wild.
-
-**Do:** Apply the vendor patch released by SAP immediately and audit for unauthorized privileged sessions.
-
-[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html) · [SecurityWeek](https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-120017) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/)
-
-### 🔴 Fortinet FortiWeb GUI Path Traversal Actively Exploited (CVE-2026-142383)
-`CVE-2026-142383 · EPSS 0.02 · CISA KEV`
-
-A path traversal flaw in the Fortinet FortiWeb GUI allows unauthenticated remote attackers to bypass authentication and execute admin requests. Active exploitation involves creating admin accounts and stealing TLS keys.
-
-**Do:** Update FortiWeb immediately, restrict GUI access, and audit administrator accounts.
-
-[SecurityWeek](https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-142383) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/) · [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html)
-
-### 🔴 Self-Spreading Worm Actively Exploiting Microsoft NemesIIS Flaw
-`exploited`
-
-Microsoft confirmed that threat actors have deployed a self-spreading worm exploiting the NemesIIS vulnerability to propagate across vulnerable web servers.
-
-**Do:** Immediately apply Microsoft security updates mitigating the NemesIIS vulnerability on all IIS web servers.
-
-[The Record](https://therecord.media/nemesiis-autohunt) · [The Record](https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/)
-
-### 🔴 Vercel Next.js Middleware Authorization Bypass Added to KEV (CVE-2025-29927)
-`CVE-2022-0342, CVE-2022-26771, CVE-2022-32793, CVE-2023-45648 … · EPSS 0.99 · CISA KEV`
-
-Vercel Next.js contains an improper authorization flaw allowing attackers to bypass middleware checks and access protected resources. CISA confirmed active exploitation by adding it to KEV.
-
-**Do:** Update Next.js applications relying on middleware for authorization per vendor instructions.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2025-29927) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog)
-
-### 🔴 Veeam Service Provider Console Path Traversal Added to KEV (CVE-2026-58072)
-`CVE-2026-58072 · EPSS 0.00 · CISA KEV`
-
-A path traversal vulnerability in Veeam Service Provider Console allows arbitrary file writes to the management server, potentially resulting in RCE. Confirmed exploited in the wild via KEV.
-
-**Do:** Apply Veeam updates to Service Provider Console management servers.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-58072)
-
-### 🔴 Veeam Service Provider Console Auth Bypass Added to KEV (CVE-2026-58073)
-`CVE-2026-58073 · EPSS 0.00 · CISA KEV`
-
-An authentication bypass flaw in Veeam Service Provider Console enables unauthenticated attackers to impersonate managed agents and steal credentials. Added to CISA KEV.
-
-**Do:** Patch Veeam Service Provider Console and inspect logs for unauthorized agent registrations.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-58073)
-
-### 🔴 Zyxel Firewalls CGI Authentication Bypass Added to KEV (CVE-2022-0342)
-`CVE-2022-0342 · EPSS 0.95 · CISA KEV`
-
-Multiple Zyxel firewall series (USG/ZyWALL, USG FLEX, ATP, VPN, NSG) contain a CGI access control flaw enabling unauthenticated remote administrative access. Added to KEV.
-
-**Do:** Apply Zyxel firmware updates to all affected firewall series immediately.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2022-0342)
-
-### 🔴 Oracle Database XML DB Pre-Auth Remote Code Execution (Oracle24Shell)
-
-A 24-year-old pre-authentication flaw in Oracle Database's default XML DB component allows unauthenticated attackers with network access to execute OS commands with system privileges. Patched in the latest monthly security update.
-
-**Do:** Apply Oracle's security patch to all Oracle Database instances and restrict network access to XML DB ports.
-
-[The Hacker News](https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html) · [SecurityWeek](https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/)
-
-### 🟠 Chromium Compositing Out-of-Bounds Write Sandbox Escape (CVE-2024-3157)
-`CVE-2024-3157 · EPSS 0.01 · CISA KEV`
-
-An out-of-bounds write flaw in Chromium Compositing allows attackers with a compromised GPU process to escape the browser sandbox via UI gestures. CISA added the flaw to KEV.
-
-**Do:** Update Chrome, Edge, and other Chromium-based browsers to patched versions.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2024-3157)
-
-### 🟠 F5 BIG-IP iControl REST Command Execution Added to KEV (CVE-2026-41225)
-`CVE-2026-41225 · EPSS 0.00 · CISA KEV`
-
-An incorrect API usage flaw in F5 BIG-IP iControl REST allows authenticated users with Manager roles to execute arbitrary commands. Listed in CISA KEV as exploited.
-
-**Do:** Patch BIG-IP instances and restrict access to the iControl REST interface.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-41225)
-
-### 🟠 Grafana Client-Side Path Traversal and SSRF Flaw Added to KEV (CVE-2025-4123)
-`CVE-2025-4123 · EPSS 0.97 · CISA KEV`
-
-Grafana contains an open redirect and client-side path traversal flaw enabling arbitrary JavaScript execution and potential SSRF if the Image Renderer plugin is present. CISA confirmed in-the-wild exploitation.
-
-**Do:** Update Grafana instances and review permissions for front-end plugins.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2025-4123)
-
-### 🟠 Apache HTTP Server mod_rewrite Script Execution Added to KEV (CVE-2024-38474)
-`CVE-2024-38474 · EPSS 0.02 · CISA KEV`
-
-An improper output encoding bug in Apache HTTP Server mod_rewrite allows execution of scripts or CGI source disclosure under certain configurations. Listed in CISA KEV.
-
-**Do:** Upgrade Apache HTTP Server and audit mod_rewrite configurations.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2024-38474)
-
-### 🟠 Apache Tomcat Request Smuggling via Trailer Headers in KEV (CVE-2023-45648)
-`CVE-2023-45648 · EPSS 0.06 · CISA KEV`
-
-Improper trailer header parsing in Apache Tomcat allows unauthenticated request smuggling when behind a reverse proxy. Confirmed exploited via CISA KEV.
-
-**Do:** Update Apache Tomcat to patched versions.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2023-45648)
-
-### 🟠 GitLab Patches Critical Image::ExifTool Code Execution Flaw (CVE-2026-151084)
-`CVE-2026-151084 · EPSS 0.01`
-
-GitLab released updates for CE and EE resolving a critical code execution vulnerability in Image::ExifTool (versions 13.20 before 13.68) triggered via crafted images.
-
-**Do:** Update GitLab CE and EE installations to the latest patched releases.
-
-[The Hacker News](https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html)
-
-### 🟠 Julia Language CI Breached; AWS Keys and PyPI Tokens Stolen
-`exploited`
-
-Attackers compromised the CI systems building the Julia language, stealing live secrets including four AWS access keys and two PyPI publishing tokens. Maintainers mitigated access and report no tampered artifacts.
-
-**Do:** Verify package integrity from Julia-maintained PyPI repos and review logs for unauthorized PyPI releases.
-
-[The Hacker News](https://thehackernews.com/2026/12/hackers-breach-julia-programming.html)
-
-### 🟠 Siemens SICAM FSI Manager Hard-Coded Credentials Allow RCE (CVE-2026-121878)
-`CVE-2026-121878 · CVSS 9.8`
-
-Siemens SICAM FSI Manager before V1.5.0 contains hard-coded credentials allowing unauthenticated remote code execution. Patches have been released in version 1.5.0.
-
-**Do:** Upgrade Siemens SICAM FSI Manager to V1.5.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121878)
-
-### 🟠 RandReaper UEFI Wiper Targets Israeli Defense Manufacturer
-`exploited`
-
-An Iran-aligned threat group deployed a Rust-based UEFI wiper dubbed RandReaper against an Israeli defense-connected company. The wiper disguises itself as Windows CHKDSK to erase fixed and removable drives.
-
-**Do:** Monitor endpoints for abnormal CHKDSK execution and verify UEFI/firmware integrity protections.
-
-[The Hacker News](https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/)
-
-### 🟠 Apple Multiple Products GPU Driver Memory Disclosure (CVE-2022-32793)
-`CVE-2022-32793 · EPSS 0.01 · CISA KEV`
-
-
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2022-32793)
-
-### 🟠 Apple IOSurfaceAccelerator Memory Corruption Vulnerability (CVE-2022-26771)
-`CVE-2022-26771 · EPSS 0.01 · CISA KEV`
-
-
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2022-26771)
-
-### 🟠 Claris FileMaker Server XML Interface Authorization Bypass (CVE-2026-86934)
-`CVE-2026-86934 · EPSS 0.00 · CISA KEV`
-
-
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-86934)
-
-### 🟠 Adobe Experience Manager Server-Side Request Forgery Flaw (CVE-2025-54249)
-`CVE-2025-54249 · EPSS 0.02 · CISA KEV`
-
-
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2025-54249)
-
-### 🟠 Liferay Portal and DXP Blogs Reflected XSS (CVE-2025-4576)
-`CVE-2025-4576 · EPSS 0.01 · CISA KEV`
-
-
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2025-4576)
-
-### 🟠 Liferay Portal and DXP Marketplace Manager Reflected XSS (CVE-2025-4388)
-`CVE-2025-4388 · EPSS 0.04 · CISA KEV`
-
-
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2025-4388)
-
-### 🟠 ADOdb PostgreSQL pg_insert_id SQL Injection (CVE-2025-46337)
-`CVE-2025-46337 · EPSS 0.01 · CISA KEV`
-
-
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2025-46337)
-
-### 🟠 Liferay Portal and DXP Open Redirect (CVE-2024-25608)
-`CVE-2024-25608 · EPSS 0.01 · CISA KEV`
-
-
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2024-25608)
-
-### 🟠 Argo CD /api/v1/settings Information Disclosure (CVE-2024-37152)
-`CVE-2024-37152 · EPSS 0.02 · CISA KEV`
-
-
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2024-37152)
-
-### 🟠 Germany Hijacks Keenadu Android Malware to Push Screen Warnings
-`exploited`
-
-Germany's BSI hijacked command-and-control channels of the Keenadu supply-chain backdoor found in low-cost Android firmware to display security alerts directly to victims.
-
-**Do:** Audit inventory for uncertified low-cost Android devices and block network traffic associated with Keenadu C2.
-
-[The Hacker News](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html) · [The Record](https://therecord.media/germany-android-malware-infection)
 

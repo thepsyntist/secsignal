@@ -1,5 +1,615 @@
 [
  {
+  "key": "kev:CVE-2026-156442",
+  "tier": "act",
+  "score": 79,
+  "headline": "Quantum CatDV Server SQL Injection Flaw",
+  "tldr": "Quantum CatDV Server contains an SQL injection vulnerability allowing authenticated privileged users to impact confidentiality and integrity, now confirmed exploited in the wild.",
+  "action": "Apply vendor mitigations for CVE-2026-156442 immediately.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-156442"
+  ],
+  "cvss": null,
+  "epss": 0.00457,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-156441",
+  "tier": "act",
+  "score": 79,
+  "headline": "Quantum CatDV Server Authentication Bypass",
+  "tldr": "Quantum CatDV Server contains a missing authentication vulnerability allowing remote unauthenticated attackers to create administrator accounts, now confirmed exploited in the wild.",
+  "action": "Apply vendor mitigations for CVE-2026-156441 immediately.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-156441"
+  ],
+  "cvss": null,
+  "epss": 0.00817,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-125615",
+  "tier": "act",
+  "score": 79,
+  "headline": "Six Apart Movable Type OS Command Injection Flaw",
+  "tldr": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi, allowing remote unauthenticated attackers to execute arbitrary system commands, confirmed exploited in the wild.",
+  "action": "Apply vendor mitigations for CVE-2026-125615 immediately.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-125615"
+  ],
+  "cvss": null,
+  "epss": 0.26413,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-144980",
+  "tier": "act",
+  "score": 79,
+  "headline": "Six Apart Movable Type Information Disclosure Flaw",
+  "tldr": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API, allowing remote unauthenticated attackers to obtain sensitive information, confirmed exploited in the wild.",
+  "action": "Apply vendor mitigations for CVE-2026-144980 immediately.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-144980"
+  ],
+  "cvss": null,
+  "epss": 0.00759,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+  "tier": "act",
+  "score": 79,
+  "headline": "CISA Adds Four Exploited Vulnerabilities to KEV Catalog",
+  "tldr": "CISA added four actively exploited vulnerabilities affecting Six Apart Movable Type and Quantum CatDV Server to its KEV catalog.",
+  "action": "Review CISA KEV catalog additions and apply required mitigations.",
+  "category": "advisory",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-125615",
+   "CVE-2026-144980",
+   "CVE-2026-156441",
+   "CVE-2026-156442"
+  ],
+  "cvss": null,
+  "epss": 0.26413,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-158879",
+  "tier": "act",
+  "score": 72,
+  "headline": "InsForge OAuth Authentication Bypass Flaw",
+  "tldr": "InsForge through 2.3.5 contains an authentication bypass in findOrCreateThirdPartyUser() linking OAuth identities by unverified email, allowing persistent session hijacking.",
+  "action": "Upgrade InsForge beyond version 2.3.5.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-158879"
+  ],
+  "cvss": 9.3,
+  "epss": null,
+  "watch": "github",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158879"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards",
+  "tier": "watch",
+  "score": 69,
+  "headline": "DigiCert and Barnes & Noble Compromised via Third-Party Scripts",
+  "tldr": "Third-party scripts used by DigiCert and Barnes & Noble were compromised to plant malicious code stealing payment card data.",
+  "action": "Audit third-party script integrations and check for unauthorized external script execution.",
+  "category": "supply_chain",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Compromised News Sites Deploy DarkSword and Coruna Exploit Chains",
+  "tldr": "A cluster of news sites, including Khaleej Times, was observed serving Coruna and DarkSword exploit chains to steal iPhone credentials and data.",
+  "action": "Avoid visiting compromised news sites from vulnerable mobile devices and ensure iOS is fully updated.",
+  "category": "malware",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-158779",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Smart Gateways Smart Meter Gateway Default Credentials",
+  "tldr": "Smart Gateways Smart Meter Gateway firmware through 2026120201 contains default administrative credentials (admin:smartgateways) that remain active after commissioning.",
+  "action": "Change default credentials on Smart Gateways Smart Meter Gateway devices.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-158779"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158779"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-158813",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Milvus Missing Authentication Configuration Flaw",
+  "tldr": "Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleAlterConfig() allowing unauthenticated attackers to write arbitrary etcd configuration keys.",
+  "action": "Upgrade Milvus to versions 2.6.25, 3.0.3, or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-158813"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158813"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-158897",
+  "tier": "watch",
+  "score": 67,
+  "headline": "tick-stock-panel Code Injection Flaw",
+  "tldr": "tick-stock-panel before 0.1.86 contains a code injection vulnerability allowing unauthenticated attackers to bypass strategy code safety checks and execute arbitrary Python code.",
+  "action": "Upgrade tick-stock-panel to version 0.1.86 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-158897"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158897"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-125351",
+  "tier": "watch",
+  "score": 67,
+  "headline": "IBM Verify and Security Verify Access Command Injection",
+  "tldr": "IBM Verify Identity Access 11.0-11.0.3.2 Interim Fix 001 and Security Verify Access 10.0-10.0.9.4 Interim Fix 001 contain a template engine command injection vulnerability.",
+  "action": "Apply IBM interim fixes and patches.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-125351"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125351"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-16995",
+  "tier": "watch",
+  "score": 67,
+  "headline": "IBM Verify and Security Verify Access Deserialization Flaw",
+  "tldr": "IBM Security Verify Access and Verify Identity Access Appliance versions contain an unsafe Java object deserialization vulnerability allowing remote code execution.",
+  "action": "Apply IBM patches for CVE-2026-16995.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-16995"
+  ],
+  "cvss": 9.0,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16995"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-17205",
+  "tier": "watch",
+  "score": 67,
+  "headline": "IBM Verify and Security Verify Access Auth Bypass Flaw",
+  "tldr": "IBM Security Verify Access and Verify Identity Access Appliance versions contain an authentication bypass vulnerability due to improper authentication and certificate validation.",
+  "action": "Apply IBM patches for CVE-2026-17205.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-17205"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-17205"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-158987",
+  "tier": "watch",
+  "score": 67,
+  "headline": "goshs Missing Authentication Command Execution Flaw",
+  "tldr": "goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard allowing unauthenticated command execution when basic auth credentials are empty.",
+  "action": "Upgrade goshs to version 2.1.9 or later and ensure credentials are set.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-158987"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158987"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+  "tier": "watch",
+  "score": 64,
+  "headline": "MongoDB Ops Manager Admin Password Reset Vulnerability",
+  "tldr": "A critical flaw (CVE-2026-155101) in MongoDB Ops Manager allows unauthenticated attackers to reset admin passwords on installations with self-registration enabled.",
+  "action": "Disable self-registration in MongoDB Ops Manager and apply vendor patches immediately.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-155101"
+  ],
+  "cvss": null,
+  "epss": 0.00496,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Grafana SQL Expressions Critical Arbitrary Code Execution Flaw",
+  "tldr": "A critical vulnerability in Grafana allows users with the Viewer role or unauthenticated visitors to execute arbitrary code as the Grafana process.",
+  "action": "Upgrade Grafana to patched versions immediately.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users",
+  "tier": "watch",
+  "score": 61,
+  "headline": "itch.io Discloses Data Breach Affecting Early Accounts",
+  "tldr": "Indie game marketplace itch.io disclosed a data breach involving account information registered before April 2015 and older server source code.",
+  "action": "Review accounts for potential credential reuse if registered prior to April 2015.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/fidelity-uk-investment-platform-data-breach",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Fidelity International UK Reports Data Breach",
+  "tldr": "The British arm of Fidelity International reported a data breach amid a wave of cyber incidents targeting UK investment platforms.",
+  "action": "Monitor UK investment account security.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Cegid Investigates Security Incident Affecting Services",
+  "tldr": "Accounting and payroll software provider Cegid is investigating a security incident affecting two of its services.",
+  "action": "Monitor Cegid software deployments for security advisories.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Gaming and Software Download Sites Compromised to Deliver Malware",
+  "tldr": "An operator used an AI-powered pentesting tool to compromise five gaming and software download sites, replacing legitimate downloads with remote access malware.",
+  "action": "Audit software and game downloads from affected sites for malware.",
+  "category": "supply_chain",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Redis Confirms Unauthorized Access Using Stolen Credentials",
+  "tldr": "Redis confirmed that credentials exposed in a recent breach of its development systems were used to gain unauthorized access.",
+  "action": "Rotate all internal development credentials and audit access logs.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-13261",
+  "tier": "watch",
+  "score": 59,
+  "headline": "IBM Verify and Security Verify Access Crypto Flaw",
+  "tldr": "IBM Security Verify Access and Verify Identity Access in certain configurations provide weaker than expected cryptographic validation.",
+  "action": "Apply official IBM updates and review cryptographic configurations.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-13261"
+  ],
+  "cvss": 9.1,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13261"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-158191",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Sandboxed Containers Operator PeerPod API Authorization Flaw",
+  "tldr": "Sandboxed Containers Operator PeerPod API contains a potential authorization concern where tenant-controlled references may be processed by a reconciler beyond the tenant namespace.",
+  "action": "Review Sandboxed Containers Operator configuration and updates.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-158191"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158191"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+  "tier": "watch",
+  "score": 56,
+  "headline": "DNSSEC Validation Flaw Affects BIND, Knot Resolver, and PowerDNS",
+  "tldr": "A DNSSEC validation flaw in BIND, Knot Resolver, and PowerDNS Recursor allows resolvers to authenticate forged answers for nonexistent names.",
+  "action": "Apply patches for BIND, Knot Resolver, and PowerDNS Recursor.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
+   }
+  ],
+  "first_seen": "2026-12-23T19:06:48+00:00",
+  "updated": "2026-12-23T19:06:48+00:00"
+ },
+ {
   "key": "rss:https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks",
   "tier": "act",
   "score": 90,
@@ -119,10 +729,14 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"
    }
   ],
   "first_seen": "2026-12-23T02:33:03+00:00",
-  "updated": "2026-12-23T02:33:03+00:00"
+  "updated": "2026-12-23T19:06:48+00:00"
  },
  {
   "key": "nvd:CVE-2026-158243",
@@ -613,10 +1227,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
    }
   ],
   "first_seen": "2026-12-22T21:32:39+00:00",
-  "updated": "2026-12-22T21:32:39+00:00"
+  "updated": "2026-12-23T19:06:48+00:00"
  },
  {
   "key": "nvd:CVE-2026-156546",
