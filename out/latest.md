@@ -4,6 +4,13 @@
 
 ## 2026-12-24
 
+### 🟠 Singapore NHG Health Data Breach Affects 1.1 Million
+`exploited`
+
+Singapore's NHG Health disclosed a data breach impacting approximately 1.1 million individuals, with indications that threat actors utilized AI tools during the attack.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/)
+
 ### 🟠 ScyllaDB Cloud Breach Exposes Source Code and Customer Data
 `exploited`
 
@@ -12,6 +19,24 @@ A threat actor exploited a zero-day vulnerability to gain access to ScyllaDB’s
 **Do:** Review cloud environment access logs and apply vendor security updates.
 
 [SecurityWeek](https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/)
+
+### 🟠 Argo CD Arbitrary Command Execution via Symlink Flaw
+`CVE-2026-159562 · CVSS 9.9`
+
+Argo CD versions 1.8.0 through 3.6.6 contain a vulnerability allowing symlinks into the .git directory, enabling arbitrary command execution on the server. Fixed in versions 3.4.19, 3.5.13, and 3.6.7.
+
+**Do:** Upgrade Argo CD to versions 3.4.19, 3.5.13, 3.6.7 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-159562)
+
+### 🟠 Argo CD Argument Injection Vulnerability
+`CVE-2026-159564 · CVSS 9.9`
+
+Argo CD versions 2.1.0 through 3.6.6 contain an argument injection vulnerability allowing authenticated users to execute commands via Kustomize helmCharts releaseName. Fixed in versions 3.4.19, 3.5.13, and 3.6.7.
+
+**Do:** Upgrade Argo CD to versions 3.4.19, 3.5.13, 3.6.7 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-159564)
 
 ### 🟠 Zbtlink WG3526 and Z8103AX OS Command Injection Flaw
 `CVE-2026-155818 · CVSS 9.8`
@@ -1461,177 +1486,4 @@ Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks t
 ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. "SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory," Elastic Security Labs researchers Daniel Stepanic and Jia
 
 [The Hacker News](https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html)
-
-## 2026-12-17
-
-### 🔴 CISA KEV: PingAM, Barracuda ESG, and Drupal Core Exploited
-`CVE-2026-133146, CVE-2026-151754, CVE-2026-154269 · CVSS 9.8 · EPSS 0.01 · CISA KEV`
-
-CISA added three actively exploited vulnerabilities to its KEV catalog, including Ping Identity PingAM (CVE-2026-133146), Barracuda Email Security Gateway OS command injection (CVE-2026-151754), and Drupal Core missing authorization (CVE-2026-154269).
-
-**Do:** Review CISA KEV and apply vendor patches immediately for PingAM, Barracuda ESG, and Drupal Core.
-
-[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-151754) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-154269) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-133146) · [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html) · [SecurityWeek](https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/) · [SecurityWeek](https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/) · [SecurityWeek](https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/)
-
-### 🔴 Node.js 26 JSON.parse Critical RCE Vulnerability
-`exploited`
-
-A critical flaw in the built-in JSON.parse() function in Node.js 26 allows unauthenticated remote code execution. The Node.js project urges users to upgrade to version 26.15.1.
-
-**Do:** Upgrade Node.js 26 to version 26.15.1 immediately and restart applications.
-
-[The Hacker News](https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html)
-
-### 🔴 Barracuda Email Security Gateway Critical Flaw Exploited in Wild
-`exploited`
-
-Attackers exploited a critical OS command injection flaw in Barracuda Email Security Gateway appliances to gain root access, install persistence, and erase logs.
-
-**Do:** Apply Barracuda patches and audit ESG appliances for unauthorized root access and log tampering.
-
-[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html)
-
-### 🔴 Redis Development Infrastructure Breached, Customer Backups Exposed
-`exploited`
-
-Redis disclosed a security breach where attackers compromised development credentials, pushed malicious workflows, and gained unauthorized access to customer database backup infrastructure.
-
-**Do:** Review Redis access logs and rotate credentials if interacting with affected Redis infrastructure.
-
-[SecurityWeek](https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/)
-
-### 🔴 Candiru-Linked Zero-Click WeChat Android Exploit Discovered
-`exploited`
-
-Researchers reconstructed a zero-click exploit linked to spyware vendor Candiru that achieved RCE on Android via malicious WeChat friend requests. Tencent patched the underlying vulnerabilities in October.
-
-**Do:** Ensure WeChat for Android is updated to the latest version.
-
-[The Hacker News](https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html) · [The Record](https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat)
-
-### 🔴 Landray OA Unauthenticated RCE Exploited in the Wild (CVE-2022-51036)
-`CVE-2022-51036 · CVSS 9.8 · exploited`
-
-Landray OA contains an unauthenticated RCE flaw in the /data/sys-common/treexml.tmpl endpoint via the s_bean parameter. Shadowserver observed active exploitation in the wild.
-
-**Do:** Apply patches or restrict access to Landray OA endpoints.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2022-51036)
-
-### 🟠 Canada Alberta Province Reports Cyberattack Exposing 5 Million Citizens
-`exploited`
-
-The Canadian province of Alberta announced that personal information belonging to more than five million residents was stolen during a recent cyberattack.
-
-**Do:** Monitor accounts and credit reports if residing in Alberta.
-
-[The Record](https://therecord.media/canada-alberta-cyberattack-data)
-
-### 🟠 Abbott Data Breach Impacts 14.5 Million Individuals
-`exploited`
-
-Abbott has begun notifying 14.5 million individuals affected by a cyberattack on its Cancer Diagnostics business (formerly Exact Sciences).
-
-**Do:** Review notification letters and monitor credit reports.
-
-[SecurityWeek](https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/)
-
-### 🟠 DPS Telecom NetGuardian832-G5 Multiple Critical Flaws
-`CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328 …`
-
-DPS Telecom NetGuardian832-G5 versions v5.0B through v5.6I.0093 suffer from multiple vulnerabilities including stack-based buffer overflows, allowing full device takeover.
-
-**Do:** Apply vendor firmware updates for NetGuardian832-G5.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02)
-
-### 🟠 Crebri Technologies ERP Account Takeover Flaw (CVE-2026-147536)
-`CVE-2026-147536`
-
-All versions of Crebri Technologies ERP contain a weak password recovery mechanism allowing unauthenticated attackers to take over user accounts.
-
-**Do:** Apply mitigations or updates provided by Crebri Technologies.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01)
-
-### 🟠 Tenda HG15 ONT Hard-Coded Credentials and Hidden Functionality
-`CVE-2026-134905, CVE-2026-146410`
-
-Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT <=4.0.0-260302 contains hard-coded credentials and hidden functionality allowing attackers to gain administrative access and expose a root telnet service.
-
-**Do:** Update Tenda HG15 firmware and disable unnecessary management services.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07)
-
-### 🟠 Germany BSI Sinkholes Keenadu Android Malware and Displays Warnings
-`exploited`
-
-Germany's BSI sinkholed the Keenadu Android backdoor C2 communications and is leveraging the malware to push warning pop-ups to infected devices.
-
-**Do:** Scan Android devices for Keenadu infections and follow BSI remediation advice.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/)
-
-### 🟠 WebRTC Payment Card Skimmers Abusing jsDelivr CDN
-`exploited`
-
-Attackers abused the genuine jsDelivr CDN to serve malicious JavaScript disguised as common libraries, deploying WebRTC-based payment card skimmers across eight sites.
-
-**Do:** Audit web applications for unauthorized external script loading and CSP violations.
-
-[The Hacker News](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html)
-
-### 🟠 Tozed Kangwei ZLT X300 CPE Router Command Injection (CVE-2026-147761)
-`CVE-2026-147761`
-
-Tozed Kangwei ZLT X300 and X300A 5G CPE routers <=V7.0.0.0 contain an OS command injection vulnerability allowing remote code execution.
-
-**Do:** Update Tozed Kangwei router firmware to mitigate command injection risks.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08)
-
-### 🟠 Booking.com Warns of Third-Party Identity Verification Breach
-`exploited`
-
-Booking.com notified customers of a data breach at a third-party identity verification provider that exposed sensitive personal information, including identification document data.
-
-**Do:** Monitor for phishing and identity theft if you received a notification.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/)
-
-### 🟠 Inductive Automation Ignition Gateway Authorization Flaw (CVE-2026-146833)
-`CVE-2026-146833`
-
-Inductive Automation Ignition Gateway versions 8.3.0 through 8.3.10 and 8.1 contain an incorrect authorization flaw allowing modification of database records.
-
-**Do:** Apply vendor updates for Ignition Gateway.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03)
-
-### 🟠 Lantronix EDS5000 File Overwrite Vulnerability (CVE-2026-147700)
-`CVE-2026-147700`
-
-Lantronix EDS5000 Device Server Firmware before 2.3.0.1R1 contains an improper link resolution vulnerability allowing unauthenticated root-privileged file creation or overwriting.
-
-**Do:** Update Lantronix EDS5000 firmware to 2.3.0.1R1 or later.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05)
-
-### 🟠 Netis Systems MW5360 Hidden Functionality RCE Flaw
-`CVE-2026-144285`
-
-Netis Systems MW5360 Router <=V1.0.1.7563 contains a hidden functionality vulnerability that could allow an attacker to execute arbitrary commands or take full control of the device.
-
-**Do:** Disable remote management and apply vendor patches if available.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06)
-
-### 🟠 LPD-MAX LPD-503 Exposed Dangerous Method Flaw
-`CVE-2026-123793`
-
-LPD-MAX LPD-503 devices have an exposed dangerous method or function vulnerability allowing unauthenticated attackers to view and modify network and Modbus configuration.
-
-**Do:** Restrict network access to LPD-503 devices and isolate management interfaces.
-
-[CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04)
 
