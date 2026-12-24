@@ -74,6 +74,14 @@ Tanq16 local-content-share through 37 contains a path traversal vulnerability in
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-159174)
 
+### 🟠 Microsoft Windows SMB Signing Unpatched Flaw
+
+An unpatched flaw in SMB signing affecting Windows 11 and Windows Server allows attackers to intercept and forge AES-GMAC signed session traffic to read, change, or delete files.
+
+**Do:** Monitor Microsoft security advisories and apply patches when available.
+
+[The Hacker News](https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html)
+
 ### 🟠 Casio Confirms Data Breach via Third-Party Provider Yotpo
 `exploited`
 
@@ -110,7 +118,7 @@ Quantum CatDV Server contains a missing authentication vulnerability allowing re
 
 **Do:** Apply vendor mitigations for CVE-2026-156441 immediately.
 
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-156441)
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-156441) · [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
 
 ### 🔴 Six Apart Movable Type OS Command Injection Flaw
 `CVE-2026-125615 · EPSS 0.26 · CISA KEV`
@@ -1413,15 +1421,6 @@ CISA added three actively exploited vulnerabilities to its KEV catalog, includin
 
 [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-151754) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-154269) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-133146) · [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html) · [SecurityWeek](https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/) · [SecurityWeek](https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/) · [SecurityWeek](https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/)
 
-### 🔴 US Department of Justice Emergency System Breached
-`exploited`
-
-Hackers breached the US Department of Justice emergency communications system, exfiltrating employee phone numbers and text communications. The attack exploited the NemesIIS vulnerability using AI-assisted tools.
-
-**Do:** Investigate systems for NemesIIS exposure and monitor for AI-assisted attacks.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/) · [The Hacker News](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html) · [SecurityWeek](https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/)
-
 ### 🔴 Node.js 26 JSON.parse Critical RCE Vulnerability
 `exploited`
 
@@ -1493,31 +1492,6 @@ PHP patched 15 security flaws, including two critical RCE vulnerabilities in its
 
 [The Hacker News](https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/) · [SecurityWeek](https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/) · [The Hacker News](https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html)
 
-### 🟠 Drupal Core JSON:API Restricted Data Exposure Exploited
-`exploited`
-
-A critical vulnerability in Drupal's core JSON:API module is actively exploited in the wild to expose restricted site data. Fixed versions are available for supported branches and Drupal 10.
-
-**Do:** Upgrade Drupal to the latest patched versions across all supported branches.
-
-[The Hacker News](https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html)
-
-### 🟠 MONAILabel Path Traversal Arbitrary File Write
-`CVE-2026-133968 · CVSS 9.3 · EPSS 0.78 · CISA KEV`
-
-
-
-[GitHub Advisory](https://github.com/advisories/GHSA-qc22-rmgc-vg94)
-
-### 🟠 HestiaCP Web Domain Proxy OS Command Injection (CVE-2026-154143)
-`CVE-2026-154143 · CVSS 9.9`
-
-HestiaCP up to 1.10.5 contains an OS command injection vulnerability in the Web Domain Proxy component via the v_proxy_ext argument. Public exploits are available.
-
-**Do:** Upgrade HestiaCP to version 1.10.6 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-154143)
-
 ### 🟠 DPS Telecom NetGuardian832-G5 Multiple Critical Flaws
 `CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328 …`
 
@@ -1562,15 +1536,6 @@ BiJetSoft BIOS Report 6.1 and 7.0 contain a hard-coded cryptographic key in the 
 **Do:** Apply patches from the vendor or restrict access to vulnerable systems.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-154860)
-
-### 🟠 Linux Kernel kTLS 'Dirty Wrap' Local Root / Container Escape (CVE-2026-145930)
-`CVE-2026-145930`
-
-A vulnerability in the Linux kernel kTLS implementation (CVE-2026-145930) allows unprivileged local users to gain root privileges and escape Docker containers under certain conditions.
-
-**Do:** Apply the latest Linux kernel patches addressing CVE-2026-145930.
-
-[The Hacker News](https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html)
 
 ### 🟠 Germany BSI Sinkholes Keenadu Android Malware and Displays Warnings
 `exploited`
@@ -1742,20 +1707,6 @@ Booking.com notified customers of a data breach at a third-party identity verifi
 **Do:** Monitor for phishing and identity theft if you received a notification.
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/)
-
-### 🟠 OMEGA Discloses Customer Data Breach via Third-Party Component
-`exploited`
-
-Luxury watchmaker OMEGA suffered a data breach impacting customer personal data after attackers exploited a vulnerability in a third-party component.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/)
-
-### 🟠 Hostelworld Data Breach Exposes Guest Bookings and Contacts
-`exploited`
-
-Hostelworld suffered a data breach after attackers exploited an IT systems vulnerability to access guest booking information and contact details.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/)
 
 ### 🟠 Inductive Automation Ignition Gateway Authorization Flaw (CVE-2026-146833)
 `CVE-2026-146833`
