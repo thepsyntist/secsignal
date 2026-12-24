@@ -1,5 +1,231 @@
 [
  {
+  "key": "nvd:CVE-2026-155818",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Zbtlink WG3526 and Z8103AX OS Command Injection Flaw",
+  "tldr": "Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthenticated OS command injection vulnerability in the set_wifi_client operation of the /cgi-bin/webapi interface. Unauthenticated remote attackers can send a crafted macaddr parameter to execute arbitrary commands as root.",
+  "action": "Apply vendor firmware updates if available or restrict access to the web management interface.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-155818"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155818"
+   }
+  ],
+  "first_seen": "2026-12-24T00:28:49+00:00",
+  "updated": "2026-12-24T00:28:49+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-159152",
+  "tier": "watch",
+  "score": 67,
+  "headline": "facileManager Missing Authentication Flaw",
+  "tldr": "facileManager before 6.0.11 contains a missing authentication vulnerability in admin-servers.php that allows unauthenticated attackers to retrieve stored SSH private keys and gain root access on managed servers.",
+  "action": "Upgrade facileManager to version 6.0.11 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-159152"
+  ],
+  "cvss": 10.0,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159152"
+   }
+  ],
+  "first_seen": "2026-12-24T00:28:49+00:00",
+  "updated": "2026-12-24T00:28:49+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-159153",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Platypush Path Traversal and RCE Vulnerability",
+  "tldr": "Platypush before 1.4.2 contains a path traversal vulnerability in the unauthenticated GET /resources/ route, enabling attackers to read configuration files and replay session tokens to execute commands.",
+  "action": "Upgrade Platypush to version 1.4.2 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-159153"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159153"
+   }
+  ],
+  "first_seen": "2026-12-24T00:28:49+00:00",
+  "updated": "2026-12-24T00:28:49+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+  "tier": "watch",
+  "score": 61,
+  "headline": "City of Omaha Confirms Ransomware Attack",
+  "tldr": "The government of Omaha, Nebraska, confirmed it is facing a ransomware extortion attack involving the theft of data belonging to residents.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+   }
+  ],
+  "first_seen": "2026-12-24T00:28:49+00:00",
+  "updated": "2026-12-24T00:28:49+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-155832",
+  "tier": "watch",
+  "score": 59,
+  "headline": "NocoBase plugin-block-template Privilege Escalation Flaw",
+  "tldr": "NocoBase @nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a privilege escalation vulnerability in the blockTemplates:link action. Authenticated users with the default member role can assign themselves administrative roles and permissions.",
+  "action": "Upgrade NocoBase @nocobase/plugin-block-template to version 2.2.59 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-155832"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155832"
+   }
+  ],
+  "first_seen": "2026-12-24T00:28:49+00:00",
+  "updated": "2026-12-24T00:28:49+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-159138",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Kirschbaum-development eloquent-power-joins SQL Injection",
+  "tldr": "Kirschbaum-development eloquent-power-joins before 4.4.0 contains an SQL injection vulnerability via crafted aggregation arguments supplied to orderByPowerJoins(), allowing attackers to read data from accessible tables.",
+  "action": "Upgrade eloquent-power-joins to version 4.4.0 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-159138"
+  ],
+  "cvss": 9.3,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159138"
+   }
+  ],
+  "first_seen": "2026-12-24T00:28:49+00:00",
+  "updated": "2026-12-24T00:28:49+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-159159",
+  "tier": "watch",
+  "score": 59,
+  "headline": "libopenapi-validator Authentication Bypass Flaw",
+  "tldr": "libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability due to path matching failing to percent-decode path segments during radix tree lookups.",
+  "action": "Upgrade libopenapi-validator to version 0.16.3 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-159159",
+   "CVE-2026-159160"
+  ],
+  "cvss": 9.3,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159159"
+   },
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159160"
+   }
+  ],
+  "first_seen": "2026-12-24T00:28:49+00:00",
+  "updated": "2026-12-24T00:28:49+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-159174",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Tanq16 local-content-share Path Traversal Flaw",
+  "tldr": "Tanq16 local-content-share through 37 contains a path traversal vulnerability in file handling endpoints, allowing unauthenticated attackers to read, overwrite, delete, or rename server files.",
+  "action": "Upgrade or apply patches to local-content-share beyond version 37.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-159174"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159174"
+   }
+  ],
+  "first_seen": "2026-12-24T00:28:49+00:00",
+  "updated": "2026-12-24T00:28:49+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records",
+  "tier": "watch",
+  "score": 53,
+  "headline": "Casio Confirms Data Breach via Third-Party Provider Yotpo",
+  "tldr": "Casio confirmed that a security breach at its third-party service provider Yotpo exposed 1.35 million customer records.",
+  "action": "Monitor accounts for potential phishing or credential misuse if affected.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+   }
+  ],
+  "first_seen": "2026-12-24T00:28:49+00:00",
+  "updated": "2026-12-24T00:28:49+00:00"
+ },
+ {
   "key": "kev:CVE-2026-156442",
   "tier": "act",
   "score": 79,
@@ -16767,62 +16993,6 @@
   "updated": "2026-11-24T04:50:38+00:00"
  },
  {
-  "key": "rss:https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
-  "tier": "act",
-  "score": 87,
-  "headline": "ConnectWise ScreenConnect Client Flaw CVE-2026-84869 Exploited",
-  "tldr": "Threat actors are actively exploiting CVE-2026-84869, a critical client-side vulnerability in ConnectWise ScreenConnect allowing guests to execute payloads on technicians' hosts.",
-  "action": "Upgrade ScreenConnect immediately to the latest patched version.",
-  "category": "exploitation",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2026-84869"
-  ],
-  "cvss": null,
-  "epss": 0.01173,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html"
-   }
-  ],
-  "first_seen": "2026-11-23T20:19:04+00:00",
-  "updated": "2026-11-23T20:19:04+00:00"
- },
- {
-  "key": "rss:https://therecord.media/norway-microsoft-cyberattack-equinor",
-  "tier": "act",
-  "score": 87,
-  "headline": "Microsoft Azure API Management Flaw Exploited in Energy Sector Attacks",
-  "tldr": "Hackers exploited an Azure API Management Classic tier vulnerability to steal API credentials, targeting Norwegian energy companies like Equinor and Skagerak Energi.",
-  "action": "Review Azure API Management configurations and rotate compromised API credentials.",
-  "category": "exploitation",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/norway-microsoft-cyberattack-equinor"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/azure-flaw-exploited-to-target-secrets-at-norwegian-energy-firms/"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/"
-   }
-  ],
-  "first_seen": "2026-11-23T20:19:04+00:00",
-  "updated": "2026-11-23T20:19:04+00:00"
- },
- {
   "key": "rss:https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
   "tier": "act",
   "score": 77,
@@ -16883,79 +17053,6 @@
   "updated": "2026-11-27T13:59:01+00:00"
  },
  {
-  "key": "rss:https://www.securityweek.com/sap-netweaver-cisco-expressway-flaws-exploited-in-attacks",
-  "tier": "act",
-  "score": 74,
-  "headline": "SAP NetWeaver and Cisco Expressway Flaws Exploited in Attacks",
-  "tldr": "Threat actors are actively exploiting vulnerabilities in SAP NetWeaver and Cisco Expressway to leak/modify server info and execute root commands.",
-  "action": "Apply the latest security updates for SAP NetWeaver and Cisco Expressway.",
-  "category": "exploitation",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "cisco",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/sap-netweaver-cisco-expressway-flaws-exploited-in-attacks/"
-   }
-  ],
-  "first_seen": "2026-11-23T20:19:04+00:00",
-  "updated": "2026-11-23T20:19:04+00:00"
- },
- {
-  "key": "nvd:CVE-2026-120382",
-  "tier": "watch",
-  "score": 67,
-  "headline": "Synology DiskStation Manager OAuth API Command Vulnerability",
-  "tldr": "Synology DiskStation Manager (DSM) versions before 7.1.1-42962-10, 7.2.1-69057-14, 7.2.2-72806-11, 7.3.2-86009-6, and 7.4.1-90080-2 contain an argument delimiter command vulnerability in the OAuth API allowing arbitrary file read/write and DoS.",
-  "action": "Update Synology DSM to the latest fixed versions.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-120382"
-  ],
-  "cvss": 9.8,
-  "epss": 0.01214,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120382"
-   }
-  ],
-  "first_seen": "2026-11-23T20:19:04+00:00",
-  "updated": "2026-11-23T20:19:04+00:00"
- },
- {
-  "key": "nvd:CVE-2026-135208",
-  "tier": "watch",
-  "score": 67,
-  "headline": "Kerberos Agent Authentication Bypass Flaw CVE-2026-135208",
-  "tldr": "Kerberos Agent before 3.14.4 contains an authentication bypass flaw due to a hard-coded JWT secret key, allowing attackers to forge administrator tokens.",
-  "action": "Update Kerberos Agent to version 3.14.4 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-135208"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135208"
-   }
-  ],
-  "first_seen": "2026-11-23T20:19:04+00:00",
-  "updated": "2026-11-23T20:19:04+00:00"
- },
- {
   "key": "ghsa:GHSA-2r3w-c2vx-fv5g",
   "tier": "act",
   "score": 67,
@@ -16996,258 +17093,6 @@
   ],
   "first_seen": "2026-11-23T20:19:04+00:00",
   "updated": "2026-11-26T00:29:56+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html",
-  "tier": "watch",
-  "score": 64,
-  "headline": "Binary-Parser Code Injection Flaw CVE-2026-134814",
-  "tldr": "Binary-parser versions prior to 2.3.1 contain a code injection vulnerability allowing attackers who control parser definitions to execute arbitrary code.",
-  "action": "Update binary-parser to version 2.3.1 or higher.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-134814"
-  ],
-  "cvss": null,
-  "epss": 0.00608,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html"
-   }
-  ],
-  "first_seen": "2026-11-23T20:19:04+00:00",
-  "updated": "2026-11-23T20:19:04+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data",
-  "tier": "watch",
-  "score": 61,
-  "headline": "Spanish LaLiga Confirms Data Breach Exposing Fan Data",
-  "tldr": "Spain's LaLiga disclosed a data breach exposing personal info of users and affiliated club services.",
-  "action": "Monitor accounts for potential phishing or credential reuse.",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/"
-   }
-  ],
-  "first_seen": "2026-11-23T20:19:04+00:00",
-  "updated": "2026-11-23T20:19:04+00:00"
- },
- {
-  "key": "rss:https://therecord.media/austrian-foreign-ministry-says-website-hacked",
-  "tier": "watch",
-  "score": 61,
-  "headline": "Austrian Foreign Ministry Website Breached",
-  "tldr": "Hackers breached an Austrian Foreign Ministry website, accessing employee names and official contact details.",
-  "action": "Audit web application perimeters and authentication logs.",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/austrian-foreign-ministry-says-website-hacked"
-   }
-  ],
-  "first_seen": "2026-11-23T20:19:04+00:00",
-  "updated": "2026-11-23T20:19:04+00:00"
- },
- {
-  "key": "rss:https://www.securityweek.com/badbox-3-0-ad-fraud-operation-generating-40-billion-daily-bid-requests-disrupted",
-  "tier": "watch",
-  "score": 61,
-  "headline": "BadBox 3.0 Ad Fraud Operation Disrupted",
-  "tldr": "Law enforcement or researchers disrupted the BadBox 3.0 operation involving backdoors on low-cost consumer devices used for ad fraud and proxies.",
-  "action": "Scan consumer and IoT devices for unauthorized proxy or ad-fraud activity.",
-  "category": "malware",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/badbox-3-0-ad-fraud-operation-generating-40-billion-daily-bid-requests-disrupted/"
-   }
-  ],
-  "first_seen": "2026-11-23T20:19:04+00:00",
-  "updated": "2026-11-23T20:19:04+00:00"
- },
- {
-  "key": "rss:https://www.securityweek.com/phpaftershell-vulnerability-revives-php2shells-attack-path",
-  "tier": "watch",
-  "score": 56,
-  "headline": "phpAfterShell Deserialization RCE Vulnerability",
-  "tldr": "Interrupted session overwrites in phpAfterShell can allow attackers controlling fresh data to trigger deserialization and RCE.",
-  "action": "Apply available patches or security updates for phpAfterShell.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/phpaftershell-vulnerability-revives-php2shells-attack-path/"
-   }
-  ],
-  "first_seen": "2026-11-23T20:19:04+00:00",
-  "updated": "2026-11-23T20:19:04+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/globetopper-loses-25-million-after-hackers-steal-70k-in-gift-cards",
-  "tier": "watch",
-  "score": 53,
-  "headline": "GlobeTopper Suffers Cyberattack Disrupting Operations",
-  "tldr": "B2B top-up provider GlobeTopper suffered a disruption and financial loss after a cyberattack involving stolen gift cards.",
-  "action": "Review access controls for B2B top-up platforms.",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/globetopper-loses-25-million-after-hackers-steal-70k-in-gift-cards/"
-   }
-  ],
-  "first_seen": "2026-11-23T20:19:04+00:00",
-  "updated": "2026-11-23T20:19:04+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html",
-  "tier": "watch",
-  "score": 53,
-  "headline": "Webworm Uses Modified SoftEther VPN for Stealth Access",
-  "tldr": "China-aligned actor Webworm is using a customized SoftEther VPN Bridge disguised as network-monitoring software to evade detection.",
-  "action": "Monitor network perimeters for anomalous or disguised SoftEther VPN traffic signatures.",
-  "category": "malware",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html"
-   }
-  ],
-  "first_seen": "2026-11-23T20:19:04+00:00",
-  "updated": "2026-11-23T20:19:04+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices",
-  "tier": "watch",
-  "score": 69,
-  "headline": "GL.iNet Cloud Remote Management Flaw Exploited",
-  "tldr": "Hackers are actively exploiting a vulnerability in GL.iNet cloud remote management services to install custom malware, backdoors, and reverse shells on customer routers and KVM devices.",
-  "action": "Disable cloud remote management on GL.iNet devices and check for unauthorized backdoors.",
-  "category": "exploitation",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/gl-inet-routers-kvms-compromised-via-remote-management-service-flaw/"
-   }
-  ],
-  "first_seen": "2026-11-22T23:39:15+00:00",
-  "updated": "2026-11-23T20:19:04+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-  "tier": "watch",
-  "score": 61,
-  "headline": "OpenRouter Drops AI Providers Following Months of Prompt Theft",
-  "tldr": "Attackers stole prompts and data from inside three AI inference providers for months, prompting OpenRouter to drop the providers.",
-  "action": "Audit AI vendor data retention policies and review integrations with third-party inference providers.",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/"
-   }
-  ],
-  "first_seen": "2026-11-22T09:55:02+00:00",
-  "updated": "2026-11-23T20:19:04+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database",
-  "tier": "act",
-  "score": 77,
-  "headline": "FBI National Crime Information Center Database Breached",
-  "tldr": "FBI systems containing the National Crime Information Center (NCIC) database used for law enforcement information sharing have reportedly been breached.",
-  "action": "",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/"
-   },
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/fbi-cyberattack-data-breach"
-   }
-  ],
-  "first_seen": "2026-11-21T20:35:03+00:00",
-  "updated": "2026-11-23T20:19:04+00:00"
  },
  {
   "key": "rss:https://www.bleepingcomputer.com/news/microsoft/n-able-says-recent-security-breach-led-to-major-service-outage",
