@@ -4,6 +4,15 @@
 
 ## 2026-12-24
 
+### 🟠 ScyllaDB Cloud Breach Exposes Source Code and Customer Data
+`exploited`
+
+A threat actor exploited a zero-day vulnerability to gain access to ScyllaDB’s development, CI/CD, and production environments, exposing data and source code.
+
+**Do:** Review cloud environment access logs and apply vendor security updates.
+
+[SecurityWeek](https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/)
+
 ### 🟠 Zbtlink WG3526 and Z8103AX OS Command Injection Flaw
 `CVE-2026-155818 · CVSS 9.8`
 
@@ -14,13 +23,13 @@ Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain a
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155818)
 
 ### 🟠 facileManager Missing Authentication Flaw
-`CVE-2026-159152 · CVSS 10.0`
+`CVE-2026-159152, CVE-2026-159443 · CVSS 10.0`
 
 facileManager before 6.0.11 contains a missing authentication vulnerability in admin-servers.php that allows unauthenticated attackers to retrieve stored SSH private keys and gain root access on managed servers.
 
 **Do:** Upgrade facileManager to version 6.0.11 or later.
 
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-159152)
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-159152) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-159443)
 
 ### 🟠 Platypush Path Traversal and RCE Vulnerability
 `CVE-2026-159153 · CVSS 9.8`
@@ -31,12 +40,46 @@ Platypush before 1.4.2 contains a path traversal vulnerability in the unauthenti
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-159153)
 
+### 🟠 PaperCut NG and MF Servers Targeted in AI-Assisted Attacks
+`exploited`
+
+PaperCut warns that threat actors are using AI tools to exploit complex multi-step vulnerability chains in internet-facing PaperCut NG and MF servers.
+
+**Do:** Audit exposure of PaperCut NG and MF servers and apply latest vendor patches and mitigations.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/) · [The Hacker News](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)
+
+### 🟠 KFC Japan Data Breach Exposes Customer Information
+`exploited`
+
+KFC Japan disclosed a data breach affecting up to 17.45 million customers after hackers compromised a third-party cloud-based data analytics service.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/)
+
+### 🟠 Card-Skimming Campaign Affects 300+ Payment Pages
+`exploited`
+
+A card-skimming campaign has compromised over 300 payment pages across eight countries, including municipal and utility portals.
+
+**Do:** Audit web checkout pages for unauthorized scripts and third-party code integrity.
+
+[The Hacker News](https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html)
+
 ### 🟠 City of Omaha Confirms Ransomware Attack
 `exploited`
 
 The government of Omaha, Nebraska, confirmed it is facing a ransomware extortion attack involving the theft of data belonging to residents.
 
 [The Record](https://therecord.media/omaha-cyberattack-ransomware-nebraska)
+
+### 🟠 Convex Auth Improper Authentication Vulnerability
+`CVE-2026-159417 · CVSS 9.3`
+
+Convex Auth before 0.0.99 contains an improper authentication flaw allowing unauthenticated attackers to take over accounts by manipulating email and phone parameters.
+
+**Do:** Upgrade Convex Auth to 0.0.99 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-159417)
 
 ### 🟠 NocoBase plugin-block-template Privilege Escalation Flaw
 `CVE-2026-155832 · CVSS 9.8`
@@ -80,7 +123,7 @@ An unpatched flaw in SMB signing affecting Windows 11 and Windows Server allows 
 
 **Do:** Monitor Microsoft security advisories and apply patches when available.
 
-[The Hacker News](https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html)
+[The Hacker News](https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/)
 
 ### 🟠 Casio Confirms Data Breach via Third-Party Provider Yotpo
 `exploited`
@@ -90,6 +133,15 @@ Casio confirmed that a security breach at its third-party service provider Yotpo
 **Do:** Monitor accounts for potential phishing or credential misuse if affected.
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/)
+
+### 🟠 node-git-lib OS Command Injection Vulnerability
+`CVE-2020-37295 · CVSS 9.8`
+
+Node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() function, allowing attackers controlling input to execute system commands.
+
+**Do:** Upgrade node-git-lib beyond version 1.6.0.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-37295)
 
 ## 2026-12-23
 
@@ -109,7 +161,7 @@ Quantum CatDV Server contains an SQL injection vulnerability allowing authentica
 
 **Do:** Apply vendor mitigations for CVE-2026-156442 immediately.
 
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-156442)
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-156442) · [SecurityWeek](https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/)
 
 ### 🔴 Quantum CatDV Server Authentication Bypass
 `CVE-2026-156441 · EPSS 0.01 · CISA KEV`
@@ -127,7 +179,7 @@ Six Apart Movable Type contains an OS command injection vulnerability in mt-wiza
 
 **Do:** Apply vendor mitigations for CVE-2026-125615 immediately.
 
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-125615)
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-125615) · [SecurityWeek](https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/)
 
 ### 🔴 Six Apart Movable Type Information Disclosure Flaw
 `CVE-2026-144980 · EPSS 0.01 · CISA KEV`
@@ -184,13 +236,13 @@ A cluster of news sites, including Khaleej Times, was observed serving Coruna an
 [The Hacker News](https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html)
 
 ### 🟠 Trellix Patches Critical HX Appliance Flaws
-`exploited`
+`CVE-2026-107101 · exploited`
 
 Trellix patched three critical vulnerabilities in its HX appliance line, with potential links to zero-day attacks.
 
 **Do:** Update Trellix HX appliances to the latest patched versions.
 
-[SecurityWeek](https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/)
+[SecurityWeek](https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/) · [The Hacker News](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
 
 ### 🟠 Sompo Japan Insurance Breach Exposes 27.57 Million Records
 `exploited`
@@ -287,7 +339,7 @@ A critical flaw (CVE-2026-155101) in MongoDB Ops Manager allows unauthenticated 
 
 **Do:** Disable self-registration in MongoDB Ops Manager and apply vendor patches immediately.
 
-[The Hacker News](https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html)
+[The Hacker News](https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/)
 
 ### 🟠 Grafana SQL Expressions Critical Arbitrary Code Execution Flaw
 
@@ -1484,14 +1536,6 @@ Abbott has begun notifying 14.5 million individuals affected by a cyberattack on
 
 [SecurityWeek](https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/)
 
-### 🟠 PHP Apache Module Critical Remote Code Execution Flaws
-
-PHP patched 15 security flaws, including two critical RCE vulnerabilities in its Apache module dating back to 2003 and 2005.
-
-**Do:** Upgrade PHP to the latest supported patched versions.
-
-[The Hacker News](https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/) · [SecurityWeek](https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/) · [The Hacker News](https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html)
-
 ### 🟠 DPS Telecom NetGuardian832-G5 Multiple Critical Flaws
 `CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328 …`
 
@@ -1519,24 +1563,6 @@ Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT <=4.0.0-260302 contains hard-coded credent
 
 [CISA Advisories](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07)
 
-### 🟠 OpenShift Data Foundation OLMv0 Role Aggregation Privilege Escalation
-`CVE-2026-154890 · CVSS 9.9 · EPSS 0.01`
-
-A privilege escalation flaw in Operator Lifecycle Manager v0 role aggregation allows namespace-scoped users to access sensitive storage secrets or compromise volume snapshots.
-
-**Do:** Upgrade OpenShift Data Foundation and apply vendor-supplied patches for OLMv0 role aggregation.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-154890)
-
-### 🟠 BiJetSoft BIOS Report Hard-Coded Cryptographic Key
-`CVE-2026-154860 · CVSS 10.0 · exploited`
-
-BiJetSoft BIOS Report 6.1 and 7.0 contain a hard-coded cryptographic key in the Authentication Remember-Me Cookie Handler, with public exploits available.
-
-**Do:** Apply patches from the vendor or restrict access to vulnerable systems.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-154860)
-
 ### 🟠 Germany BSI Sinkholes Keenadu Android Malware and Displays Warnings
 `exploited`
 
@@ -1554,141 +1580,6 @@ Attackers abused the genuine jsDelivr CDN to serve malicious JavaScript disguise
 **Do:** Audit web applications for unauthorized external script loading and CSP violations.
 
 [The Hacker News](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html)
-
-### 🟠 GhostBroker Android Malware Uses Multiple Exploits to Root Devices
-`exploited`
-
-A new Android malware named GhostBroker utilizes over 100 exploits to root compromised devices.
-
-**Do:** Avoid downloading unverified investment applications and keep mobile devices updated.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/)
-
-### 🟠 Italian Luxury Fashion Houses Investigate Ransomware Incidents
-`exploited`
-
-Brunello Cucinelli and Loro Piana are investigating suspected ransomware attacks following extortion claims affecting multiple luxury brands.
-
-**Do:** Monitor internal systems for unauthorized access and review offline backup integrity.
-
-[The Record](https://therecord.media/italy-fashion-ransomware-cyberattacks)
-
-### 🟠 Wasmtime Cranelift Jump Offset Calculation Memory Corruption
-`CVE-2026-147386 · CVSS 9.8 · EPSS 0.01`
-
-An integer overflow flaw in Wasmtime's Cranelift code generator near memory boundaries can lead to memory corruption and potential RCE or DoS.
-
-**Do:** Update Wasmtime to a version containing the Cranelift fix.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147386)
-
-### 🟠 Cost Management Metrics Operator Credential and Metrics Disclosure
-`CVE-2026-152219 · CVSS 9.9`
-
-A path concatenation flaw in Cost Management Metrics Operator allows users modifying CostManagementMetricsConfig to redirect uploads containing credentials or cluster usage data.
-
-**Do:** Upgrade Cost Management Metrics Operator to the fixed version.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-152219)
-
-### 🟠 HAVELSAN Liman MYS Authorization Bypass Flaw
-`CVE-2026-154142 · CVSS 9.9`
-
-An incorrect authorization vulnerability in HAVELSAN Liman MYS versions 2.3.5-1136 up to 2.3.7 allows unconstrained access to restricted functionalities.
-
-**Do:** Upgrade Liman MYS to version 2.3.7 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-154142)
-
-### 🟠 @remix-run/data-table SQL Injection Vulnerability
-`CVE-2026-154719 · CVSS 9.8 · EPSS 0.01`
-
-A SQL injection flaw in @remix-run/data-table before 1.1.0 via the sql tagged-template helper allows unauthenticated attackers to read, modify, or delete database data.
-
-**Do:** Upgrade @remix-run/data-table to version 1.1.0 or higher.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-154719)
-
-### 🟠 Nette php-generator Code Injection Vulnerability
-`CVE-2026-154729 · CVSS 9.8 · EPSS 0.01`
-
-A code injection flaw in Nette php-generator before 4.2.5 allows attackers to execute arbitrary PHP code via unvalidated array keys used as named arguments.
-
-**Do:** Upgrade Nette php-generator to version 4.2.5 or higher.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-154729)
-
-### 🟠 HeadlessX Missing Authentication in API Proxy Route
-`CVE-2026-154738 · CVSS 9.8 · EPSS 0.01`
-
-A missing authentication vulnerability in HeadlessX before 2.2.0 allows unauthenticated attackers to invoke internal API routes via the dashboard proxy.
-
-**Do:** Upgrade HeadlessX to version 2.2.0 or higher.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-154738)
-
-### 🟠 MintHCM Weak Password Recovery Account Takeover
-`CVE-2026-154822 · CVSS 9.8 · EPSS 0.01`
-
-A weak password recovery flaw in MintHCM before 4.3.6 allows unauthenticated attackers to reset administrator passwords using unrelated tokens.
-
-**Do:** Upgrade MintHCM to version 4.3.6 or higher.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-154822)
-
-### 🟠 Monoscope Unauthenticated SQL Injection Flaw
-`CVE-2026-154827 · CVSS 9.8 · EPSS 0.01`
-
-An SQL injection vulnerability in Monoscope before 0.6.32 via the GET /chart_data_shot endpoint allows unauthenticated attackers to read multi-tenant data.
-
-**Do:** Upgrade Monoscope to version 0.6.32 or higher.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-154827)
-
-### 🟠 AWS Load Balancer Operator Namespace TargetGroupBinding Flaw
-`CVE-2026-154998 · CVSS 9.1`
-
-An authorization flaw in AWS Load Balancer Operator via OLMv0 role aggregation allows namespace users to bind arbitrary AWS target groups to operator-managed resources.
-
-**Do:** Review and update AWS Load Balancer Operator permissions and OpenShift OLM configurations.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-154998)
-
-### 🟠 Edrys Default Secret Authentication Bypass Flaw
-`CVE-2026-155018 · CVSS 9.3`
-
-Edrys through commit 9aae4c8 contains an authentication bypass via a default secret fallback, allowing attackers to forge tokens and impersonate teachers.
-
-**Do:** Update Edrys and ensure custom non-default secrets are configured.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155018)
-
-### 🟠 Govee Home Android App Embedded Cloud API Signing Secret
-`CVE-2026-127225 · CVSS 9.3`
-
-The Govee Home Android app through 7.6.21 embeds the secret used to sign cloud API session tokens, allowing unauthenticated account takeovers and data enumeration.
-
-**Do:** Upgrade Govee Home Android application to the latest version.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127225)
-
-### 🟠 Govee Home Cloud API Password-Reset Brute-Force Flaw
-`CVE-2026-127226 · CVSS 9.3`
-
-The Govee Home cloud API lacked rate limiting on password-reset 4-digit codes, allowing unauthenticated code-guessing attacks until fixed on November 16, 2026.
-
-**Do:** Ensure all client applications enforce strict rate limiting on authentication and reset endpoints.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127226)
-
-### 🟠 AnthonyGress lab-dash Hard-Coded JWT Secret RCE
-`CVE-2026-155113 · CVSS 9.4`
-
-AnthonyGress lab-dash before 2.0.0 uses a hard-coded JWT signing secret when unconfigured, enabling admin token forgery and remote code execution via Docker.
-
-**Do:** Upgrade lab-dash to version 2.0.0+ and ensure the SECRET environment variable is set.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155113)
 
 ### 🟠 Tozed Kangwei ZLT X300 CPE Router Command Injection (CVE-2026-147761)
 `CVE-2026-147761`

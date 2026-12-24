@@ -1,5 +1,151 @@
 [
  {
+  "key": "rss:https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code",
+  "tier": "watch",
+  "score": 69,
+  "headline": "ScyllaDB Cloud Breach Exposes Source Code and Customer Data",
+  "tldr": "A threat actor exploited a zero-day vulnerability to gain access to ScyllaDB’s development, CI/CD, and production environments, exposing data and source code.",
+  "action": "Review cloud environment access logs and apply vendor security updates.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
+   }
+  ],
+  "first_seen": "2026-12-24T17:19:46+00:00",
+  "updated": "2026-12-24T17:19:46+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+  "tier": "watch",
+  "score": 66,
+  "headline": "PaperCut NG and MF Servers Targeted in AI-Assisted Attacks",
+  "tldr": "PaperCut warns that threat actors are using AI tools to exploit complex multi-step vulnerability chains in internet-facing PaperCut NG and MF servers.",
+  "action": "Audit exposure of PaperCut NG and MF servers and apply latest vendor patches and mitigations.",
+  "category": "exploitation",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+   }
+  ],
+  "first_seen": "2026-12-24T17:19:46+00:00",
+  "updated": "2026-12-24T17:19:46+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers",
+  "tier": "watch",
+  "score": 61,
+  "headline": "KFC Japan Data Breach Exposes Customer Information",
+  "tldr": "KFC Japan disclosed a data breach affecting up to 17.45 million customers after hackers compromised a third-party cloud-based data analytics service.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+   }
+  ],
+  "first_seen": "2026-12-24T17:19:46+00:00",
+  "updated": "2026-12-24T17:19:46+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Card-Skimming Campaign Affects 300+ Payment Pages",
+  "tldr": "A card-skimming campaign has compromised over 300 payment pages across eight countries, including municipal and utility portals.",
+  "action": "Audit web checkout pages for unauthorized scripts and third-party code integrity.",
+  "category": "malware",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+   }
+  ],
+  "first_seen": "2026-12-24T17:19:46+00:00",
+  "updated": "2026-12-24T17:19:46+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-159417",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Convex Auth Improper Authentication Vulnerability",
+  "tldr": "Convex Auth before 0.0.99 contains an improper authentication flaw allowing unauthenticated attackers to take over accounts by manipulating email and phone parameters.",
+  "action": "Upgrade Convex Auth to 0.0.99 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-159417"
+  ],
+  "cvss": 9.3,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159417"
+   }
+  ],
+  "first_seen": "2026-12-24T17:19:46+00:00",
+  "updated": "2026-12-24T17:19:46+00:00"
+ },
+ {
+  "key": "nvd:CVE-2020-37295",
+  "tier": "watch",
+  "score": 51,
+  "headline": "node-git-lib OS Command Injection Vulnerability",
+  "tldr": "Node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() function, allowing attackers controlling input to execute system commands.",
+  "action": "Upgrade node-git-lib beyond version 1.6.0.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2020-37295"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-37295"
+   }
+  ],
+  "first_seen": "2026-12-24T17:19:46+00:00",
+  "updated": "2026-12-24T17:19:46+00:00"
+ },
+ {
   "key": "rss:https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
   "tier": "watch",
   "score": 56,
@@ -17,10 +163,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
    }
   ],
   "first_seen": "2026-12-24T08:58:26+00:00",
-  "updated": "2026-12-24T08:58:26+00:00"
+  "updated": "2026-12-24T17:19:46+00:00"
  },
  {
   "key": "nvd:CVE-2026-155818",
@@ -58,7 +208,8 @@
   "exploited": false,
   "kev": false,
   "cves": [
-   "CVE-2026-159152"
+   "CVE-2026-159152",
+   "CVE-2026-159443"
   ],
   "cvss": 10.0,
   "epss": null,
@@ -67,10 +218,14 @@
    {
     "source": "NVD",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159152"
+   },
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159443"
    }
   ],
   "first_seen": "2026-12-24T00:28:49+00:00",
-  "updated": "2026-12-24T00:28:49+00:00"
+  "updated": "2026-12-24T17:19:46+00:00"
  },
  {
   "key": "nvd:CVE-2026-159153",
@@ -268,10 +423,14 @@
    {
     "source": "CISA KEV",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/"
    }
   ],
   "first_seen": "2026-12-23T19:06:48+00:00",
-  "updated": "2026-12-23T19:06:48+00:00"
+  "updated": "2026-12-24T17:19:46+00:00"
  },
  {
   "key": "kev:CVE-2026-156441",
@@ -322,10 +481,14 @@
    {
     "source": "CISA KEV",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
    }
   ],
   "first_seen": "2026-12-23T19:06:48+00:00",
-  "updated": "2026-12-23T19:06:48+00:00"
+  "updated": "2026-12-24T17:19:46+00:00"
  },
  {
   "key": "kev:CVE-2026-144980",
@@ -646,10 +809,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
    }
   ],
   "first_seen": "2026-12-23T19:06:48+00:00",
-  "updated": "2026-12-23T19:06:48+00:00"
+  "updated": "2026-12-24T17:19:46+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
@@ -899,7 +1066,9 @@
   "category": "vulnerability",
   "exploited": true,
   "kev": false,
-  "cves": [],
+  "cves": [
+   "CVE-2026-107101"
+  ],
   "cvss": null,
   "epss": null,
   "watch": "",
@@ -907,10 +1076,14 @@
    {
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
    }
   ],
   "first_seen": "2026-12-23T11:37:05+00:00",
-  "updated": "2026-12-23T11:37:05+00:00"
+  "updated": "2026-12-24T17:19:46+00:00"
  },
  {
   "key": "rss:https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info",
