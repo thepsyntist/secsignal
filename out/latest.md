@@ -20,6 +20,15 @@ A leaked Eclipse Adoptium marketplace signing key was used to sign an altered ma
 
 [The Hacker News](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)
 
+### 🟠 iOS AirDrop Certificate Validation Flaw
+`CVE-2026-114015 · EPSS 0.01`
+
+A certificate flaw in iOS tracked as CVE-2026-114015 allowed a nearby attacker to push a file via AirDrop that opened without user interaction. Apple patched the vulnerability in iOS 27.3.1.
+
+**Do:** Upgrade to iOS 27.3.1 or later.
+
+[The Hacker News](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
+
 ## 2026-12-24
 
 ### 🟠 Singapore NHG Health Data Breach Affects 1.1 Million
@@ -1184,24 +1193,6 @@ Konami disclosed a data breach affecting up to 2.24 million accounts dating back
 
 ## 2026-12-18
 
-### 🔴 SonicWall SMA 1000 Auth Bypass Exploited in the Wild (CVE-2026-152654)
-`CVE-2026-152654 · exploited`
-
-A critical authentication bypass in the management REST API of SonicWall SMA 1000 Series appliances is suspected of being exploited in the wild.
-
-**Do:** Apply the latest security updates provided by SonicWall immediately.
-
-[The Hacker News](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/) · [SecurityWeek](https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/)
-
-### 🔴 ServiceNow AI Platform Critical Sandbox Escape RCE (CVE-2026-138442)
-`CVE-2026-138442 · exploited`
-
-A critical sandbox escape vulnerability in the ServiceNow AI Platform allows unauthenticated users to execute arbitrary code. Exploitation has been observed.
-
-**Do:** Apply ServiceNow security updates immediately.
-
-[The Hacker News](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html)
-
 ### 🔴 LiteLLM Proxy Flaws Enable Admin Takeover and API Key Theft
 
 Vulnerabilities in open-source AI gateway LiteLLM allow callers with any valid key to gain full administrative control and read stored AI provider and master keys.
@@ -1209,15 +1200,6 @@ Vulnerabilities in open-source AI gateway LiteLLM allow callers with any valid k
 **Do:** Review LiteLLM advisories and apply available patches immediately.
 
 [The Hacker News](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html)
-
-### 🔴 Linksys LN1400, MBE7000, MX6200 JNAP Command Injection
-`CVE-2026-155219 · CVSS 9.1 · exploited`
-
-A remote OS command injection vulnerability in setup.lua of Linksys LN1400, MBE7000 and MX6200 version 1.0.14 via JNAP StopBlinkingNodeLed has a public exploit.
-
-**Do:** Apply vendor patches or restrict management access on affected Linksys routers.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155219)
 
 ### 🔴 CVE-2026-152070: Acronis Backup Improper Authorization Vulnerability
 `CVE-2026-146857, CVE-2026-146859, CVE-2026-146868, CVE-2026-146879 … · EPSS 0.00 · CISA KEV`
@@ -1323,24 +1305,6 @@ Polish energy companies Orlen and Tauron reported disruptive cyberattacks and da
 
 [The Record](https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions)
 
-### 🟠 Broadcom VMware Critical Heap Out-of-Bounds RCE Flaws
-`CVE-2026-149556`
-
-Broadcom released updates for 13 vulnerabilities in VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including critical heap out-of-bounds memory access issues allowing arbitrary code execution.
-
-**Do:** Apply VMware patches across affected ESX, vCenter, and virtualization products.
-
-[The Hacker News](https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html)
-
-### 🟠 Acronis Backup Plugin for cPanel PrivEsc Exploited in Attacks
-`exploited`
-
-Attackers exploited two high-severity privilege escalation flaws in the Acronis Backup plugin for cPanel & WHM in targeted attacks. Update to build 1.9.3.1039.
-
-**Do:** Upgrade the Acronis Backup plugin for cPanel to version 1.9.3.1039 or later.
-
-[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html) · [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html) · [SecurityWeek](https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/)
-
 ### 🟠 Red Hat OpenShift Logging Operator Privilege Escalation (CVE-2026-154329)
 `CVE-2026-154329 · CVSS 9.9 · EPSS 0.01`
 
@@ -1367,15 +1331,6 @@ ZITADEL versions 4.15.2 before 4.20.8 contain a privilege escalation flaw allowi
 **Do:** Upgrade ZITADEL to version 4.20.8 or later.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155597)
-
-### 🟠 1Password Incident: Fake Job Interview Leads to Data Theft
-`exploited`
-
-Attackers used a stolen developer token from a compromised personal computer to access customer account records. Encrypted vaults and keys were not accessed.
-
-**Do:** Review internal developer onboarding and endpoint security controls against social engineering campaigns.
-
-[The Hacker News](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/) · [The Record](https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front) · [SecurityWeek](https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/)
 
 ### 🟠 Microsoft Security Scan Triggers Multi-Region Azure Storage Outage
 

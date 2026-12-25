@@ -1,5 +1,30 @@
 [
  {
+  "key": "rss:https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+  "tier": "watch",
+  "score": 56,
+  "headline": "iOS AirDrop Certificate Validation Flaw",
+  "tldr": "A certificate flaw in iOS tracked as CVE-2026-114015 allowed a nearby attacker to push a file via AirDrop that opened without user interaction. Apple patched the vulnerability in iOS 27.3.1.",
+  "action": "Upgrade to iOS 27.3.1 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-114015"
+  ],
+  "cvss": null,
+  "epss": 0.00885,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+   }
+  ],
+  "first_seen": "2026-12-25T14:06:00+00:00",
+  "updated": "2026-12-25T14:06:00+00:00"
+ },
+ {
   "key": "rss:https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
   "tier": "act",
   "score": 72,
