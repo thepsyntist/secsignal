@@ -10,7 +10,15 @@ A backdoor capable of running a payload with root privileges was discovered in a
 
 **Do:** Update anacron to a patched version and audit systems for unauthorized modifications.
 
-[The Hacker News](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html)
+[The Hacker News](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/)
+
+### 🟠 Adminer Pre-Auth RCE Vulnerability in PostgreSQL Login
+
+Adminer version 6.3.4 fixes a critical pre-authentication RCE flaw (CVSS 9.8) allowing unauthenticated users to execute code via the PostgreSQL login page. The official Docker image is currently shipping the vulnerable version.
+
+**Do:** Upgrade Adminer to 6.3.4+ and update official Docker images.
+
+[The Hacker News](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html)
 
 ### 🟠 Eclipse Adoptium Temurin 17 Marketplace Listing Altered via Leaked Key
 
@@ -19,6 +27,13 @@ A leaked Eclipse Adoptium marketplace signing key was used to sign an altered ma
 **Do:** Verify integrity of Eclipse Temurin 17 builds deployed from the marketplace during the incident.
 
 [The Hacker News](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)
+
+### 🟠 Coinbase Deposit Processing Bug Exploited to Steal Corporate Funds
+`exploited`
+
+Attackers exploited a deposit processing bug in Coinbase to steal a small amount of corporate funds. The bug has been patched, and customer funds were not affected.
+
+[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)
 
 ### 🟠 iOS AirDrop Certificate Validation Flaw
 `CVE-2026-114015 · EPSS 0.01`
@@ -1193,14 +1208,6 @@ Konami disclosed a data breach affecting up to 2.24 million accounts dating back
 
 ## 2026-12-18
 
-### 🔴 LiteLLM Proxy Flaws Enable Admin Takeover and API Key Theft
-
-Vulnerabilities in open-source AI gateway LiteLLM allow callers with any valid key to gain full administrative control and read stored AI provider and master keys.
-
-**Do:** Review LiteLLM advisories and apply available patches immediately.
-
-[The Hacker News](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html)
-
 ### 🔴 CVE-2026-152070: Acronis Backup Improper Authorization Vulnerability
 `CVE-2026-146857, CVE-2026-146859, CVE-2026-146868, CVE-2026-146879 … · EPSS 0.00 · CISA KEV`
 
@@ -1290,109 +1297,6 @@ Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web 
 **Do:** Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
 
 [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-155112)
-
-### 🟠 Deloitte Data Breach Exposes Payroll Info of 390,000 Employees
-`exploited`
-
-Accounting firm Deloitte revealed that attackers stole payroll data of nearly 390,000 employees during a September security breach.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/)
-
-### 🟠 Polish Energy Giants Orlen and Tauron Report Cyberattacks
-`exploited`
-
-Polish energy companies Orlen and Tauron reported disruptive cyberattacks and data breach investigations.
-
-[The Record](https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions)
-
-### 🟠 Red Hat OpenShift Logging Operator Privilege Escalation (CVE-2026-154329)
-`CVE-2026-154329 · CVSS 9.9 · EPSS 0.01`
-
-A privilege escalation vulnerability in the Red Hat OpenShift Logging Operator allows tenant users to bind the cluster-wide metadata-reader ClusterRole via custom resources. The issue is resolved in updated operator releases.
-
-**Do:** Upgrade Red Hat OpenShift Logging Operator to the latest patched version.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-154329)
-
-### 🟠 ZITADEL Management API Privilege Escalation (CVE-2026-155594)
-`CVE-2026-155594 · CVSS 9.9`
-
-ZITADEL 4.2.0 before 4.20.8 fails to validate project-scoped roles in the Management API V1 project-creation endpoint, allowing organization creators to assign themselves IAM_OWNER or SYSTEM_OWNER roles.
-
-**Do:** Upgrade ZITADEL to version 4.20.8 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155594)
-
-### 🟠 ZITADEL User Impersonation Privilege Escalation (CVE-2026-155597)
-`CVE-2026-155597 · CVSS 9.6`
-
-ZITADEL versions 4.15.2 before 4.20.8 contain a privilege escalation flaw allowing organization administrators to impersonate users across organizations by specifying arbitrary user IDs.
-
-**Do:** Upgrade ZITADEL to version 4.20.8 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155597)
-
-### 🟠 Microsoft Security Scan Triggers Multi-Region Azure Storage Outage
-
-An internal Microsoft security scan exposed a dormant Host Agent bug, causing Azure Storage servers to go offline across multiple regions.
-
-[SecurityWeek](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/)
-
-### 🟠 Apache Traffic Server Patches 39 Vulnerabilities Including CVSS 10.0 Flaws
-
-The Apache Software Foundation fixed 39 security flaws in Apache Traffic Server caching proxy, including critical request-smuggling and access-bypass issues in versions 9.2.17 and 10.2.2.
-
-**Do:** Upgrade Apache Traffic Server to version 9.2.17 or 10.2.2.
-
-[The Hacker News](https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html) · [SecurityWeek](https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/)
-
-### 🟠 Wave of Cyber Incidents Hits Over 20 UK Brands via Shared Suppliers
-`exploited`
-
-At least 22 brands in Britain reported data breaches over a 10-day period, impacting customer personal data via shared technology suppliers.
-
-[The Record](https://therecord.media/british-brands-report-wave-of-christmas-breaches)
-
-### 🟠 Iranian Hackers Use Fake Think-Tank Sites to Deliver Backdoors
-`exploited`
-
-Suspected Iranian threat actors leveraged fake Atlantic Council and CBS News web pages to distribute macOS and Windows backdoors targeting experts.
-
-[The Hacker News](https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html)
-
-### 🟠 UK ICO Reprimands HMRC Over Unpatched Oracle WebLogic Flaw
-`CVE-2017-10271 · EPSS 1.00 · CISA KEV`
-
-
-
-[The Record](https://therecord.media/british-tax-agency-hacked-and-never-told-victims)
-
-### 🟠 EticSoft SanalPosPRO PrestaShop Auth Bypass (CVE-2026-138673)
-`CVE-2026-138673 · CVSS 9.8`
-
-A missing authentication vulnerability in the EticSoft SanalPosPRO PrestaShop Payment Module (versions 10.1.0 before 10.1.1) allows unauthenticated authentication bypass.
-
-**Do:** Update SanalPosPRO PrestaShop Payment Module to version 10.1.1 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138673)
-
-### 🟠 GuruxDLMS.c IPv6 Heap Buffer Overflow (CVE-2026-155634)
-`CVE-2026-155634 · CVSS 9.1`
-
-GuruxDLMS.c before 9.0.2608.1701 contains a heap-based buffer overflow in cosem_copyIP6Address() allowing remote unauthenticated attackers to crash the application via oversized IPv6 addresses.
-
-**Do:** Update GuruxDLMS.c to version 9.0.2608.1701 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155634)
-
-### 🟠 GuruxDLMS.c Out-of-Bounds Write (CVE-2026-155680)
-`CVE-2026-155680 · CVSS 9.1`
-
-GuruxDLMS.c before 9.0.2608.1701 contains an out-of-bounds write vulnerability in apdu_parsePDU() allowing remote unauthenticated attackers to overwrite security state via crafted AARQ requests.
-
-**Do:** Update GuruxDLMS.c to version 9.0.2608.1701 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155680)
 
 ### 🟠 Polish energy giants hit by cyberattacks disrupting gas station sales
 

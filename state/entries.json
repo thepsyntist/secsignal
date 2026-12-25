@@ -1,5 +1,51 @@
 [
  {
+  "key": "rss:https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Adminer Pre-Auth RCE Vulnerability in PostgreSQL Login",
+  "tldr": "Adminer version 6.3.4 fixes a critical pre-authentication RCE flaw (CVSS 9.8) allowing unauthenticated users to execute code via the PostgreSQL login page. The official Docker image is currently shipping the vulnerable version.",
+  "action": "Upgrade Adminer to 6.3.4+ and update official Docker images.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "docker",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+   }
+  ],
+  "first_seen": "2026-12-25T19:56:35+00:00",
+  "updated": "2026-12-25T19:56:35+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Coinbase Deposit Processing Bug Exploited to Steal Corporate Funds",
+  "tldr": "Attackers exploited a deposit processing bug in Coinbase to steal a small amount of corporate funds. The bug has been patched, and customer funds were not affected.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+   }
+  ],
+  "first_seen": "2026-12-25T19:56:35+00:00",
+  "updated": "2026-12-25T19:56:35+00:00"
+ },
+ {
   "key": "rss:https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
   "tier": "watch",
   "score": 56,
@@ -42,10 +88,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
    }
   ],
   "first_seen": "2026-12-25T06:23:02+00:00",
-  "updated": "2026-12-25T06:23:02+00:00"
+  "updated": "2026-12-25T19:56:35+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
@@ -16267,60 +16317,6 @@
   "updated": "2026-11-26T00:29:56+00:00"
  },
  {
-  "key": "rss:https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
-  "tier": "act",
-  "score": 79,
-  "headline": "US Treasury FinCEN takes systems offline after cyber incident",
-  "tldr": "The U.S. Treasury Department's Financial Crimes Enforcement Network experienced unauthorized access to a subset of systems and took them offline.",
-  "action": "Review reporting deadlines and follow FinCEN guidance for BSA filings.",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/treasury-fincen-takes-systems-offline-after-cyber-incident"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/us-treasurys-fincen-disconnects-systems-following-cyber-incident/"
-   }
-  ],
-  "first_seen": "2026-11-25T14:32:47+00:00",
-  "updated": "2026-11-25T14:32:47+00:00"
- },
- {
-  "key": "rss:https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks",
-  "tier": "act",
-  "score": 77,
-  "headline": "CISA adds Drupal flaw found by Anthropic scanner to KEV",
-  "tldr": "A Drupal vulnerability discovered by an AI scanner is actively exploited in attacks, leading to a CISA emergency directive.",
-  "action": "Patch Drupal installations per CISA KEV timeline.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/"
-   }
-  ],
-  "first_seen": "2026-11-25T14:32:47+00:00",
-  "updated": "2026-11-25T14:32:47+00:00"
- },
- {
   "key": "rss:https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
   "tier": "act",
   "score": 77,
@@ -16368,29 +16364,6 @@
   "updated": "2026-11-27T22:45:14+00:00"
  },
  {
-  "key": "rss:https://therecord.media/guadeloupe-ransomware-hospital-cyber",
-  "tier": "watch",
-  "score": 69,
-  "headline": "Ransomware attack disrupts Guadeloupe hospital operations",
-  "tldr": "A suspected ransomware attack impaired the University Hospital of Guadeloupe, forcing the postponement of surgeries and suspension of cancer treatments.",
-  "action": "Ensure robust backup and incident response protocols are active.",
-  "category": "outage",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/guadeloupe-ransomware-hospital-cyber"
-   }
-  ],
-  "first_seen": "2026-11-25T14:32:47+00:00",
-  "updated": "2026-11-25T14:32:47+00:00"
- },
- {
   "key": "rss:https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
   "tier": "watch",
   "score": 69,
@@ -16420,106 +16393,6 @@
   ],
   "first_seen": "2026-11-25T14:32:47+00:00",
   "updated": "2026-11-27T13:59:01+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
-  "tier": "watch",
-  "score": 69,
-  "headline": "WordPress blocks six backdoored WP Connect plugins",
-  "tldr": "WordPress proactively removed six plugins developed by WP Connect after their developer accounts were compromised to inject RCE backdoors.",
-  "action": "Verify plugin integrity and remove any unauthorized or compromised versions.",
-  "category": "supply_chain",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html"
-   }
-  ],
-  "first_seen": "2026-11-25T14:32:47+00:00",
-  "updated": "2026-11-25T14:32:47+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
-  "tier": "watch",
-  "score": 61,
-  "headline": "Com-affiliated threat actors execute vishing campaign for cloud access",
-  "tldr": "Threat actors have used vishing attacks to hijack cloud accounts across financial, healthcare, and legal sectors for extortion.",
-  "action": "Enforce phishing-resistant MFA across all cloud accounts.",
-  "category": "malware",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html"
-   }
-  ],
-  "first_seen": "2026-11-25T14:32:47+00:00",
-  "updated": "2026-11-25T14:32:47+00:00"
- },
- {
-  "key": "rss:https://www.securityweek.com/an-unclassified-cia-system-was-breached-in-a-cyberattack-ap-source-says",
-  "tier": "watch",
-  "score": 69,
-  "headline": "Unclassified CIA System Breached in Cyberattack",
-  "tldr": "An unclassified CIA system was compromised in a cyberattack, though specific details on the compromised data or attribution remain unclear.",
-  "action": "",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/an-unclassified-cia-system-was-breached-in-a-cyberattack-ap-source-says/"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/"
-   }
-  ],
-  "first_seen": "2026-11-25T02:34:32+00:00",
-  "updated": "2026-11-25T14:32:47+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems",
-  "tier": "watch",
-  "score": 53,
-  "headline": "Turnitin Discloses Unauthorized Activity on Systems",
-  "tldr": "Turnitin detected unauthorized activity involving certain customer-facing systems.",
-  "action": "",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/plagiarism-checker-turnitin-investigating-cyberattack/"
-   }
-  ],
-  "first_seen": "2026-11-25T02:34:32+00:00",
-  "updated": "2026-11-25T14:32:47+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
