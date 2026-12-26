@@ -1,5 +1,32 @@
 [
  {
+  "key": "rss:https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Supré and Nexi Data Breaches Expose Payment Card Data",
+  "tldr": "Australian fashion retailer Supré and Italian payments group Nexi disclosed data breaches involving card-skimming and unauthorized access that exposed credit card data for tens of thousands of customers.",
+  "action": "Review payment gateway scripts and monitor for unauthorized data exfiltration.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+   }
+  ],
+  "first_seen": "2026-12-26T13:24:38+00:00",
+  "updated": "2026-12-26T13:24:38+00:00"
+ },
+ {
   "key": "nvd:CVE-2026-160086",
   "tier": "act",
   "score": 72,
@@ -15830,33 +15857,6 @@
   "updated": "2026-11-26T21:41:29+00:00"
  },
  {
-  "key": "rss:https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-  "tier": "watch",
-  "score": 66,
-  "headline": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-  "tldr": "Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed. \"While we took immediate steps to contain the incident, the attacker gained access to some of our backend systems and accessed a",
-  "action": "",
-  "category": "",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "github",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/"
-   }
-  ],
-  "first_seen": "2026-11-26T11:01:52+00:00",
-  "updated": "2026-11-26T11:01:52+00:00"
- },
- {
   "key": "kev:CVE-2026-103406",
   "tier": "act",
   "score": 84,
@@ -15913,35 +15913,6 @@
   ],
   "first_seen": "2026-11-26T00:29:56+00:00",
   "updated": "2026-11-26T21:41:29+00:00"
- },
- {
-  "key": "kev:CVE-2026-133275",
-  "tier": "act",
-  "score": 79,
-  "headline": "Mitel MiCollab AWV Unrestricted File Upload CVE-2026-133275",
-  "tldr": "Mitel MiCollab Audio, Web and Video Conferencing component suffers from insufficient file type validation, enabling arbitrary file uploads by unauthenticated attackers.",
-  "action": "Apply vendor mitigations per CISA KEV instructions.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2026-133275"
-  ],
-  "cvss": null,
-  "epss": 0.00315,
-  "watch": "",
-  "links": [
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133275"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html"
-   }
-  ],
-  "first_seen": "2026-11-26T00:29:56+00:00",
-  "updated": "2026-11-26T11:01:52+00:00"
  },
  {
   "key": "rss:https://therecord.media/fifa-data-breach-limited",

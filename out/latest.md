@@ -40,6 +40,15 @@ OpenSign before 3.3.1 contains a missing authorization vulnerability allowing un
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160131)
 
+### 🟠 Supré and Nexi Data Breaches Expose Payment Card Data
+`exploited`
+
+Australian fashion retailer Supré and Italian payments group Nexi disclosed data breaches involving card-skimming and unauthorized access that exposed credit card data for tens of thousands of customers.
+
+**Do:** Review payment gateway scripts and monitor for unauthorized data exfiltration.
+
+[The Hacker News](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html) · [The Hacker News](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
+
 ## 2026-12-25
 
 ### 🔴 Linux Backdoor Discovered in Debian and Ubuntu Anacron Package
@@ -1166,24 +1175,6 @@ IBM Financial Transaction Manager versions 4.0.6.0 through 4.0.11.2 contain a cr
 
 ## 2026-12-19
 
-### 🟠 LinkPi ENC1 Missing Authentication Remote Command Injection
-`CVE-2026-155911 · CVSS 9.8`
-
-LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication flaw in /link/relay.php allowing unauthenticated attackers to execute shell commands as root.
-
-**Do:** Restrict network access to LinkPi ENC1 management interfaces and apply vendor firmware updates.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155911)
-
-### 🟠 LinkPi ENC1 Unauthenticated OS Command Injection
-`CVE-2026-155912 · CVSS 9.8`
-
-LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in /link/upgrade.php allowing root command execution.
-
-**Do:** Restrict network access to LinkPi ENC1 interfaces and apply vendor firmware updates.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155912)
-
 ### 🟠 Fake fixes in GitHub issues push malware via PowerShell
 `exploited`
 
@@ -1192,33 +1183,6 @@ Threat actors are replying to GitHub bug reports in OpenAI Codex, Anthropic Clau
 **Do:** Warn developers not to execute untrusted PowerShell scripts or commands suggested in GitHub issue comments.
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/)
-
-### 🟠 IBM Netezza Appliance CallHome and NPS Format String RCE
-`CVE-2026-128891 · CVSS 9.8`
-
-IBM Netezza Appliance CallHome, NPS, and Cyclops contain a format string vulnerability allowing remote code execution due to an unbounded '%s' placeholder.
-
-**Do:** Apply available patches or updates provided by IBM for Netezza appliances.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128891)
-
-### 🟠 Agenta Default Credentials Admin Takeover Flaw
-`CVE-2026-155908 · CVSS 9.8`
-
-Agenta before 0.133.2 contains a default credentials vulnerability allowing unauthenticated remote attackers to gain administrator access when AGENTA_AUTH_KEY is unset.
-
-**Do:** Upgrade Agenta to version 0.133.2 or later and ensure AGENTA_AUTH_KEY is properly configured.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155908)
-
-### 🟠 llama.cpp Out-of-Bounds Read and Write Vulnerability
-`CVE-2026-155920 · CVSS 9.8`
-
-llama.cpp builds b12658 through b13467 contain an out-of-bounds read and write vulnerability in deserialize_tensor() allowing attackers to read and write server process memory.
-
-**Do:** Update llama.cpp beyond build b13467.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155920)
 
 ### 🟠 Konami data breach exposes up to 2.24 million accounts
 `exploited`
