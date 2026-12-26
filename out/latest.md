@@ -2,6 +2,44 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-26
+
+### 🔴 authentik Proxy Outpost Authentication Bypass Vulnerability
+`CVE-2026-160086 · CVSS 9.3`
+
+authentik before 2026.5.9 and versions 2026.8.0 through 2026.8.6 contain an authentication bypass flaw in the proxy outpost's nginx forward-auth handler. Unauthenticated attackers can use traversal sequences to bypass session checks and gain read and write access to protected upstream resources.
+
+**Do:** Upgrade authentik to 2026.5.9 or 2026.8.7+.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160086)
+
+### 🟠 OCO-Server Incorrect Authorization Vulnerability
+`CVE-2026-160090 · CVSS 9.4`
+
+OCO-Server before 1.3.0 contains an incorrect authorization vulnerability in deployment rule creation and editing functions. Authenticated users with group write permissions can create deployment rules to install packages and execute commands as root or SYSTEM on unauthorized managed computers.
+
+**Do:** Upgrade OCO-Server to 1.3.0 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160090)
+
+### 🟠 OpenSign Missing Authorization Vulnerability
+`CVE-2026-160093 · CVSS 9.3`
+
+OpenSign before 3.3.1 contains a missing authorization vulnerability allowing unauthenticated attackers to forge email login codes for any account via the Parse REST API. Attackers can obtain session tokens and compromise victim accounts.
+
+**Do:** Upgrade OpenSign to 3.3.1 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160093)
+
+### 🟠 @smenikdov/libreoffice-convert OS Command Injection Vulnerability
+`CVE-2026-160131 · CVSS 9.8`
+
+@smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles(). Attackers influencing outputDir or extOutput arguments can inject shell metacharacters to execute arbitrary commands as the Node.js process.
+
+**Do:** Upgrade @smenikdov/libreoffice-convert to 1.0.6 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160131)
+
 ## 2026-12-25
 
 ### 🔴 Linux Backdoor Discovered in Debian and Ubuntu Anacron Package
@@ -1154,23 +1192,6 @@ Threat actors are replying to GitHub bug reports in OpenAI Codex, Anthropic Clau
 **Do:** Warn developers not to execute untrusted PowerShell scripts or commands suggested in GitHub issue comments.
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/)
-
-### 🟠 FreshBooks and State Department Take Systems Offline Due to Incidents
-
-FreshBooks took its cloud accounting platform offline following a security threat, while the State Department disconnected systems amid a cybersecurity investigation.
-
-**Do:** Monitor affected vendor status pages and check internal audit logs for unauthorized access.
-
-[Ars Technica](https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/)
-
-### 🟠 Quest Diagnostics Data Breach Exposes 2.45 Million Patient Records
-`exploited`
-
-Quest Diagnostics confirmed a data breach impacting approximately 2.45 million individuals, exposing personal and medical information.
-
-**Do:** Notify potentially impacted individuals and review internal access controls.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/) · [SecurityWeek](https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/) · [SecurityWeek](https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/) · [The Record](https://therecord.media/quest-cyberattack-data-sec)
 
 ### 🟠 IBM Netezza Appliance CallHome and NPS Format String RCE
 `CVE-2026-128891 · CVSS 9.8`
