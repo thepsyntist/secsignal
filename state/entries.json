@@ -1,5 +1,30 @@
 [
  {
+  "key": "nvd:CVE-2026-160415",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Volumio OS Command Injection Vulnerability",
+  "tldr": "Volumio before 4.264 contains an OS command injection vulnerability via the Socket.IO callMethod event handler, allowing unauthenticated attackers to execute arbitrary commands.",
+  "action": "Upgrade Volumio to 4.264 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-160415"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160415"
+   }
+  ],
+  "first_seen": "2026-12-26T23:44:52+00:00",
+  "updated": "2026-12-26T23:44:52+00:00"
+ },
+ {
   "key": "rss:https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
   "tier": "watch",
   "score": 61,
@@ -110,7 +135,8 @@
   "exploited": false,
   "kev": false,
   "cves": [
-   "CVE-2026-160093"
+   "CVE-2026-160093",
+   "CVE-2026-160414"
   ],
   "cvss": 9.3,
   "epss": null,
@@ -119,10 +145,14 @@
    {
     "source": "NVD",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160093"
+   },
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160414"
    }
   ],
   "first_seen": "2026-12-26T06:10:13+00:00",
-  "updated": "2026-12-26T06:10:13+00:00"
+  "updated": "2026-12-26T23:44:52+00:00"
  },
  {
   "key": "nvd:CVE-2026-160131",
@@ -15659,314 +15689,6 @@
   ],
   "first_seen": "2026-11-27T04:19:03+00:00",
   "updated": "2026-11-27T04:19:03+00:00"
- },
- {
-  "key": "nvd:CVE-2026-137498",
-  "tier": "act",
-  "score": 75,
-  "headline": "Budibase Prototype Pollution MongoDB Filter Erasure CVE-2026-137498",
-  "tldr": "Budibase Server from 3.39.18 to 4.0.0 contains a prototype pollution vulnerability allowing unauthenticated attackers to erase MongoDB query filters and access all collection documents.",
-  "action": "Upgrade Budibase Server to version 4.0.0 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-137498"
-  ],
-  "cvss": 10.0,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137498"
-   }
-  ],
-  "first_seen": "2026-11-26T21:41:29+00:00",
-  "updated": "2026-11-26T21:41:29+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-  "tier": "act",
-  "score": 74,
-  "headline": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories",
-  "tldr": "Threat actors linked to North Korea poisoned over 7,600 GitHub repositories with a Python loader in a supply chain campaign dating back to February 2025.",
-  "action": "Audit GitHub repositories and dependencies for unauthorized Python loaders in utils or conftest.py.",
-  "category": "supply_chain",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "github",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html"
-   }
-  ],
-  "first_seen": "2026-11-26T21:41:29+00:00",
-  "updated": "2026-11-26T21:41:29+00:00"
- },
- {
-  "key": "nvd:CVE-2026-137567",
-  "tier": "watch",
-  "score": 67,
-  "headline": "llama.cpp ggml RPC server Out-of-Bounds Write CVE-2026-137567",
-  "tldr": "llama.cpp versions b11450 to b12658 contain an out-of-bounds write vulnerability in the ggml RPC server that allows unauthenticated attackers to crash the server or execute code.",
-  "action": "Upgrade llama.cpp to b12658 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-137567"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137567"
-   }
-  ],
-  "first_seen": "2026-11-26T21:41:29+00:00",
-  "updated": "2026-11-26T21:41:29+00:00"
- },
- {
-  "key": "nvd:CVE-2026-137481",
-  "tier": "watch",
-  "score": 67,
-  "headline": "Traefik Path Traversal Auth Bypass CVE-2026-137481",
-  "tldr": "Traefik before 2.11.62, 3.x before 3.7.18, and 3.8.0-rc.1 contain an auth bypass via unresolved dot-segments in the sanitizePath option, allowing unauthenticated attackers to reach protected resources.",
-  "action": "Upgrade Traefik to 2.11.62, 3.7.18, or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-137481"
-  ],
-  "cvss": 9.3,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137481"
-   }
-  ],
-  "first_seen": "2026-11-26T21:41:29+00:00",
-  "updated": "2026-11-26T21:41:29+00:00"
- },
- {
-  "key": "nvd:CVE-2026-137494",
-  "tier": "watch",
-  "score": 67,
-  "headline": "Budibase Attachment Key Object Authorization Flaw CVE-2026-137494",
-  "tldr": "Budibase before 4.0.0 contains a broken object-level authorization vulnerability allowing authenticated users with table write access to read, update, or delete other tenants' files.",
-  "action": "Upgrade Budibase to version 4.0.0 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-137494"
-  ],
-  "cvss": 9.9,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137494"
-   }
-  ],
-  "first_seen": "2026-11-26T21:41:29+00:00",
-  "updated": "2026-11-26T21:41:29+00:00"
- },
- {
-  "key": "nvd:CVE-2026-137499",
-  "tier": "watch",
-  "score": 67,
-  "headline": "Budibase OIDC Account Linking Auth Bypass CVE-2026-137499",
-  "tldr": "Budibase from 3.41.0 to 4.0.0 contains an authentication bypass via unverified-email OIDC/SSO account linking, allowing attackers to take over global Builder accounts.",
-  "action": "Upgrade Budibase to version 4.0.0 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-137499"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137499"
-   }
-  ],
-  "first_seen": "2026-11-26T21:41:29+00:00",
-  "updated": "2026-11-26T21:41:29+00:00"
- },
- {
-  "key": "nvd:CVE-2026-137536",
-  "tier": "watch",
-  "score": 67,
-  "headline": "ToolJet OAuth SSO Email Verification Auth Bypass CVE-2026-137536",
-  "tldr": "ToolJet before 3.21.94-beta contains an authentication bypass in its OAuth SSO sign-in module, allowing unauthenticated attackers to hijack user sessions using unverified emails.",
-  "action": "Upgrade ToolJet to 3.21.94-beta or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-137536"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137536"
-   }
-  ],
-  "first_seen": "2026-11-26T21:41:29+00:00",
-  "updated": "2026-11-26T21:41:29+00:00"
- },
- {
-  "key": "nvd:CVE-2026-137544",
-  "tier": "watch",
-  "score": 67,
-  "headline": "LaraDashboard Module Path Traversal RCE CVE-2026-137544",
-  "tldr": "LaraDashboard before 1.5.0 contains a path traversal vulnerability in module parsing, allowing attackers with module.create permission to achieve unauthenticated remote code execution.",
-  "action": "Upgrade LaraDashboard to 1.5.0 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-137544"
-  ],
-  "cvss": 9.4,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137544"
-   }
-  ],
-  "first_seen": "2026-11-26T21:41:29+00:00",
-  "updated": "2026-11-26T21:41:29+00:00"
- },
- {
-  "key": "nvd:CVE-2026-137550",
-  "tier": "watch",
-  "score": 59,
-  "headline": "Frappe Framework Missing Document Authorization CVE-2026-137550",
-  "tldr": "Frappe Framework before 15.122.0 and 16.50.0 lacks proper authorization checks in Document.update(), allowing unauthorized document modification or submission.",
-  "action": "Upgrade Frappe Framework to 15.122.0 or 16.50.0 respectively.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-137550"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137550"
-   }
-  ],
-  "first_seen": "2026-11-26T21:41:29+00:00",
-  "updated": "2026-11-26T21:41:29+00:00"
- },
- {
-  "key": "kev:CVE-2026-103406",
-  "tier": "act",
-  "score": 84,
-  "headline": "HPE Juniper Session Smart Conductor/Router RCE CVE-2026-103406",
-  "tldr": "HPE Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability allowing unauthenticated remote command execution as root via a crafted salt minion ID.",
-  "action": "Apply mitigations or updates per vendor instructions in accordance with CISA BOD 26-04.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2026-103406"
-  ],
-  "cvss": null,
-  "epss": 0.0086,
-  "watch": "juniper",
-  "links": [
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/"
-   }
-  ],
-  "first_seen": "2026-11-26T00:29:56+00:00",
-  "updated": "2026-11-26T21:41:29+00:00"
- },
- {
-  "key": "kev:CVE-2026-133324",
-  "tier": "act",
-  "score": 79,
-  "headline": "Mitel MiCollab AWV Auth Bypass CVE-2026-133324",
-  "tldr": "Mitel MiCollab Audio, Web and Video Conferencing component fails securely, allowing unauthenticated attackers to bypass authentication and perform unauthorized actions.",
-  "action": "Apply vendor mitigations per CISA KEV instructions.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2026-133324"
-  ],
-  "cvss": null,
-  "epss": 0.00414,
-  "watch": "",
-  "links": [
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133324"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/"
-   }
-  ],
-  "first_seen": "2026-11-26T00:29:56+00:00",
-  "updated": "2026-11-26T21:41:29+00:00"
- },
- {
-  "key": "rss:https://therecord.media/fifa-data-breach-limited",
-  "tier": "watch",
-  "score": 53,
-  "headline": "FIFA Discloses Cyberattack Accessing Personal and Business Data",
-  "tldr": "FIFA announced it is investigating a recent cyberattack that provided hackers access to a limited set of personal and business information.",
-  "action": "Monitor internal alerts and investigate any unusual activity related to FIFA networks.",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/fifa-data-breach-limited"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/"
-   }
-  ],
-  "first_seen": "2026-11-26T00:29:56+00:00",
-  "updated": "2026-11-26T21:41:29+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",

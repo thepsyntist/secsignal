@@ -13,6 +13,15 @@ authentik before 2026.5.9 and versions 2026.8.0 through 2026.8.6 contain an auth
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160086)
 
+### 🟠 Volumio OS Command Injection Vulnerability
+`CVE-2026-160415 · CVSS 9.8`
+
+Volumio before 4.264 contains an OS command injection vulnerability via the Socket.IO callMethod event handler, allowing unauthenticated attackers to execute arbitrary commands.
+
+**Do:** Upgrade Volumio to 4.264 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160415)
+
 ### 🟠 OCO-Server Incorrect Authorization Vulnerability
 `CVE-2026-160090 · CVSS 9.4`
 
@@ -23,13 +32,13 @@ OCO-Server before 1.3.0 contains an incorrect authorization vulnerability in dep
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160090)
 
 ### 🟠 OpenSign Missing Authorization Vulnerability
-`CVE-2026-160093 · CVSS 9.3`
+`CVE-2026-160093, CVE-2026-160414 · CVSS 9.3`
 
 OpenSign before 3.3.1 contains a missing authorization vulnerability allowing unauthenticated attackers to forge email login codes for any account via the Parse REST API. Attackers can obtain session tokens and compromise victim accounts.
 
 **Do:** Upgrade OpenSign to 3.3.1 or later.
 
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160093)
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160093) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160414)
 
 ### 🟠 @smenikdov/libreoffice-convert OS Command Injection Vulnerability
 `CVE-2026-160131 · CVSS 9.8`
