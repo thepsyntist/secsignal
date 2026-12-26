@@ -1,5 +1,28 @@
 [
  {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Orlando Health Confirms Disruption from ARTEX Cyberattack",
+  "tldr": "Florida healthcare system Orlando Health confirmed that recent IT disruptions and offline systems were caused by an ARTEX cyberattack.",
+  "action": "Monitor systems for unauthorized activity and follow incident response procedures.",
+  "category": "outage",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+   }
+  ],
+  "first_seen": "2026-12-26T18:56:29+00:00",
+  "updated": "2026-12-26T18:56:29+00:00"
+ },
+ {
   "key": "rss:https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
   "tier": "watch",
   "score": 61,
@@ -167,10 +190,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
    }
   ],
   "first_seen": "2026-12-25T19:56:35+00:00",
-  "updated": "2026-12-25T19:56:35+00:00"
+  "updated": "2026-12-26T18:56:29+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",

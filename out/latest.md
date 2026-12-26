@@ -40,6 +40,15 @@ OpenSign before 3.3.1 contains a missing authorization vulnerability allowing un
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160131)
 
+### 🟠 Orlando Health Confirms Disruption from ARTEX Cyberattack
+`exploited`
+
+Florida healthcare system Orlando Health confirmed that recent IT disruptions and offline systems were caused by an ARTEX cyberattack.
+
+**Do:** Monitor systems for unauthorized activity and follow incident response procedures.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/)
+
 ### 🟠 Supré and Nexi Data Breaches Expose Payment Card Data
 `exploited`
 
@@ -80,7 +89,7 @@ A leaked Eclipse Adoptium marketplace signing key was used to sign an altered ma
 
 Attackers exploited a deposit processing bug in Coinbase to steal a small amount of corporate funds. The bug has been patched, and customer funds were not affected.
 
-[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)
+[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/)
 
 ### 🟠 iOS AirDrop Certificate Validation Flaw
 `CVE-2026-114015 · EPSS 0.01`
@@ -1172,22 +1181,4 @@ IBM Financial Transaction Manager versions 4.0.6.0 through 4.0.11.2 contain a cr
 **Do:** Apply the latest iFix or update provided by IBM for FTM.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-18088)
-
-## 2026-12-19
-
-### 🟠 Fake fixes in GitHub issues push malware via PowerShell
-`exploited`
-
-Threat actors are replying to GitHub bug reports in OpenAI Codex, Anthropic Claude Code, and other repositories with fake fixes that trick users into running PowerShell malware.
-
-**Do:** Warn developers not to execute untrusted PowerShell scripts or commands suggested in GitHub issue comments.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/)
-
-### 🟠 Konami data breach exposes up to 2.24 million accounts
-`exploited`
-
-Konami disclosed a data breach affecting up to 2.24 million accounts dating back to 2003 on its online store, Konami Style.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/) · [SecurityWeek](https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/)
 
