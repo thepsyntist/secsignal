@@ -1,5 +1,155 @@
 [
  {
+  "key": "nvd:CVE-2026-160309",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Easypanel OS Command Injection Vulnerability",
+  "tldr": "An OS command injection vulnerability in Easypanel up to 2.32.0 via the /ws/serviceLogs WebSocket endpoint allows remote code execution. A public exploit is available.",
+  "action": "Upgrade Easypanel to version 2.32.2 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-160309"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160309"
+   }
+  ],
+  "first_seen": "2026-12-27T23:59:40+00:00",
+  "updated": "2026-12-27T23:59:40+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-160317",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Tektronix Series DPO OS Command Injection Vulnerability",
+  "tldr": "An OS command injection vulnerability in Tektronix Series DPO up to versions 2.24.4, 2.26.13, and 2.28.19 in the SetSFPAdapterInfo daemon allows remote code execution.",
+  "action": "Upgrade Tektronix Series DPO to version 2.30.14 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-160317"
+  ],
+  "cvss": 10.0,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160317"
+   }
+  ],
+  "first_seen": "2026-12-27T23:59:40+00:00",
+  "updated": "2026-12-27T23:59:40+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-160325",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Easypanel tRPC OS Command Injection Vulnerability",
+  "tldr": "An OS command injection vulnerability in Easypanel up to 2.32.0 affects WordPress-related tRPC procedures, allowing remote attackers to execute arbitrary commands. A public exploit is available.",
+  "action": "Upgrade Easypanel to version 2.32.2 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-160325"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160325"
+   }
+  ],
+  "first_seen": "2026-12-27T23:59:40+00:00",
+  "updated": "2026-12-27T23:59:40+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-160307",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Easypanel Container Shell Missing Authorization Vulnerability",
+  "tldr": "A missing authorization vulnerability in Easypanel up to 2.30.0 allows remote attackers to access the containerShell via /ws/containerShell. A public exploit is available.",
+  "action": "Upgrade Easypanel beyond version 2.30.0 or restrict network access.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-160307"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160307"
+   }
+  ],
+  "first_seen": "2026-12-27T23:59:40+00:00",
+  "updated": "2026-12-27T23:59:40+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-160308",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Easypanel tRPC Endpoint Missing Authorization Vulnerability",
+  "tldr": "A missing authorization flaw in Easypanel up to 2.32.0 affects the projects.getDockerContainers tRPC endpoint, allowing remote manipulation. A public exploit is available.",
+  "action": "Upgrade Easypanel to version 2.32.2 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-160308"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160308"
+   }
+  ],
+  "first_seen": "2026-12-27T23:59:40+00:00",
+  "updated": "2026-12-27T23:59:40+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-160310",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Easypanel Source Code Upload Path Traversal Vulnerability",
+  "tldr": "A path traversal vulnerability in Easypanel up to 2.32.0 via /api/upload-code allows remote attackers to manipulate files. A public exploit is available.",
+  "action": "Upgrade Easypanel to version 2.32.2 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-160310"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160310"
+   }
+  ],
+  "first_seen": "2026-12-27T23:59:40+00:00",
+  "updated": "2026-12-27T23:59:40+00:00"
+ },
+ {
   "key": "nvd:CVE-2026-160185",
   "tier": "watch",
   "score": 59,
@@ -15496,31 +15646,6 @@
   "updated": "2026-11-29T16:58:53+00:00"
  },
  {
-  "key": "nvd:CVE-2026-137964",
-  "tier": "watch",
-  "score": 64,
-  "headline": "ToolJet Release Workflow Command Injection Vulnerability",
-  "tldr": "ToolJet before 3.21.96-LTS contains a command injection vulnerability in its GitHub Actions release workflow via pull request titles, allowing unauthorized merges into enterprise repositories. A fix is available.",
-  "action": "Upgrade ToolJet to 3.21.96-LTS or later.",
-  "category": "supply_chain",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-137964"
-  ],
-  "cvss": 9.8,
-  "epss": null,
-  "watch": "github",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137964"
-   }
-  ],
-  "first_seen": "2026-11-27T22:45:14+00:00",
-  "updated": "2026-11-27T22:45:14+00:00"
- },
- {
   "key": "rss:https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info",
   "tier": "watch",
   "score": 61,
@@ -15546,29 +15671,6 @@
   ],
   "first_seen": "2026-11-27T22:45:14+00:00",
   "updated": "2026-11-30T11:49:40+00:00"
- },
- {
-  "key": "rss:https://therecord.media/japan-education-ministry-cyberattack",
-  "tier": "watch",
-  "score": 61,
-  "headline": "Japan Education Ministry Procurement System Breached",
-  "tldr": "Japan's education ministry disclosed a cyberattack on its government procurement system, potentially exposing business information and email addresses.",
-  "action": "Audit procurement system access logs and monitor for compromised credentials.",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/japan-education-ministry-cyberattack"
-   }
-  ],
-  "first_seen": "2026-11-27T22:45:14+00:00",
-  "updated": "2026-11-27T22:45:14+00:00"
  },
  {
   "key": "rss:https://therecord.media/sap-germany-cyberattack-github",
@@ -15666,52 +15768,5 @@
   ],
   "first_seen": "2026-11-27T13:59:01+00:00",
   "updated": "2026-12-01T02:31:13+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-  "tier": "act",
-  "score": 77,
-  "headline": "Now exploited: GeoServer RCE flaws CVE-2026-120705 and CVE-2026-129243 exploited",
-  "tldr": "Threat actors are actively exploiting arbitrary file read and RCE vulnerabilities in GeoServer (CVE-2026-120705 and CVE-2026-129243).",
-  "action": "Upgrade GeoServer to patched versions immediately.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2026-120705",
-   "CVE-2026-129243",
-   "CVE-2026-136716"
-  ],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/"
-   },
-   {
-    "source": "CISA Advisories",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-   },
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
-   },
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
-   },
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
-   }
-  ],
-  "first_seen": "2026-11-25T14:32:47+00:00",
-  "updated": "2026-11-27T22:45:14+00:00"
  }
 ]

@@ -4,6 +4,60 @@
 
 ## 2026-12-27
 
+### 🟠 Easypanel OS Command Injection Vulnerability
+`CVE-2026-160309 · CVSS 9.9`
+
+An OS command injection vulnerability in Easypanel up to 2.32.0 via the /ws/serviceLogs WebSocket endpoint allows remote code execution. A public exploit is available.
+
+**Do:** Upgrade Easypanel to version 2.32.2 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160309)
+
+### 🟠 Tektronix Series DPO OS Command Injection Vulnerability
+`CVE-2026-160317 · CVSS 10.0`
+
+An OS command injection vulnerability in Tektronix Series DPO up to versions 2.24.4, 2.26.13, and 2.28.19 in the SetSFPAdapterInfo daemon allows remote code execution.
+
+**Do:** Upgrade Tektronix Series DPO to version 2.30.14 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160317)
+
+### 🟠 Easypanel tRPC OS Command Injection Vulnerability
+`CVE-2026-160325 · CVSS 9.9`
+
+An OS command injection vulnerability in Easypanel up to 2.32.0 affects WordPress-related tRPC procedures, allowing remote attackers to execute arbitrary commands. A public exploit is available.
+
+**Do:** Upgrade Easypanel to version 2.32.2 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160325)
+
+### 🟠 Easypanel Container Shell Missing Authorization Vulnerability
+`CVE-2026-160307 · CVSS 9.9`
+
+A missing authorization vulnerability in Easypanel up to 2.30.0 allows remote attackers to access the containerShell via /ws/containerShell. A public exploit is available.
+
+**Do:** Upgrade Easypanel beyond version 2.30.0 or restrict network access.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160307)
+
+### 🟠 Easypanel tRPC Endpoint Missing Authorization Vulnerability
+`CVE-2026-160308 · CVSS 9.9`
+
+A missing authorization flaw in Easypanel up to 2.32.0 affects the projects.getDockerContainers tRPC endpoint, allowing remote manipulation. A public exploit is available.
+
+**Do:** Upgrade Easypanel to version 2.32.2 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160308)
+
+### 🟠 Easypanel Source Code Upload Path Traversal Vulnerability
+`CVE-2026-160310 · CVSS 9.9`
+
+A path traversal vulnerability in Easypanel up to 2.32.0 via /api/upload-code allows remote attackers to manipulate files. A public exploit is available.
+
+**Do:** Upgrade Easypanel to version 2.32.2 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160310)
+
 ### 🟠 HestiaCP OS Command Injection Vulnerability
 `CVE-2026-160185 · CVSS 9.9`
 
@@ -1141,87 +1195,4 @@ Alerta 8.6.0 before 9.1.1 contains a missing authorization vulnerability allowin
 **Do:** Upgrade Alerta to 9.1.1 or later.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156577)
-
-## 2026-12-20
-
-### 🔴 xoa-updater Unauthenticated WebSocket RCE Flaw
-`CVE-2026-91974 · CVSS 9.8 · EPSS 0.01`
-
-xoa-updater before 0.53.0 lacks authentication on the /api/updater WebSocket endpoint, allowing unauthenticated attackers to execute arbitrary code as root.
-
-**Do:** Upgrade xoa-updater to version 0.53.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91974)
-
-### 🟠 IBM TRIRIGA Application Platform Deserialization RCE
-`CVE-2026-108370 · CVSS 9.8 · EPSS 0.01`
-
-IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 allows unauthenticated remote code execution due to deserialization of untrusted data.
-
-**Do:** Apply available vendor patches or updates for IBM TRIRIGA Application Platform 5.0.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-108370)
-
-### 🟠 Oracle OpenGrok Unauthenticated Takeover Vulnerability
-`CVE-2026-127465 · CVSS 9.8 · EPSS 0.01`
-
-Oracle OpenGrok version 1.15.0 contains an easily exploitable vulnerability allowing unauthenticated network attackers to completely take over the application.
-
-**Do:** Upgrade Oracle OpenGrok to a patched version.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127465)
-
-### 🟠 Wallos Database Information Disclosure Vulnerability
-`CVE-2026-156015 · CVSS 9.3 · EPSS 0.01`
-
-Wallos before 5.11.3 allows unauthenticated attackers to download the SQLite database containing sensitive credentials and password hashes on Apache deployments.
-
-**Do:** Upgrade Wallos to 5.11.3 or later and secure the web root configuration.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156015)
-
-### 🟠 Grokability Snipe-IT Remote User Auth Bypass
-`CVE-2026-156125 · CVSS 9.8 · EPSS 0.01`
-
-Grokability Snipe-IT before 8.8.1 contains an authentication bypass in LoginController::loginViaRemoteUser allowing unauthenticated attackers to hijack superuser sessions by spoofing HTTP headers.
-
-**Do:** Upgrade Snipe-IT to version 8.8.1 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156125)
-
-### 🟠 AVideo Socket Callback XSS Vulnerability
-`CVE-2026-156043 · CVSS 9.3 · EPSS 0.00`
-
-AVideo before 29.11.0 contains an XSS vulnerability via socket-callback escaping sanitizers failing to handle arrays and double quotes, allowing unauthenticated attackers to execute JavaScript.
-
-**Do:** Upgrade AVideo to version 29.11.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156043)
-
-### 🟠 AVideo WebSocket XSS Account Takeover Flaw
-`CVE-2026-156044 · CVSS 9.3 · EPSS 0.01`
-
-AVideo before 29.11.0 contains an XSS flaw via anonymous socket clients relaying forged live-on callback messages, enabling account takeover.
-
-**Do:** Upgrade AVideo to version 29.11.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156044)
-
-### 🟠 ToolJet SSRF Denylist Bypass via IPv6 Literals
-`CVE-2026-156112 · CVSS 9.3 · EPSS 0.00`
-
-ToolJet before 4.0.6-LTS contains an SSRF denylist bypass in validateUrlForSSRF, allowing attackers to reach internal loopback services and cloud metadata credentials using bracketed IPv6 literals.
-
-**Do:** Upgrade ToolJet to version 4.0.6-LTS or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156112)
-
-### 🟠 IBM Financial Transaction Manager XSS Flaw
-`CVE-2026-18088 · CVSS 9.3 · EPSS 0.00`
-
-IBM Financial Transaction Manager versions 4.0.6.0 through 4.0.11.2 contain a cross-site scripting vulnerability allowing remote information disclosure and unauthorized actions.
-
-**Do:** Apply the latest iFix or update provided by IBM for FTM.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-18088)
 
