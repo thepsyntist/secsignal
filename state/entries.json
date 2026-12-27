@@ -1,5 +1,76 @@
 [
  {
+  "key": "nvd:CVE-2026-160185",
+  "tier": "watch",
+  "score": 59,
+  "headline": "HestiaCP OS Command Injection Vulnerability",
+  "tldr": "HestiaCP up to 1.10.5 contains an OS command injection vulnerability in v-change-web-domain-ftp-path via the ftp_path argument. Public exploits are available.",
+  "action": "Upgrade HestiaCP to version 1.10.6 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-160185"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160185"
+   }
+  ],
+  "first_seen": "2026-12-27T18:56:14+00:00",
+  "updated": "2026-12-27T18:56:14+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
+  "tier": "watch",
+  "score": 53,
+  "headline": "Vodafone UK Data Breach Exposes Customer Financial Data",
+  "tldr": "Vodafone confirmed a data breach affecting fewer than 25,000 UK customers, exposing personal information, bank details, and partial payment card info.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+   }
+  ],
+  "first_seen": "2026-12-27T18:56:14+00:00",
+  "updated": "2026-12-27T18:56:14+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers",
+  "tier": "watch",
+  "score": 53,
+  "headline": "Rogers Communications Warns of Customer Data Breach",
+  "tldr": "Rogers Communications warned internet and TV customers of a data breach after unauthorized access to an internal system containing customer data.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+   }
+  ],
+  "first_seen": "2026-12-27T18:56:14+00:00",
+  "updated": "2026-12-27T18:56:14+00:00"
+ },
+ {
   "key": "nvd:CVE-2026-160176",
   "tier": "watch",
   "score": 59,
@@ -15539,29 +15610,6 @@
   "updated": "2026-11-30T11:49:40+00:00"
  },
  {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks",
-  "tier": "act",
-  "score": 77,
-  "headline": "Drupal Warns of Second Site Takeover Vulnerability Exploited in Attacks",
-  "tldr": "The Drupal security team reported that attackers are actively exploiting a second critical vulnerability allowing site takeover on unpatched websites.",
-  "action": "Apply available Drupal security updates immediately.",
-  "category": "exploitation",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/"
-   }
-  ],
-  "first_seen": "2026-11-27T13:59:01+00:00",
-  "updated": "2026-11-27T13:59:01+00:00"
- },
- {
   "key": "rss:https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
   "tier": "watch",
   "score": 69,
@@ -15587,29 +15635,6 @@
   ],
   "first_seen": "2026-11-27T13:59:01+00:00",
   "updated": "2026-11-28T16:57:30+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-  "tier": "watch",
-  "score": 69,
-  "headline": "Switzerland Confirms AI-Assisted Cyberattacks Breach Critical Infrastructure",
-  "tldr": "Switzerland's cybersecurity agency reported that AI agents were used in cyberattacks that successfully breached computer systems at two critical infrastructure operators.",
-  "action": "Review defensive postures against automated and AI-assisted credential access and lateral movement.",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html"
-   }
-  ],
-  "first_seen": "2026-11-27T13:59:01+00:00",
-  "updated": "2026-11-27T13:59:01+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
@@ -15641,54 +15666,6 @@
   ],
   "first_seen": "2026-11-27T13:59:01+00:00",
   "updated": "2026-12-01T02:31:13+00:00"
- },
- {
-  "key": "rss:https://therecord.media/france-afp-hit-by-cyberattack",
-  "tier": "watch",
-  "score": 61,
-  "headline": "French News Agency AFP Takes Platform Offline Following Cyberattack",
-  "tldr": "Agence France-Presse was hit by a cyberattack forcing the offline transition of one of its primary news distribution platforms.",
-  "action": "",
-  "category": "outage",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/france-afp-hit-by-cyberattack"
-   }
-  ],
-  "first_seen": "2026-11-27T13:59:01+00:00",
-  "updated": "2026-11-27T13:59:01+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges",
-  "tier": "watch",
-  "score": 56,
-  "headline": "Linux Kernel NFS Server CVE-2026-99362 Remote Root Privilege Escalation",
-  "tldr": "A critical vulnerability, CVE-2026-99362, in the Linux kernel's Network File System (NFS) server allows remote attackers to gain root privileges.",
-  "action": "Apply the latest Linux kernel patches addressing CVE-2026-99362.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-99362"
-  ],
-  "cvss": null,
-  "epss": 0.00755,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/"
-   }
-  ],
-  "first_seen": "2026-11-27T13:59:01+00:00",
-  "updated": "2026-11-27T13:59:01+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
@@ -15736,96 +15713,5 @@
   ],
   "first_seen": "2026-11-25T14:32:47+00:00",
   "updated": "2026-11-27T22:45:14+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
-  "tier": "watch",
-  "score": 69,
-  "headline": "Check Point and Hex.pm servers targeted in AI-driven attacks",
-  "tldr": "Attackers compromised Check Point management servers and Hex.pm package registry servers using automated tooling and unauthenticated flaws.",
-  "action": "Audit Check Point management servers and update dependencies securely.",
-  "category": "supply_chain",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/"
-   }
-  ],
-  "first_seen": "2026-11-25T14:32:47+00:00",
-  "updated": "2026-11-27T13:59:01+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
-  "tier": "act",
-  "score": 77,
-  "headline": "Now exploited: Idunno.AntiCsrf ASP.NET Library RCE Flaw CVE-2026-131914 Exploited",
-  "tldr": "A critical RCE vulnerability in the legacy Idunno.AntiCsrf ASP.NET library (versions 0.9.1.0 and 0.9.1 Beta) is being exploited in the wild.",
-  "action": "Discontinue using Idunno.AntiCsrf immediately.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2026-131914",
-   "CVE-2026-132165",
-   "CVE-2026-132224",
-   "CVE-2026-136716"
-  ],
-  "cvss": null,
-  "epss": 0.00614,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html"
-   },
-   {
-    "source": "CISA Advisories",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-   },
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224"
-   },
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914"
-   },
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/hackers-exploit-unpatched-flaw-in-defunct-idunno-anticsrf-library/"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
-   }
-  ],
-  "first_seen": "2026-11-23T20:19:04+00:00",
-  "updated": "2026-11-27T13:59:01+00:00"
  }
 ]

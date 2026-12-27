@@ -4,6 +4,15 @@
 
 ## 2026-12-27
 
+### 🟠 HestiaCP OS Command Injection Vulnerability
+`CVE-2026-160185 · CVSS 9.9`
+
+HestiaCP up to 1.10.5 contains an OS command injection vulnerability in v-change-web-domain-ftp-path via the ftp_path argument. Public exploits are available.
+
+**Do:** Upgrade HestiaCP to version 1.10.6 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160185)
+
 ### 🟠 D-Link DCS-6501LH Command Injection Vulnerability
 `CVE-2026-160176 · CVSS 10.0`
 
@@ -12,6 +21,20 @@ An OS command injection vulnerability exists in D-Link DCS-6501LH version 3.03.0
 **Do:** Isolate vulnerable D-Link DCS-6501LH devices and apply vendor updates if available.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160176)
+
+### 🟠 Vodafone UK Data Breach Exposes Customer Financial Data
+`exploited`
+
+Vodafone confirmed a data breach affecting fewer than 25,000 UK customers, exposing personal information, bank details, and partial payment card info.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/)
+
+### 🟠 Rogers Communications Warns of Customer Data Breach
+`exploited`
+
+Rogers Communications warned internet and TV customers of a data breach after unauthorized access to an internal system containing customer data.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/)
 
 ## 2026-12-26
 
