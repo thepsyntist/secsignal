@@ -4,12 +4,120 @@
 
 ## 2026-12-28
 
+### 🔴 PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks
+`exploited`
+
+PaperCut NG/MF zero-day vulnerabilities are being exploited in the wild, prompting recommendations to disconnect servers from the internet.
+
+**Do:** Disconnect PaperCut NG/MF servers from the internet immediately pending patch availability.
+
+[SecurityWeek](https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/)
+
+### 🔴 Adalflow PyPI Releases Backdoored With Credential Stealer
+`exploited`
+
+Threat actors pushed malicious versions 1.1.5 through 1.1.13 of the PyPI library adalflow to deploy a credential stealer targeting AI API keys and cloud credentials.
+
+**Do:** Audit environments for adalflow versions 1.1.5 through 1.1.13 and rotate compromised API keys and credentials.
+
+[The Hacker News](https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html)
+
+### 🔴 Springer Nature Hit by Cyberattack and Platform Outage
+`exploited`
+
+Academic publishing giant Springer Nature took digital platforms offline after detecting a cyberattack on Christmas Eve.
+
+**Do:** Monitor Springer Nature platforms for service restoration and verify alternative research access.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/) · [The Record](https://therecord.media/cyberattack-disrupts-access-to-science-journals)
+
+### 🟠 Blackboard Breach Triggers Global Learning Platform Outage
+`exploited`
+
+A security breach at Blackboard caused an outage affecting learning platforms across the Americas, Europe, Middle East, Africa, Asia Pacific, and US government cloud.
+
+**Do:** Check Blackboard status dashboards and contact local administrative support for impacted learning management systems.
+
+[SecurityWeek](https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/)
+
+### 🟠 React2Shell Campaign Targets LiteLLM Infrastructure
+`exploited`
+
+Threat actors targeted AI infrastructure between October 10 and 16, 2026, stealing LiteLLM master keys and creating virtual keys with $1 million budgets.
+
+**Do:** Audit LiteLLM instances for unauthorized virtual keys and rotate master API keys.
+
+[The Hacker News](https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html)
+
+### 🟠 CryRaster npm Packages Distribute Windows RAT
+`exploited`
+
+A malware campaign dubbed CryRaster distributed a Windows RAT via three split npm packages containing hidden installers inside SVG logos.
+
+**Do:** Check projects for malicious npm packages associated with the CryRaster campaign and scan endpoints for associated RAT artifacts.
+
+[The Hacker News](https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html)
+
+### 🟠 Little Backup Box exec_command OS Command Injection
+`CVE-2026-160872 · CVSS 9.8`
+
+Little Backup Box through 1.0.0 contains an OS command injection vulnerability in scripts/cmd.php allowing unauthenticated attackers to execute commands as root via PARAM2.
+
+**Do:** Upgrade Little Backup Box or restrict access to scripts/cmd.php.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160872)
+
+### 🟠 PCLink /ui/pairing Missing Authentication Flaw
+`CVE-2026-160873 · CVSS 9.8`
+
+PCLink before 5.2.1 contains a missing authentication vulnerability in /ui/pairing routes allowing unauthenticated attackers to approve pairing requests and execute shell commands.
+
+**Do:** Upgrade PCLink to 5.2.1 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160873)
+
+### 🟠 Pangolin verifyResourceSession Auth Bypass Flaw
+`CVE-2026-160887 · CVSS 9.6`
+
+Pangolin 1.0.0-beta.9 before 1.26.0 contains an auth bypass vulnerability in verifyResourceSession() that caches sessions by token alone, allowing session reuse across organizations.
+
+**Do:** Upgrade Pangolin to 1.26.0 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160887)
+
+### 🟠 SOGo recordForEntryWithID SQL Injection Flaw
+`CVE-2026-160954 · CVSS 9.8`
+
+SOGo 2.0.0 before 5.12.13 contains an SQL injection vulnerability in GCSSessionsFolder.m allowing unauthenticated attackers to read or modify the database via crafted session cookies.
+
+**Do:** Upgrade SOGo to 5.12.13 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160954)
+
 ### 🟠 CVE-2026-160651: sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugin
 `CVE-2026-160651 · CVSS 10.0`
 
 sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching username can log in with any password and reach upstream hosts or pods using stored keys, secrets or pods/exec access.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160651)
+
+### 🟠 Cyberattack on Krakow Disrupts Municipal Services
+`exploited`
+
+A cyberattack on the city hall in Krakow, Poland, disrupted municipal electronic services including parking payments and official document requests.
+
+**Do:** Use alternative in-person channels for Krakow municipal services while systems are restored.
+
+[The Record](https://therecord.media/krakow-poland-cyberattack-outages)
+
+### 🟠 TranslateBooksWithLLMs Path Traversal Flaw
+`CVE-2026-160960 · CVSS 9.1`
+
+TranslateBooksWithLLMs before 1.8.2 contains a path traversal vulnerability in CheckpointManager.delete_checkpoint() allowing remote deletion of directories via translation_id.
+
+**Do:** Upgrade TranslateBooksWithLLMs to 1.8.2 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160960)
 
 ### 🟠 CVE-2026-160639: Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit
 `CVE-2026-160639 · CVSS 9.4`
@@ -28,7 +136,7 @@ Hackers gained access to an internal Rogers system that stores data on some inte
 
 An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks.
 
-[The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)
+[The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html) · [SecurityWeek](https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)
 
 ### 🟠 Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled
 
@@ -115,7 +223,7 @@ An OS command injection vulnerability exists in D-Link DCS-6501LH version 3.03.0
 
 Vodafone confirmed a data breach affecting fewer than 25,000 UK customers, exposing personal information, bank details, and partial payment card info.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/) · [SecurityWeek](https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/)
 
 ### 🟠 Rogers Communications Warns of Customer Data Breach
 `exploited`
@@ -220,7 +328,7 @@ A leaked Eclipse Adoptium marketplace signing key was used to sign an altered ma
 
 Attackers exploited a deposit processing bug in Coinbase to steal a small amount of corporate funds. The bug has been patched, and customer funds were not affected.
 
-[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/)
+[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/) · [The Record](https://therecord.media/coinbase-crypto-theft-cyberattack)
 
 ### 🟠 iOS AirDrop Certificate Validation Flaw
 `CVE-2026-114015 · EPSS 0.01`
@@ -1033,15 +1141,6 @@ Ivanti suspended its cloud-hosted IT Service Management service after attackers 
 
 [The Hacker News](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html) · [SecurityWeek](https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/)
 
-### 🔴 Floci CodeBuild Emulation Privilege Escalation Flaw
-`CVE-2026-156316 · CVSS 9.8 · EPSS 0.01`
-
-Floci versions 1.5.10 up to 2.7.0 contain an improper privilege management vulnerability allowing unauthenticated attackers to run privileged build containers and execute commands as root on the Docker host.
-
-**Do:** Upgrade Floci to 2.7.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156316)
-
 ### 🟠 Yazio Data Breach Exposes Personal Data of 26.5 Million Users
 `exploited`
 
@@ -1060,24 +1159,6 @@ A China-linked threat activity is using the ARTEX offensive framework to target 
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/)
 
-### 🟠 Fake AI Agent Skills on skills.sh Spread Windows Infostealer
-`exploited`
-
-Thousands of fake skills flooded the skills.sh coding agent directory to install a Windows information stealer via artificial ranking inflation.
-
-**Do:** Audit AI coding agent skill installations and restrict untrusted third-party skill repositories.
-
-[The Hacker News](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/)
-
-### 🟠 Unmerged Pull Requests Execute Malicious Code in Open-Source Builds
-`exploited`
-
-Unmerged pull requests on open-source projects including Gemini CLI, Genesis, and tRPC executed malicious code in build environments, exposing test API keys.
-
-**Do:** Audit CI/CD pipeline permissions and restrict build execution on unmerged or untrusted pull requests.
-
-[The Hacker News](https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html)
-
 ### 🟠 mcp-python-interpreter Missing Authentication RCE Vulnerability
 `CVE-2026-155815 · CVSS 9.8`
 
@@ -1087,51 +1168,6 @@ Versions 1.2.4 through 1.2.5 of mcp-python-interpreter contain a missing authent
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155815)
 
-### 🟠 OpenPanel Sandbox Escape and Remote Code Execution
-`CVE-2026-156530 · CVSS 9.9`
-
-OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator, allowing project members with write access to execute host-realm code.
-
-**Do:** Upgrade OpenPanel to 3.38.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156530)
-
-### 🟠 OpenPanel Image Decoding Memory Corruption Flaw
-`CVE-2026-156532 · CVSS 9.5`
-
-OpenPanel before 3.16.2 contains a memory corruption vulnerability in image processing endpoints via libvips, allowing remote unauthenticated attackers to execute code in the API container.
-
-**Do:** Upgrade OpenPanel to 3.16.2 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156532)
-
-### 🟠 Daptin Authentication Bypass via Olric Cache Listener
-`CVE-2026-156554 · CVSS 9.8`
-
-Daptin before 0.13.85 contains an authentication bypass vulnerability allowing unauthenticated attackers to impersonate administrators by writing forged tokens to an exposed cache listener.
-
-**Do:** Upgrade Daptin to 0.13.85 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156554)
-
-### 🟠 Webmin PAM Conversation Authentication Bypass Flaw
-`CVE-2026-156569 · CVSS 9.8`
-
-Webmin through 2.680 contains an authentication bypass vulnerability in miniserv's PAM conversation login via whitespace field injection, allowing unauthenticated attackers to gain root sessions and execute OS commands.
-
-**Do:** Upgrade Webmin beyond 2.680.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156569)
-
-### 🟠 gpt4free Missing Authentication in MCP Endpoint
-`CVE-2026-156570 · CVSS 9.8`
-
-gpt4free through 9.2.8 contains a missing authentication vulnerability in the POST /mcp JSON-RPC endpoint, allowing unauthenticated remote attackers to execute shell commands via the shell_execute tool in containerized deployments.
-
-**Do:** Upgrade gpt4free and ensure G4F_API_KEY is configured with safe mode enabled.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156570)
-
 ### 🟠 Google Messages RCS Attachment Zero-Click RCE Vulnerability
 
 A vulnerability in how Google Messages handles incoming RCS attachments allows chained weaknesses to achieve zero-click code execution inside the app on Android devices.
@@ -1139,24 +1175,6 @@ A vulnerability in how Google Messages handles incoming RCS attachments allows c
 **Do:** Update Google Messages to the latest patched version.
 
 [The Hacker News](https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html) · [The Hacker News](https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html)
-
-### 🟠 HeadlessX Default Credentials Vulnerability
-`CVE-2026-156301 · CVSS 9.8 · EPSS 0.01`
-
-HeadlessX before 2.2.0 exposes PostgreSQL and Redis with default or weak credentials in its Docker Compose stack, allowing unauthenticated attackers to read or alter API keys and job states.
-
-**Do:** Upgrade HeadlessX to 2.2.0 or later and secure database credentials.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156301)
-
-### 🟠 Floci Lambda Hot-Reload Path Traversal Flaw
-`CVE-2026-156317 · CVSS 9.8 · EPSS 0.01`
-
-Floci versions 1.5.8 up to 2.7.0 contain a path traversal vulnerability in Lambda hot-reload, allowing unauthenticated attackers to bind-mount arbitrary host paths and read or write host files.
-
-**Do:** Upgrade Floci to 2.7.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156317)
 
 ### 🟠 Silver Fox Threat Group Targets Belarus with ValleyRAT
 `exploited`
@@ -1166,58 +1184,4 @@ The Silver Fox threat actor has been observed targeting Belarus via Telegram phi
 **Do:** Block known indicators of compromise for ValleyRAT and train users against Telegram-based phishing lures.
 
 [The Hacker News](https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html)
-
-### 🟠 Eurostar Discloses Data Breach via Third-Party Supplier
-
-European railway operator Eurostar disclosed a data breach affecting customer personal and travel information following a security incident at a third-party software provider.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/) · [The Record](https://therecord.media/eurostar-cyberattack-europe-trains)
-
-### 🟠 Coinbase Customer KYC Data Exposed via AU10TIX Breach
-`exploited`
-
-Cryptocurrency exchange Coinbase reported that attackers who breached identity verification provider AU10TIX stole customer KYC verification information.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/)
-
-### 🟠 Nestlé Data Breach Exposes Over 1 Million Accounts
-`exploited`
-
-Attackers breached Swiss food and beverage giant Nestlé, stealing email addresses and personal information of more than 1 million accounts.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/) · [SecurityWeek](https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/)
-
-### 🟠 Cyberattack Disrupts Libyan State-Owned Telecom LTT
-`exploited`
-
-Libya Telecom and Technology (LTT) suffered a cyberattack disrupting government and public telecommunication services.
-
-[The Record](https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted)
-
-### 🟠 HM Revenue and Customs Discloses 2023 Breach Impacting 8.5 Million
-`exploited`
-
-British tax agency HMRC disclosed a 2023 data breach affecting 8.5 million people caused by an unpatched Oracle WebLogic vulnerability.
-
-**Do:** Ensure all Oracle WebLogic instances and enterprise software are fully patched against known vulnerabilities.
-
-[SecurityWeek](https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/) · [The Record](https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism)
-
-### 🟠 Guard Core Authentication Bypass Vulnerability
-`CVE-2026-156537 · CVSS 9.3`
-
-Guard Core before 3.13.0 contains an authentication bypass vulnerability where validate_auth_header accepts any Bearer or Basic prefixed value without validation, allowing unauthenticated access to protected endpoints.
-
-**Do:** Upgrade Guard Core to 3.13.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156537)
-
-### 🟠 Alerta Missing Authorization in Permission Decorator
-`CVE-2026-156577 · CVSS 9.8`
-
-Alerta 8.6.0 before 9.1.1 contains a missing authorization vulnerability allowing unauthenticated attackers to reach write and admin API routes, list users, and reset administrator passwords when specific options are enabled.
-
-**Do:** Upgrade Alerta to 9.1.1 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156577)
 

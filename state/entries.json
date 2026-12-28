@@ -1,5 +1,295 @@
 [
  {
+  "key": "rss:https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks",
+  "tier": "act",
+  "score": 77,
+  "headline": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+  "tldr": "PaperCut NG/MF zero-day vulnerabilities are being exploited in the wild, prompting recommendations to disconnect servers from the internet.",
+  "action": "Disconnect PaperCut NG/MF servers from the internet immediately pending patch availability.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+   }
+  ],
+  "first_seen": "2026-12-28T19:12:51+00:00",
+  "updated": "2026-12-28T19:12:51+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+  "tier": "act",
+  "score": 77,
+  "headline": "Adalflow PyPI Releases Backdoored With Credential Stealer",
+  "tldr": "Threat actors pushed malicious versions 1.1.5 through 1.1.13 of the PyPI library adalflow to deploy a credential stealer targeting AI API keys and cloud credentials.",
+  "action": "Audit environments for adalflow versions 1.1.5 through 1.1.13 and rotate compromised API keys and credentials.",
+  "category": "supply_chain",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+   }
+  ],
+  "first_seen": "2026-12-28T19:12:51+00:00",
+  "updated": "2026-12-28T19:12:51+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+  "tier": "act",
+  "score": 74,
+  "headline": "Springer Nature Hit by Cyberattack and Platform Outage",
+  "tldr": "Academic publishing giant Springer Nature took digital platforms offline after detecting a cyberattack on Christmas Eve.",
+  "action": "Monitor Springer Nature platforms for service restoration and verify alternative research access.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+   },
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals"
+   }
+  ],
+  "first_seen": "2026-12-28T19:12:51+00:00",
+  "updated": "2026-12-28T19:12:51+00:00"
+ },
+ {
+  "key": "rss:https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Blackboard Breach Triggers Global Learning Platform Outage",
+  "tldr": "A security breach at Blackboard caused an outage affecting learning platforms across the Americas, Europe, Middle East, Africa, Asia Pacific, and US government cloud.",
+  "action": "Check Blackboard status dashboards and contact local administrative support for impacted learning management systems.",
+  "category": "outage",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
+   }
+  ],
+  "first_seen": "2026-12-28T19:12:51+00:00",
+  "updated": "2026-12-28T19:12:51+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+  "tier": "watch",
+  "score": 69,
+  "headline": "React2Shell Campaign Targets LiteLLM Infrastructure",
+  "tldr": "Threat actors targeted AI infrastructure between October 10 and 16, 2026, stealing LiteLLM master keys and creating virtual keys with $1 million budgets.",
+  "action": "Audit LiteLLM instances for unauthorized virtual keys and rotate master API keys.",
+  "category": "malware",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+   }
+  ],
+  "first_seen": "2026-12-28T19:12:51+00:00",
+  "updated": "2026-12-28T19:12:51+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+  "tier": "watch",
+  "score": 69,
+  "headline": "CryRaster npm Packages Distribute Windows RAT",
+  "tldr": "A malware campaign dubbed CryRaster distributed a Windows RAT via three split npm packages containing hidden installers inside SVG logos.",
+  "action": "Check projects for malicious npm packages associated with the CryRaster campaign and scan endpoints for associated RAT artifacts.",
+  "category": "malware",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
+   }
+  ],
+  "first_seen": "2026-12-28T19:12:51+00:00",
+  "updated": "2026-12-28T19:12:51+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-160872",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Little Backup Box exec_command OS Command Injection",
+  "tldr": "Little Backup Box through 1.0.0 contains an OS command injection vulnerability in scripts/cmd.php allowing unauthenticated attackers to execute commands as root via PARAM2.",
+  "action": "Upgrade Little Backup Box or restrict access to scripts/cmd.php.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-160872"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160872"
+   }
+  ],
+  "first_seen": "2026-12-28T19:12:51+00:00",
+  "updated": "2026-12-28T19:12:51+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-160873",
+  "tier": "watch",
+  "score": 67,
+  "headline": "PCLink /ui/pairing Missing Authentication Flaw",
+  "tldr": "PCLink before 5.2.1 contains a missing authentication vulnerability in /ui/pairing routes allowing unauthenticated attackers to approve pairing requests and execute shell commands.",
+  "action": "Upgrade PCLink to 5.2.1 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-160873"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160873"
+   }
+  ],
+  "first_seen": "2026-12-28T19:12:51+00:00",
+  "updated": "2026-12-28T19:12:51+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-160887",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Pangolin verifyResourceSession Auth Bypass Flaw",
+  "tldr": "Pangolin 1.0.0-beta.9 before 1.26.0 contains an auth bypass vulnerability in verifyResourceSession() that caches sessions by token alone, allowing session reuse across organizations.",
+  "action": "Upgrade Pangolin to 1.26.0 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-160887"
+  ],
+  "cvss": 9.6,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160887"
+   }
+  ],
+  "first_seen": "2026-12-28T19:12:51+00:00",
+  "updated": "2026-12-28T19:12:51+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-160954",
+  "tier": "watch",
+  "score": 67,
+  "headline": "SOGo recordForEntryWithID SQL Injection Flaw",
+  "tldr": "SOGo 2.0.0 before 5.12.13 contains an SQL injection vulnerability in GCSSessionsFolder.m allowing unauthenticated attackers to read or modify the database via crafted session cookies.",
+  "action": "Upgrade SOGo to 5.12.13 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-160954"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160954"
+   }
+  ],
+  "first_seen": "2026-12-28T19:12:51+00:00",
+  "updated": "2026-12-28T19:12:51+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/krakow-poland-cyberattack-outages",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Cyberattack on Krakow Disrupts Municipal Services",
+  "tldr": "A cyberattack on the city hall in Krakow, Poland, disrupted municipal electronic services including parking payments and official document requests.",
+  "action": "Use alternative in-person channels for Krakow municipal services while systems are restored.",
+  "category": "outage",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/krakow-poland-cyberattack-outages"
+   }
+  ],
+  "first_seen": "2026-12-28T19:12:51+00:00",
+  "updated": "2026-12-28T19:12:51+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-160960",
+  "tier": "watch",
+  "score": 59,
+  "headline": "TranslateBooksWithLLMs Path Traversal Flaw",
+  "tldr": "TranslateBooksWithLLMs before 1.8.2 contains a path traversal vulnerability in CheckpointManager.delete_checkpoint() allowing remote deletion of directories via translation_id.",
+  "action": "Upgrade TranslateBooksWithLLMs to 1.8.2 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-160960"
+  ],
+  "cvss": 9.1,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160960"
+   }
+  ],
+  "first_seen": "2026-12-28T19:12:51+00:00",
+  "updated": "2026-12-28T19:12:51+00:00"
+ },
+ {
   "key": "nvd:CVE-2026-160651",
   "tier": "watch",
   "score": 64,
@@ -90,10 +380,18 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
    }
   ],
   "first_seen": "2026-12-28T06:54:09+00:00",
-  "updated": "2026-12-28T06:54:09+00:00"
+  "updated": "2026-12-28T19:12:51+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
@@ -311,10 +609,14 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/"
    }
   ],
   "first_seen": "2026-12-27T18:56:14+00:00",
-  "updated": "2026-12-27T18:56:14+00:00"
+  "updated": "2026-12-28T19:12:51+00:00"
  },
  {
   "key": "rss:https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers",
@@ -589,10 +891,14 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+   },
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/coinbase-crypto-theft-cyberattack"
    }
   ],
   "first_seen": "2026-12-25T19:56:35+00:00",
-  "updated": "2026-12-26T18:56:29+00:00"
+  "updated": "2026-12-28T19:12:51+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
@@ -15682,31 +15988,6 @@
   "updated": "2026-12-01T02:31:13+00:00"
  },
  {
-  "key": "nvd:CVE-2026-138005",
-  "tier": "watch",
-  "score": 59,
-  "headline": "TRENDnet TEW-751DR UPnP gena.php OS Command Injection",
-  "tldr": "TRENDnet TEW-751DR version 1.03B01 contains an OS command injection vulnerability in the UPnP Event Handler via the uri argument in gena.php. The exploit is publicly available.",
-  "action": "Disconnect affected TRENDnet routers from the network or apply vendor patches if available.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-138005"
-  ],
-  "cvss": 10.0,
-  "epss": 0.03253,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138005"
-   }
-  ],
-  "first_seen": "2026-11-28T16:57:30+00:00",
-  "updated": "2026-11-28T16:57:30+00:00"
- },
- {
   "key": "rss:https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts",
   "tier": "watch",
   "score": 69,
@@ -15829,33 +16110,6 @@
   ],
   "first_seen": "2026-11-27T13:59:01+00:00",
   "updated": "2026-11-30T11:49:40+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-  "tier": "watch",
-  "score": 69,
-  "headline": "SoftwareOK Official Site Trojanized to Deliver Malware via Q-Dir and DesktopOK",
-  "tldr": "Attackers tampered with Q-Dir and DesktopOK installation files and update processes distributed via the official SoftwareOK website to distribute remote access malware.",
-  "action": "Verify integrity of downloaded SoftwareOK utilities and monitor endpoints for unauthorized remote access tools.",
-  "category": "supply_chain",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
-   }
-  ],
-  "first_seen": "2026-11-27T13:59:01+00:00",
-  "updated": "2026-11-28T16:57:30+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
