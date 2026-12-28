@@ -1,5 +1,124 @@
 [
  {
+  "key": "nvd:CVE-2026-160651",
+  "tier": "watch",
+  "score": 64,
+  "headline": "CVE-2026-160651: sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugin",
+  "tldr": "sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching username can log in with any password and reach upstream hosts or pods using stored keys, secrets or pods/exec access.",
+  "action": "",
+  "category": "",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-160651"
+  ],
+  "cvss": 10.0,
+  "epss": null,
+  "watch": "kubernetes",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160651"
+   }
+  ],
+  "first_seen": "2026-12-28T06:54:09+00:00",
+  "updated": "2026-12-28T06:54:09+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-160639",
+  "tier": "watch",
+  "score": 51,
+  "headline": "CVE-2026-160639: Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit",
+  "tldr": "Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plugins in handleCAPIClusterConnect(). Attackers can plant a malicious -kubeconfig Cluster API Secret whose exec plugin runs on the operator's workstation upon Connect, exposing kubeconfig and cloud credentials.",
+  "action": "",
+  "category": "",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-160639"
+  ],
+  "cvss": 9.4,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160639"
+   }
+  ],
+  "first_seen": "2026-12-28T06:54:09+00:00",
+  "updated": "2026-12-28T06:54:09+00:00"
+ },
+ {
+  "key": "rss:https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026",
+  "tier": "watch",
+  "score": 48,
+  "headline": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+  "tldr": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
+  "action": "",
+  "category": "",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
+   }
+  ],
+  "first_seen": "2026-12-28T06:54:09+00:00",
+  "updated": "2026-12-28T06:54:09+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+  "tier": "watch",
+  "score": 48,
+  "headline": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+  "tldr": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks.",
+  "action": "",
+  "category": "",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+   }
+  ],
+  "first_seen": "2026-12-28T06:54:09+00:00",
+  "updated": "2026-12-28T06:54:09+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+  "tier": "watch",
+  "score": 48,
+  "headline": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+  "tldr": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages.",
+  "action": "",
+  "category": "",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+   }
+  ],
+  "first_seen": "2026-12-28T06:54:09+00:00",
+  "updated": "2026-12-28T06:54:09+00:00"
+ },
+ {
   "key": "nvd:CVE-2026-160309",
   "tier": "watch",
   "score": 67,

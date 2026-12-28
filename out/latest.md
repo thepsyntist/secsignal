@@ -2,6 +2,40 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-28
+
+### 🟠 CVE-2026-160651: sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugin
+`CVE-2026-160651 · CVSS 10.0`
+
+sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching username can log in with any password and reach upstream hosts or pods using stored keys, secrets or pods/exec access.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160651)
+
+### 🟠 CVE-2026-160639: Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit
+`CVE-2026-160639 · CVSS 9.4`
+
+Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plugins in handleCAPIClusterConnect(). Attackers can plant a malicious -kubeconfig Cluster API Secret whose exec plugin runs on the operator's workstation upon Connect, exposing kubeconfig and cloud credentials.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160639)
+
+### 🟠 Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026
+
+Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .
+
+[SecurityWeek](https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/)
+
+### 🟠 Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved
+
+An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks.
+
+[The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)
+
+### 🟠 Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled
+
+A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages.
+
+[The Hacker News](https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html)
+
 ## 2026-12-27
 
 ### 🟠 Easypanel OS Command Injection Vulnerability
@@ -989,15 +1023,6 @@ The UK Labour Party confirmed in an email to members that personal data belongin
 [The Record](https://therecord.media/uk-labor-party-data-breach)
 
 ## 2026-12-21
-
-### 🔴 Keycloak Critical Authentication Bypass Exploit
-`exploited`
-
-A critical authentication bypass vulnerability in Keycloak is being actively exploited to hijack user and administrator accounts without passwords or MFA.
-
-**Do:** Apply the latest security patches for Keycloak immediately and monitor for unauthorized administrative logins.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/)
 
 ### 🔴 Ivanti Cloud ITSM Offline After Credential Theft Attack
 `exploited`
