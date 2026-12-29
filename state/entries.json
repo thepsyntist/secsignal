@@ -1,5 +1,384 @@
 [
  {
+  "key": "rss:https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+  "tier": "act",
+  "score": 79,
+  "headline": "Google Gemini 4 Model Code Stolen in Breach",
+  "tldr": "Google disclosed that an unknown attacker exploited an employee credential to breach a standalone cloud testing environment and steal code from Gemini 4 Hydrogen and Carbon models.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+   },
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/google-gemini-cyberattack-ai"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
+   }
+  ],
+  "first_seen": "2026-12-29T21:18:16+00:00",
+  "updated": "2026-12-29T21:18:16+00:00"
+ },
+ {
+  "key": "kev:CVE-2020-15175",
+  "tier": "act",
+  "score": 76,
+  "headline": "Teclib GLPI .htaccess Removal Flaw",
+  "tldr": "Teclib GLPI contains a files accessibility vulnerability in pluginimage.send.php allowing unauthenticated attackers to remove the .htaccess file and access sensitive files. The vulnerability is tracked in CISA KEV.",
+  "action": "Apply mitigations in accordance with vendor instructions and CISA guidance.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2020-15175"
+  ],
+  "cvss": null,
+  "epss": 0.69859,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
+   }
+  ],
+  "first_seen": "2026-12-29T21:18:16+00:00",
+  "updated": "2026-12-29T21:18:16+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-82515",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Pulumi MCP Server Missing Auth RCE Flaw",
+  "tldr": "Pulumi MCP Server versions prior to 0.3.0 contain a missing authentication vulnerability in HTTP transport, allowing unauthenticated attackers to achieve remote code execution.",
+  "action": "Upgrade Pulumi MCP Server to 0.3.0 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-82515"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82515"
+   }
+  ],
+  "first_seen": "2026-12-29T21:18:16+00:00",
+  "updated": "2026-12-29T21:18:16+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-162000",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Upload-Server Missing Auth Command Execution Flaw",
+  "tldr": "Upload-server-1 through 3.0.0 contains a missing authentication vulnerability in REST and WebSocket endpoints allowing unauthenticated command execution.",
+  "action": "Upgrade or restrict access to vulnerable upload-server instances.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-162000"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162000"
+   }
+  ],
+  "first_seen": "2026-12-29T21:18:16+00:00",
+  "updated": "2026-12-29T21:18:16+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-162003",
+  "tier": "watch",
+  "score": 67,
+  "headline": "HentaiPark Auth Bypass Flaw",
+  "tldr": "HentaiPark 0.14.5 before 0.17.3 contains an authentication bypass in the Web build API server via percent-encoded path characters, allowing export of backups with API keys.",
+  "action": "Upgrade HentaiPark to 0.17.3 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-162003"
+  ],
+  "cvss": 9.3,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162003"
+   }
+  ],
+  "first_seen": "2026-12-29T21:18:16+00:00",
+  "updated": "2026-12-29T21:18:16+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-161499",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Netis WF2419E OS Command Injection Flaw",
+  "tldr": "Netis WF2419E 2.2.40982 and 3.2.40537 contain an OS command injection vulnerability in Diagnostic Tools via the tools_ip_url argument.",
+  "action": "",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-161499"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161499"
+   }
+  ],
+  "first_seen": "2026-12-29T21:18:16+00:00",
+  "updated": "2026-12-29T21:18:16+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-162051",
+  "tier": "watch",
+  "score": 67,
+  "headline": "NocoBase AI Plugin Privilege Escalation Flaw",
+  "tldr": "NocoBase @nocobase/plugin-ai 2.1.0 before 2.2.66 contains a missing authorization vulnerability allowing default members to escalate privileges to admin.",
+  "action": "Upgrade NocoBase @nocobase/plugin-ai to 2.2.66 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-162051"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162051"
+   }
+  ],
+  "first_seen": "2026-12-29T21:18:16+00:00",
+  "updated": "2026-12-29T21:18:16+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-162065",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Jiuwenswarm JiuwenBox Sandbox Missing Auth Flaw",
+  "tldr": "Jiuwenswarm through 0.2.11 contains a missing authentication vulnerability in the JiuwenBox sandbox server, allowing unauthenticated command execution.",
+  "action": "Set JIUWENBOX_API_TOKEN or upgrade to a patched version.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-162065"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162065"
+   }
+  ],
+  "first_seen": "2026-12-29T21:18:16+00:00",
+  "updated": "2026-12-29T21:18:16+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-162078",
+  "tier": "watch",
+  "score": 67,
+  "headline": "UVdesk Core-Framework Path Traversal RCE Flaw",
+  "tldr": "UVdesk core-framework through 1.1.7 contains a path traversal flaw in TicketService allowing unauthenticated attackers to write arbitrary PHP files via email attachments.",
+  "action": "Upgrade UVdesk core-framework beyond 1.1.7.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-162078"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162078"
+   }
+  ],
+  "first_seen": "2026-12-29T21:18:16+00:00",
+  "updated": "2026-12-29T21:18:16+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+  "tier": "watch",
+  "score": 64,
+  "headline": "QEMU VM Escape Flaw Requires VPS Power Cycles",
+  "tldr": "A high-severity QEMU VM escape flaw requires netcup customers to perform a hard power cycle on virtual servers to apply host-level mitigations.",
+  "action": "Power cycle virtual servers to apply QEMU fixes.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
+   }
+  ],
+  "first_seen": "2026-12-29T21:18:16+00:00",
+  "updated": "2026-12-29T21:18:16+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Laravel Livewire Critical RCE Flaw Patched",
+  "tldr": "Laravel Livewire released patches for GHSA-cj62-77f8-5j8p, a critical vulnerability involving unvalidated external input that can lead to remote code execution.",
+  "action": "Update Laravel Livewire to patched versions.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+   }
+  ],
+  "first_seen": "2026-12-29T21:18:16+00:00",
+  "updated": "2026-12-29T21:18:16+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Linux Kernel BunkerBuster IPv6 Firewall Bypass Flaw",
+  "tldr": "A Linux kernel flaw tracked as CVE-2026-157642 allows public IPv6 traffic to reach services blocked by firewall rules, such as SSH.",
+  "action": "Apply available Linux kernel patches for CVE-2026-157642.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-157642"
+  ],
+  "cvss": null,
+  "epss": 0.00295,
+  "watch": "linux kernel",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+   }
+  ],
+  "first_seen": "2026-12-29T21:18:16+00:00",
+  "updated": "2026-12-29T21:18:16+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Wyoming Declares State of Emergency After Cyberattacks",
+  "tldr": "The State of Wyoming declared a state of emergency following multiple cyberattacks impacting government systems.",
+  "action": "",
+  "category": "outage",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+   }
+  ],
+  "first_seen": "2026-12-29T21:18:16+00:00",
+  "updated": "2026-12-29T21:18:16+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Yale New Haven Health to Pay $7M for 2025 Breach",
+  "tldr": "Yale New Haven Health agreed to pay $7 million following a 2025 breach affecting 5.83 million patients caused by disabled MFA on a VPN.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach"
+   }
+  ],
+  "first_seen": "2026-12-29T21:18:16+00:00",
+  "updated": "2026-12-29T21:18:16+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+  "tier": "watch",
+  "score": 53,
+  "headline": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module",
+  "tldr": "Anthropic removed an intrusive device-fingerprinting module from Claude Desktop and is deleting collected data, after running it as part of a fraud prevention test.",
+  "action": "",
+  "category": "other",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+   }
+  ],
+  "first_seen": "2026-12-29T21:18:16+00:00",
+  "updated": "2026-12-29T21:18:16+00:00"
+ },
+ {
   "key": "rss:https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
   "tier": "act",
   "score": 92,
@@ -25,10 +404,14 @@
    {
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+   },
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/citrix-cyberattack-breach-cloud"
    }
   ],
   "first_seen": "2026-12-29T12:45:02+00:00",
-  "updated": "2026-12-29T12:45:02+00:00"
+  "updated": "2026-12-29T21:18:16+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
@@ -52,10 +435,14 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
    }
   ],
   "first_seen": "2026-12-29T12:45:02+00:00",
-  "updated": "2026-12-29T12:45:02+00:00"
+  "updated": "2026-12-29T21:18:16+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
@@ -77,10 +464,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
    }
   ],
   "first_seen": "2026-12-29T12:45:02+00:00",
-  "updated": "2026-12-29T12:45:02+00:00"
+  "updated": "2026-12-29T21:18:16+00:00"
  },
  {
   "key": "rss:https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack",
@@ -266,23 +657,30 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
    }
   ],
   "first_seen": "2026-12-29T03:02:50+00:00",
-  "updated": "2026-12-29T12:45:02+00:00"
+  "updated": "2026-12-29T21:18:16+00:00"
  },
  {
   "key": "ghsa:GHSA-h42g-x9f9-rgvr",
   "tier": "act",
   "score": 72,
-  "headline": "maven:nu.validator:validator and vnu-jar RCE Flaw",
+  "headline": "Now exploited: maven:nu.validator:validator and vnu-jar RCE Flaw",
   "tldr": "Validator checker service in maven:nu.validator:validator and vnu-jar contains an RCE vulnerability through request-supplied schemas.",
   "action": "Update validator packages to the latest patched version.",
   "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
+  "exploited": true,
+  "kev": true,
   "cves": [
-   "CVE-2026-161211"
+   "CVE-2020-15175",
+   "CVE-2026-149358",
+   "CVE-2026-161211",
+   "CVE-2026-52728"
   ],
   "cvss": 9.8,
   "epss": null,
@@ -291,10 +689,26 @@
    {
     "source": "GitHub Advisory",
     "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr"
+   },
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+   },
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
+   },
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
+   },
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
    }
   ],
   "first_seen": "2026-12-29T03:02:50+00:00",
-  "updated": "2026-12-29T03:02:50+00:00"
+  "updated": "2026-12-29T21:18:16+00:00"
  },
  {
   "key": "rss:https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach",
@@ -455,10 +869,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
    }
   ],
   "first_seen": "2026-12-28T19:12:51+00:00",
-  "updated": "2026-12-29T12:45:02+00:00"
+  "updated": "2026-12-29T21:18:16+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
@@ -16225,154 +16643,6 @@
   "updated": "2026-11-30T00:26:02+00:00"
  },
  {
-  "key": "nvd:CVE-2026-138225",
-  "tier": "watch",
-  "score": 64,
-  "headline": "D-Link R95 SetQoSHostInfo OS Command Injection CVE-2026-138225",
-  "tldr": "D-Link R95 version 1.04B04Beta contains an OS command injection vulnerability in the SetQoSHostInfo function of /bin/ssi via the Hostname argument. An exploit has been published.",
-  "action": "Upgrade or apply patches for D-Link R95 when available, and restrict access to the web interface.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": false,
-  "cves": [
-   "CVE-2026-138225"
-  ],
-  "cvss": 10.0,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138225"
-   }
-  ],
-  "first_seen": "2026-11-29T16:58:53+00:00",
-  "updated": "2026-11-29T16:58:53+00:00"
- },
- {
-  "key": "nvd:CVE-2026-138226",
-  "tier": "watch",
-  "score": 64,
-  "headline": "D-Link R95 SetSecureDNSSettings OS Command Injection CVE-2026-138226",
-  "tldr": "D-Link R95 version 1.04B04Beta contains an OS command injection vulnerability in the SetSecureDNSSettings function via the URI argument. An exploit is publicly available.",
-  "action": "Upgrade or apply patches for D-Link R95 when available, and restrict access to the web interface.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": false,
-  "cves": [
-   "CVE-2026-138226"
-  ],
-  "cvss": 10.0,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138226"
-   }
-  ],
-  "first_seen": "2026-11-29T16:58:53+00:00",
-  "updated": "2026-11-29T16:58:53+00:00"
- },
- {
-  "key": "nvd:CVE-2026-138227",
-  "tier": "watch",
-  "score": 64,
-  "headline": "D-Link R95 SetTimeSettings OS Command Injection CVE-2026-138227",
-  "tldr": "D-Link R95 version 1.04B04Beta contains an OS command injection vulnerability in the SetTimeSettings function via the TZLocation argument. An exploit has been made public.",
-  "action": "Upgrade or apply patches for D-Link R95 when available, and restrict access to the web interface.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": false,
-  "cves": [
-   "CVE-2026-138227"
-  ],
-  "cvss": 10.0,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138227"
-   }
-  ],
-  "first_seen": "2026-11-29T16:58:53+00:00",
-  "updated": "2026-11-29T16:58:53+00:00"
- },
- {
-  "key": "nvd:CVE-2026-138278",
-  "tier": "watch",
-  "score": 64,
-  "headline": "D-Link DIR-X1860Z routerd Buffer Overflow CVE-2026-138278",
-  "tldr": "D-Link DIR-X1860Z version 1.0.7.260821.161908 contains a stack-based buffer overflow in the hexString2bin function of liblubus.so via key_index. An exploit has been published.",
-  "action": "Upgrade D-Link DIR-X1860Z firmware or restrict remote administrative access.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": false,
-  "cves": [
-   "CVE-2026-138278"
-  ],
-  "cvss": 10.0,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138278"
-   }
-  ],
-  "first_seen": "2026-11-29T16:58:53+00:00",
-  "updated": "2026-11-29T16:58:53+00:00"
- },
- {
-  "key": "nvd:CVE-2026-138279",
-  "tier": "watch",
-  "score": 64,
-  "headline": "D-Link DIR-X1860Z telnet CGI OS Command Injection CVE-2026-138279",
-  "tldr": "D-Link DIR-X1860Z version 1.0.7.260821.161908 contains an OS command injection vulnerability in /www/cgi-bin/telnet via the x argument. An exploit has been disclosed.",
-  "action": "Upgrade D-Link DIR-X1860Z firmware or restrict remote administrative access.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": false,
-  "cves": [
-   "CVE-2026-138279"
-  ],
-  "cvss": 10.0,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138279"
-   }
-  ],
-  "first_seen": "2026-11-29T16:58:53+00:00",
-  "updated": "2026-11-29T16:58:53+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records",
-  "tier": "watch",
-  "score": 61,
-  "headline": "New Balance Japan Suffers Breach Exposing 3.7 Million Records",
-  "tldr": "New Balance Japan disclosed a third-party data breach exposing 3.74 million customer records from its online store.",
-  "action": "Review third-party integrations and monitor impacted systems for unauthorized activity.",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
-   }
-  ],
-  "first_seen": "2026-11-29T16:58:53+00:00",
-  "updated": "2026-11-29T16:58:53+00:00"
- },
- {
   "key": "nvd:CVE-2026-138165",
   "tier": "watch",
   "score": 67,
@@ -16463,33 +16733,6 @@
   ],
   "first_seen": "2026-11-27T22:45:14+00:00",
   "updated": "2026-12-01T02:31:13+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach",
-  "tier": "watch",
-  "score": 69,
-  "headline": "US Air Force Cloud One Platform Reported Breached",
-  "tldr": "Hackers have reportedly breached the US Air Force's Cloud One computing platform amid a wave of recent federal agency cyberattacks.",
-  "action": "Review federal threat intelligence and harden cloud infrastructure access controls.",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
-   }
-  ],
-  "first_seen": "2026-11-27T22:45:14+00:00",
-  "updated": "2026-11-29T16:58:53+00:00"
  },
  {
   "key": "rss:https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info",
