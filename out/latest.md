@@ -4,6 +4,15 @@
 
 ## 2026-12-29
 
+### 🔴 Citrix Endpoint Management cloud breach exposes customer data
+`exploited`
+
+An attacker breached the Citrix Endpoint Management cloud service and stole customer data, credentials, and API keys. Citrix urges all customers to rotate configured credentials.
+
+**Do:** Rotate all credentials and API keys configured through Citrix Endpoint Management.
+
+[The Hacker News](https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/) · [SecurityWeek](https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/)
+
 ### 🔴 CISA adds Movable Type, SonicWall, and Rocket Terminal KEVs
 `CVE-2026-139968, CVE-2026-152654, CVE-2026-155261 · EPSS 0.02 · CISA KEV`
 
@@ -11,7 +20,25 @@ CISA added three actively exploited vulnerabilities to its KEV catalog: Movable 
 
 **Do:** Review CISA KEV catalog and apply patches or mitigations for Movable Type, SonicWall SMA1000, and Rocket Terminal Emulator.
 
-[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-152654) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-139968) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-155261)
+[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-152654) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-139968) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-155261) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/)
+
+### 🔴 Ansible Galaxy compromised, malicious collections steal GitHub tokens
+`exploited`
+
+Attackers breached Ansible Galaxy and uploaded collections designed to query the database and steal users' GitHub OAuth tokens. Red Hat has taken the hub offline.
+
+**Do:** Audit accounts linked to Ansible Galaxy and rotate compromised GitHub OAuth tokens.
+
+[The Hacker News](https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/)
+
+### 🔴 ByteDance UI-TARS missing auth flaw exploited in npm packages
+`CVE-2026-81735 · EPSS 0.01 · exploited`
+
+A maximum-severity missing authentication flaw (CVE-2026-81735) in ByteDance UI-TARS is actively exploited in three npm packages.
+
+**Do:** Audit environments for affected ByteDance UI-TARS npm packages and restrict unauthenticated access.
+
+[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)
 
 ### 🔴 maven:nu.validator:validator and vnu-jar RCE Flaw
 `CVE-2026-161211 · CVSS 9.8`
@@ -21,6 +48,15 @@ Validator checker service in maven:nu.validator:validator and vnu-jar contains a
 **Do:** Update validator packages to the latest patched version.
 
 [GitHub Advisory](https://github.com/advisories/GHSA-h42g-x9f9-rgvr)
+
+### 🟠 Phoenix Contact hit by cyberattack, takes IT systems offline
+`exploited`
+
+German industrial automation giant Phoenix Contact took IT systems offline after a cyberattack involving data theft.
+
+**Do:** Monitor network perimeters and incident response logs for Phoenix Contact related compromise indicators.
+
+[SecurityWeek](https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/)
 
 ### 🟠 Japan My Number Portal Breach Exposes 300,000 People
 `exploited`
@@ -36,7 +72,7 @@ HaloPSA prior to 2.250.115 contains an authentication bypass and SQL injection v
 
 **Do:** Upgrade HaloPSA to version 2.250.115 or later (or beta builds 2.264.9+).
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160777)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160777) · [The Hacker News](https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html) · [SecurityWeek](https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/)
 
 ### 🟠 University of Arizona Delays Classes After Cyberattack
 `exploited`
@@ -44,6 +80,42 @@ HaloPSA prior to 2.250.115 contains an authentication bypass and SQL injection v
 A cyberattack forced the University of Arizona to shut down campus systems and delay winter classes.
 
 [The Record](https://therecord.media/arizona-cyberattack-university-ai)
+
+### 🟠 HAMASTAR MeetingHub Hard-coded Cryptographic Key Flaw
+`CVE-2026-161469 · CVSS 9.8`
+
+MeetingHub by HAMASTAR Technology contains a hard-coded cryptographic key allowing unauthenticated attackers to retrieve sensitive user data including plain text passwords.
+
+**Do:** Apply updates or restrict access to MeetingHub API endpoints.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-161469)
+
+### 🟠 Multica Desktop Origin Validation Vulnerability
+`CVE-2026-161556 · CVSS 9.4`
+
+Multica Desktop through 0.19.0 contains an origin validation vulnerability allowing authenticated workspace guests to read local files and steal access tokens.
+
+**Do:** Upgrade Multica Desktop beyond version 0.19.0.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-161556)
+
+### 🟠 Magic Hyperlambda Whitelist Sandbox Authorization Flaw
+`CVE-2026-161567 · CVSS 9.8`
+
+Magic before 24.5.10 contains an incorrect authorization vulnerability allowing unauthenticated attackers to run server Hyperlambda files and exfiltrate the JWT secret.
+
+**Do:** Upgrade Magic to version 24.5.10 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-161567)
+
+### 🟠 Manage My Damn Life Weak Password Recovery Flaw
+`CVE-2026-161571 · CVSS 9.8`
+
+Manage My Damn Life 0.10.5 before 0.11.1 contains a weak password recovery vulnerability allowing unauthenticated attackers to reset administrator passwords.
+
+**Do:** Upgrade Manage My Damn Life to version 0.11.1 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-161571)
 
 ### 🟠 Unmark Plain_Controller::getUserInfo() SQL Injection Flaw
 `CVE-2026-161347 · CVSS 9.3`
@@ -63,6 +135,14 @@ DRYTRIX TimeTracker 5.20.0 through 5.22.x contains an authentication bypass vuln
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-161356)
 
+### 🟠 Lantern VPN breach exposes Android and Linux signing keys
+
+Lantern left an Android app signing key exposed following a December breach, though no malicious updates have been confirmed.
+
+**Do:** Revoke and rotate compromised app signing keys.
+
+[The Hacker News](https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html)
+
 ## 2026-12-28
 
 ### 🔴 PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks
@@ -72,7 +152,7 @@ PaperCut NG/MF zero-day vulnerabilities are being exploited in the wild, prompti
 
 **Do:** Disconnect PaperCut NG/MF servers from the internet immediately pending patch availability.
 
-[SecurityWeek](https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/)
+[SecurityWeek](https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/) · [SecurityWeek](https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/) · [The Hacker News](https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html)
 
 ### 🔴 Adalflow PyPI Releases Backdoored With Credential Stealer
 `exploited`
@@ -153,7 +233,7 @@ SOGo 2.0.0 before 5.12.13 contains an SQL injection vulnerability in GCSSessions
 
 **Do:** Upgrade SOGo to 5.12.13 or later.
 
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160954)
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160954) · [The Hacker News](https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html)
 
 ### 🟠 CVE-2026-160651: sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugin
 `CVE-2026-160651 · CVSS 10.0`
@@ -889,15 +969,6 @@ A DNSSEC validation flaw in BIND, Knot Resolver, and PowerDNS Recursor allows re
 
 ## 2026-12-22
 
-### 🔴 Now exploited: Apple Patches MobileBackup Zero-Day Exploit
-`CVE-2026-138442, CVE-2026-145459 · CISA KEV`
-
-Apple released iOS and iPadOS updates addressing CVE-2026-145459 in MobileBackup, suspected of exploitation in targeted attacks via malicious SQLite databases.
-
-**Do:** Update Apple devices to the latest iOS and iPadOS versions.
-
-[The Hacker News](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html) · [SecurityWeek](https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-138442) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-145459)
-
 ### 🔴 vm2 Host Promise Species Handling Sandbox Escape
 `CVE-2026-93606 · CVSS 10.0 · EPSS 0.01`
 
@@ -916,15 +987,6 @@ When host functions are called without a receiver in sloppy mode, vm2 passes the
 
 [GitHub Advisory](https://github.com/advisories/GHSA-j89j-5m6r-cr2q)
 
-### 🔴 Microsoft Links Ivanti Credential Abuse to Storm-3429
-`exploited`
-
-Microsoft disclosed an AI-assisted campaign tracked as Storm-3429 targeting Ivanti service principals and application integrations under Entra ID tenants.
-
-**Do:** Audit Entra ID tenants for unauthorized application integrations and service principal modifications.
-
-[The Hacker News](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html) · [The Hacker News](https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html)
-
 ### 🟠 PyMilvus PyPI Package Version 3.0.6 Ships With Credential Stealer
 `exploited`
 
@@ -933,15 +995,6 @@ Version 3.0.6 of the PyMilvus Python SDK on PyPI was found shipping with a crede
 **Do:** Audit environments for PyMilvus version 3.0.6 and rotate exposed developer credentials.
 
 [The Hacker News](https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html)
-
-### 🟠 ClickDimensions Platform Offline After App Secrets Abuse
-`exploited`
-
-Marketing automation platform Click took its service offline following unauthorized abuse of customer application secrets across 18 tenants.
-
-**Do:** Rotate customer application secrets and review tenant activity logs if using Click.
-
-[The Hacker News](https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html)
 
 ### 🟠 Edimax BR-6428nS formUpload Signature Verification Flaw
 `CVE-2026-156911 · CVSS 10.0`
@@ -1058,15 +1111,6 @@ OpenWrt released version 25.12.7 to fix a critical vulnerability in uhttpd allow
 
 [The Hacker News](https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html)
 
-### 🟠 Khoj VNC Default Configuration Remote Root Execution
-`CVE-2026-156964 · CVSS 9.8`
-
-Khoj 1.42.0 before 2.0.0 exposes VNC port 5900 with a hard-coded password and passwordless sudo, allowing unauthenticated remote root code execution.
-
-**Do:** Upgrade Khoj to 2.0.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156964)
-
 ### 🟠 Guitar Center Discloses Black Friday Payment Card Breach
 `exploited`
 
@@ -1145,42 +1189,6 @@ OpenAM sandboxes Groovy scripts using a runtime-only interceptor, allowing compi
 **Do:** Restrict script validation/creation rights and apply patches.
 
 [GitHub Advisory](https://github.com/advisories/GHSA-5hgj-6j53-p729)
-
-### 🟠 Ikaros Spring Boot Actuator Missing Authentication
-`CVE-2026-156925 · CVSS 9.8`
-
-Ikaros 0.11.0 before 1.2.7 has a missing authentication flaw allowing unauthenticated access to Spring Boot Actuator endpoints, exposing plaintext super-master passwords.
-
-**Do:** Upgrade Ikaros to 1.2.7 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156925)
-
-### 🟠 SModelS DatabaseServer Eval Injection RCE
-`CVE-2026-156935 · CVSS 9.8`
-
-SModelS before 3.3.0 contains an eval injection vulnerability in DatabaseServer.lookUpResult(), allowing unauthenticated attackers to execute code via crafted query packets.
-
-**Do:** Upgrade SModelS to 3.3.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156935)
-
-### 🟠 Redis-commander Missing Authentication Flaw
-`CVE-2026-157031 · CVSS 9.8`
-
-Redis-commander 0.7.0 before 1.0.2 has a missing authentication vulnerability in createApp() when SSO JWT is configured without static credentials, allowing full database access.
-
-**Do:** Upgrade Redis-commander to 1.0.2 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-157031)
-
-### 🟠 OpenSign OTP Brute-Force Account Takeover Flaw
-`CVE-2026-157032 · CVSS 9.3`
-
-OpenSign before 3.3.1 lacks rate limiting on the AuthLoginAsMail function, allowing attackers to brute-force 4-digit OTPs and take over administrator accounts.
-
-**Do:** Upgrade OpenSign to 3.3.1 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-157032)
 
 ### 🟠 UK Labour Party Confirms Member Data Accessed
 `exploited`

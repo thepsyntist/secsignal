@@ -1,5 +1,234 @@
 [
  {
+  "key": "rss:https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+  "tier": "act",
+  "score": 92,
+  "headline": "Citrix Endpoint Management cloud breach exposes customer data",
+  "tldr": "An attacker breached the Citrix Endpoint Management cloud service and stole customer data, credentials, and API keys. Citrix urges all customers to rotate configured credentials.",
+  "action": "Rotate all credentials and API keys configured through Citrix Endpoint Management.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "citrix",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+   }
+  ],
+  "first_seen": "2026-12-29T12:45:02+00:00",
+  "updated": "2026-12-29T12:45:02+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+  "tier": "act",
+  "score": 79,
+  "headline": "Ansible Galaxy compromised, malicious collections steal GitHub tokens",
+  "tldr": "Attackers breached Ansible Galaxy and uploaded collections designed to query the database and steal users' GitHub OAuth tokens. Red Hat has taken the hub offline.",
+  "action": "Audit accounts linked to Ansible Galaxy and rotate compromised GitHub OAuth tokens.",
+  "category": "supply_chain",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "github",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+   }
+  ],
+  "first_seen": "2026-12-29T12:45:02+00:00",
+  "updated": "2026-12-29T12:45:02+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+  "tier": "act",
+  "score": 77,
+  "headline": "ByteDance UI-TARS missing auth flaw exploited in npm packages",
+  "tldr": "A maximum-severity missing authentication flaw (CVE-2026-81735) in ByteDance UI-TARS is actively exploited in three npm packages.",
+  "action": "Audit environments for affected ByteDance UI-TARS npm packages and restrict unauthenticated access.",
+  "category": "exploitation",
+  "exploited": true,
+  "kev": false,
+  "cves": [
+   "CVE-2026-81735"
+  ],
+  "cvss": null,
+  "epss": 0.00534,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+   }
+  ],
+  "first_seen": "2026-12-29T12:45:02+00:00",
+  "updated": "2026-12-29T12:45:02+00:00"
+ },
+ {
+  "key": "rss:https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Phoenix Contact hit by cyberattack, takes IT systems offline",
+  "tldr": "German industrial automation giant Phoenix Contact took IT systems offline after a cyberattack involving data theft.",
+  "action": "Monitor network perimeters and incident response logs for Phoenix Contact related compromise indicators.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
+   }
+  ],
+  "first_seen": "2026-12-29T12:45:02+00:00",
+  "updated": "2026-12-29T12:45:02+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-161469",
+  "tier": "watch",
+  "score": 59,
+  "headline": "HAMASTAR MeetingHub Hard-coded Cryptographic Key Flaw",
+  "tldr": "MeetingHub by HAMASTAR Technology contains a hard-coded cryptographic key allowing unauthenticated attackers to retrieve sensitive user data including plain text passwords.",
+  "action": "Apply updates or restrict access to MeetingHub API endpoints.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-161469"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161469"
+   }
+  ],
+  "first_seen": "2026-12-29T12:45:02+00:00",
+  "updated": "2026-12-29T12:45:02+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-161556",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Multica Desktop Origin Validation Vulnerability",
+  "tldr": "Multica Desktop through 0.19.0 contains an origin validation vulnerability allowing authenticated workspace guests to read local files and steal access tokens.",
+  "action": "Upgrade Multica Desktop beyond version 0.19.0.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-161556"
+  ],
+  "cvss": 9.4,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161556"
+   }
+  ],
+  "first_seen": "2026-12-29T12:45:02+00:00",
+  "updated": "2026-12-29T12:45:02+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-161567",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Magic Hyperlambda Whitelist Sandbox Authorization Flaw",
+  "tldr": "Magic before 24.5.10 contains an incorrect authorization vulnerability allowing unauthenticated attackers to run server Hyperlambda files and exfiltrate the JWT secret.",
+  "action": "Upgrade Magic to version 24.5.10 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-161567"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161567"
+   }
+  ],
+  "first_seen": "2026-12-29T12:45:02+00:00",
+  "updated": "2026-12-29T12:45:02+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-161571",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Manage My Damn Life Weak Password Recovery Flaw",
+  "tldr": "Manage My Damn Life 0.10.5 before 0.11.1 contains a weak password recovery vulnerability allowing unauthenticated attackers to reset administrator passwords.",
+  "action": "Upgrade Manage My Damn Life to version 0.11.1 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-161571"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161571"
+   }
+  ],
+  "first_seen": "2026-12-29T12:45:02+00:00",
+  "updated": "2026-12-29T12:45:02+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+  "tier": "watch",
+  "score": 48,
+  "headline": "Lantern VPN breach exposes Android and Linux signing keys",
+  "tldr": "Lantern left an Android app signing key exposed following a December breach, though no malicious updates have been confirmed.",
+  "action": "Revoke and rotate compromised app signing keys.",
+  "category": "breach",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+   }
+  ],
+  "first_seen": "2026-12-29T12:45:02+00:00",
+  "updated": "2026-12-29T12:45:02+00:00"
+ },
+ {
   "key": "kev:CVE-2026-139968",
   "tier": "act",
   "score": 92,
@@ -33,10 +262,14 @@
    {
     "source": "CISA KEV",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
    }
   ],
   "first_seen": "2026-12-29T03:02:50+00:00",
-  "updated": "2026-12-29T03:02:50+00:00"
+  "updated": "2026-12-29T12:45:02+00:00"
  },
  {
   "key": "ghsa:GHSA-h42g-x9f9-rgvr",
@@ -110,10 +343,18 @@
    {
     "source": "NVD",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
    }
   ],
   "first_seen": "2026-12-29T03:02:50+00:00",
-  "updated": "2026-12-29T03:02:50+00:00"
+  "updated": "2026-12-29T12:45:02+00:00"
  },
  {
   "key": "rss:https://therecord.media/arizona-cyberattack-university-ai",
@@ -206,10 +447,18 @@
    {
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
    }
   ],
   "first_seen": "2026-12-28T19:12:51+00:00",
-  "updated": "2026-12-28T19:12:51+00:00"
+  "updated": "2026-12-29T12:45:02+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
@@ -429,10 +678,14 @@
    {
     "source": "NVD",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160954"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
    }
   ],
   "first_seen": "2026-12-28T19:12:51+00:00",
-  "updated": "2026-12-28T19:12:51+00:00"
+  "updated": "2026-12-29T12:45:02+00:00"
  },
  {
   "key": "rss:https://therecord.media/krakow-poland-cyberattack-outages",
