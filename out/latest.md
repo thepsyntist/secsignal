@@ -2,6 +2,67 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-29
+
+### 🔴 CISA adds Movable Type, SonicWall, and Rocket Terminal KEVs
+`CVE-2026-139968, CVE-2026-152654, CVE-2026-155261 · EPSS 0.02 · CISA KEV`
+
+CISA added three actively exploited vulnerabilities to its KEV catalog: Movable Type code injection, SonicWall SMA1000 auth bypass, and Rocket Terminal Emulator missing auth.
+
+**Do:** Review CISA KEV catalog and apply patches or mitigations for Movable Type, SonicWall SMA1000, and Rocket Terminal Emulator.
+
+[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-152654) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-139968) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-155261)
+
+### 🔴 maven:nu.validator:validator and vnu-jar RCE Flaw
+`CVE-2026-161211 · CVSS 9.8`
+
+Validator checker service in maven:nu.validator:validator and vnu-jar contains an RCE vulnerability through request-supplied schemas.
+
+**Do:** Update validator packages to the latest patched version.
+
+[GitHub Advisory](https://github.com/advisories/GHSA-h42g-x9f9-rgvr)
+
+### 🟠 Japan My Number Portal Breach Exposes 300,000 People
+`exploited`
+
+Japan's Digital Agency suspended online services following unauthorized access to government application systems exposing data of 300,000 individuals.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/)
+
+### 🟠 HaloPSA /api/Tickets Auth Bypass and SQLi Flaw
+`CVE-2026-160777 · CVSS 9.8`
+
+HaloPSA prior to 2.250.115 contains an authentication bypass and SQL injection vulnerability in the /api/Tickets endpoint allowing admin account takeover.
+
+**Do:** Upgrade HaloPSA to version 2.250.115 or later (or beta builds 2.264.9+).
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160777)
+
+### 🟠 University of Arizona Delays Classes After Cyberattack
+`exploited`
+
+A cyberattack forced the University of Arizona to shut down campus systems and delay winter classes.
+
+[The Record](https://therecord.media/arizona-cyberattack-university-ai)
+
+### 🟠 Unmark Plain_Controller::getUserInfo() SQL Injection Flaw
+`CVE-2026-161347 · CVSS 9.3`
+
+Unmark before 2026.2 contains an SQL injection vulnerability in getUserInfo() via user_token, allowing unauthenticated data theft and account takeover.
+
+**Do:** Upgrade Unmark to version 2026.2 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-161347)
+
+### 🟠 DRYTRIX TimeTracker SAML Login Auth Bypass Flaw
+`CVE-2026-161356 · CVSS 9.8`
+
+DRYTRIX TimeTracker 5.20.0 through 5.22.x contains an authentication bypass vulnerability in SAML login, allowing unauthenticated session creation.
+
+**Do:** Upgrade DRYTRIX TimeTracker to version 5.23.0 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-161356)
+
 ## 2026-12-28
 
 ### 🔴 PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks
@@ -38,7 +99,7 @@ A security breach at Blackboard caused an outage affecting learning platforms ac
 
 **Do:** Check Blackboard status dashboards and contact local administrative support for impacted learning management systems.
 
-[SecurityWeek](https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/)
+[SecurityWeek](https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/)
 
 ### 🟠 React2Shell Campaign Targets LiteLLM Infrastructure
 `exploited`
@@ -1129,59 +1190,4 @@ The UK Labour Party confirmed in an email to members that personal data belongin
 **Do:** Notify affected members and review internal access controls.
 
 [The Record](https://therecord.media/uk-labor-party-data-breach)
-
-## 2026-12-21
-
-### 🔴 Ivanti Cloud ITSM Offline After Credential Theft Attack
-`exploited`
-
-Ivanti suspended its cloud-hosted IT Service Management service after attackers accessed shared customer credentials, which were then used to target a limited number of customer Microsoft 365 environments.
-
-**Do:** Audit Microsoft 365 environments for unauthorized access and rotate credentials shared with Ivanti Cloud ITSM.
-
-[The Hacker News](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html) · [SecurityWeek](https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/)
-
-### 🟠 Yazio Data Breach Exposes Personal Data of 26.5 Million Users
-`exploited`
-
-Calorie-tracking app Yazio suffered a data breach in an internal analytics environment, exposing personal information belonging to over 26 million users.
-
-**Do:** Notify affected users and monitor for credential stuffing or targeted phishing.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/) · [SecurityWeek](https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/)
-
-### 🟠 ARTEX Framework Targets US Chipmakers and Federal Agencies
-`exploited`
-
-A China-linked threat activity is using the ARTEX offensive framework to target U.S. semiconductor manufacturers, federal organizations, and media entities.
-
-**Do:** Monitor networks for indicators associated with the ARTEX framework and review perimeter defenses.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/)
-
-### 🟠 mcp-python-interpreter Missing Authentication RCE Vulnerability
-`CVE-2026-155815 · CVSS 9.8`
-
-Versions 1.2.4 through 1.2.5 of mcp-python-interpreter contain a missing authentication flaw in the HTTP and SSE transports, exposing the run_python_code tool to unauthenticated remote code execution.
-
-**Do:** Upgrade mcp-python-interpreter beyond 1.2.5 or restrict network binding and enable authentication.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155815)
-
-### 🟠 Google Messages RCS Attachment Zero-Click RCE Vulnerability
-
-A vulnerability in how Google Messages handles incoming RCS attachments allows chained weaknesses to achieve zero-click code execution inside the app on Android devices.
-
-**Do:** Update Google Messages to the latest patched version.
-
-[The Hacker News](https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html) · [The Hacker News](https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html)
-
-### 🟠 Silver Fox Threat Group Targets Belarus with ValleyRAT
-`exploited`
-
-The Silver Fox threat actor has been observed targeting Belarus via Telegram phishing campaigns to deploy the ValleyRAT remote access trojan.
-
-**Do:** Block known indicators of compromise for ValleyRAT and train users against Telegram-based phishing lures.
-
-[The Hacker News](https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html)
 

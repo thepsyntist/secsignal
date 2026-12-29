@@ -1,5 +1,194 @@
 [
  {
+  "key": "kev:CVE-2026-139968",
+  "tier": "act",
+  "score": 92,
+  "headline": "CISA adds Movable Type, SonicWall, and Rocket Terminal KEVs",
+  "tldr": "CISA added three actively exploited vulnerabilities to its KEV catalog: Movable Type code injection, SonicWall SMA1000 auth bypass, and Rocket Terminal Emulator missing auth.",
+  "action": "Review CISA KEV catalog and apply patches or mitigations for Movable Type, SonicWall SMA1000, and Rocket Terminal Emulator.",
+  "category": "exploitation",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-139968",
+   "CVE-2026-152654",
+   "CVE-2026-155261"
+  ],
+  "cvss": null,
+  "epss": 0.02231,
+  "watch": "sonicwall",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+   },
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+   },
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
+   },
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
+   }
+  ],
+  "first_seen": "2026-12-29T03:02:50+00:00",
+  "updated": "2026-12-29T03:02:50+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-h42g-x9f9-rgvr",
+  "tier": "act",
+  "score": 72,
+  "headline": "maven:nu.validator:validator and vnu-jar RCE Flaw",
+  "tldr": "Validator checker service in maven:nu.validator:validator and vnu-jar contains an RCE vulnerability through request-supplied schemas.",
+  "action": "Update validator packages to the latest patched version.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-161211"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "docker",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr"
+   }
+  ],
+  "first_seen": "2026-12-29T03:02:50+00:00",
+  "updated": "2026-12-29T03:02:50+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Japan My Number Portal Breach Exposes 300,000 People",
+  "tldr": "Japan's Digital Agency suspended online services following unauthorized access to government application systems exposing data of 300,000 individuals.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+   }
+  ],
+  "first_seen": "2026-12-29T03:02:50+00:00",
+  "updated": "2026-12-29T03:02:50+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-160777",
+  "tier": "watch",
+  "score": 67,
+  "headline": "HaloPSA /api/Tickets Auth Bypass and SQLi Flaw",
+  "tldr": "HaloPSA prior to 2.250.115 contains an authentication bypass and SQL injection vulnerability in the /api/Tickets endpoint allowing admin account takeover.",
+  "action": "Upgrade HaloPSA to version 2.250.115 or later (or beta builds 2.264.9+).",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-160777"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+   },
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+   }
+  ],
+  "first_seen": "2026-12-29T03:02:50+00:00",
+  "updated": "2026-12-29T03:02:50+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/arizona-cyberattack-university-ai",
+  "tier": "watch",
+  "score": 61,
+  "headline": "University of Arizona Delays Classes After Cyberattack",
+  "tldr": "A cyberattack forced the University of Arizona to shut down campus systems and delay winter classes.",
+  "action": "",
+  "category": "outage",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/arizona-cyberattack-university-ai"
+   }
+  ],
+  "first_seen": "2026-12-29T03:02:50+00:00",
+  "updated": "2026-12-29T03:02:50+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-161347",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Unmark Plain_Controller::getUserInfo() SQL Injection Flaw",
+  "tldr": "Unmark before 2026.2 contains an SQL injection vulnerability in getUserInfo() via user_token, allowing unauthenticated data theft and account takeover.",
+  "action": "Upgrade Unmark to version 2026.2 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-161347"
+  ],
+  "cvss": 9.3,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161347"
+   }
+  ],
+  "first_seen": "2026-12-29T03:02:50+00:00",
+  "updated": "2026-12-29T03:02:50+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-161356",
+  "tier": "watch",
+  "score": 59,
+  "headline": "DRYTRIX TimeTracker SAML Login Auth Bypass Flaw",
+  "tldr": "DRYTRIX TimeTracker 5.20.0 through 5.22.x contains an authentication bypass vulnerability in SAML login, allowing unauthenticated session creation.",
+  "action": "Upgrade DRYTRIX TimeTracker to version 5.23.0 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-161356"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161356"
+   }
+  ],
+  "first_seen": "2026-12-29T03:02:50+00:00",
+  "updated": "2026-12-29T03:02:50+00:00"
+ },
+ {
   "key": "rss:https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks",
   "tier": "act",
   "score": 77,
@@ -90,10 +279,14 @@
    {
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
    }
   ],
   "first_seen": "2026-12-28T19:12:51+00:00",
-  "updated": "2026-12-28T19:12:51+00:00"
+  "updated": "2026-12-29T03:02:50+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
