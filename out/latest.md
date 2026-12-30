@@ -4,6 +4,24 @@
 
 ## 2026-12-30
 
+### 🟠 Oscar Health Data Breaches Impact 8.1 Million People
+`exploited`
+
+Three separate incidents resulted in the theft of contact information, Social Security numbers, and health insurance details for 8.1 million people.
+
+**Do:** Monitor affected accounts and notify impacted individuals according to regulatory requirements.
+
+[SecurityWeek](https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/)
+
+### 🟠 Pacemaker Redis Resource Agent Root Privilege Escalation Flaw
+`CVE-2026-162399 · CVSS 9.8`
+
+A flaw in the redis resource agent used in Pacemaker clusters allows clients of a managed Redis or Valkey server to execute arbitrary commands as root on the cluster node.
+
+**Do:** Update resource-agents and ensure authentication is configured on managed Redis and Valkey servers.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-162399)
+
 ### 🟠 DrayTek VigorAP Unauthenticated OS Command Injection Flaw
 `CVE-2026-89014 · CVSS 9.8`
 
@@ -21,6 +39,33 @@ Meteor before 3.3.4, 3.4 before 3.4.3, and 3.5 before 3.5.4 contains a prototype
 **Do:** Upgrade Meteor to version 3.3.4, 3.4.3, 3.5.4, or later.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-162163)
+
+### 🟠 ezTaxReturn Data Breach Impacts 2.6 Million People
+`exploited`
+
+Online tax preparation service ezTaxReturn suffered a data breach impacting 2.6 million people.
+
+**Do:** Monitor affected user accounts for fraudulent tax filings and credential reuse.
+
+[SecurityWeek](https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/)
+
+### 🟠 Thousands of iPhones Infected With P7 Malware via Brand Logos
+`exploited`
+
+An active campaign infected thousands of iPhones across more than 90 countries with the P7 data stealer, using brand logos to conceal C2 addresses.
+
+**Do:** Scan iOS devices for indicators of compromise and enforce enterprise mobile device management security policies.
+
+[The Hacker News](https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html)
+
+### 🟠 Apache Software Foundation Breached via Public Syncope Demo
+`exploited`
+
+Intruders accessed Apache Software Foundation internal systems, backups, and stored credentials via a public demo of Apache Syncope.
+
+**Do:** Audit public-facing demonstration environments and ensure proper separation from internal production networks.
+
+[The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)
 
 ### 🟠 Cohere Terrarium Sandbox Escape Vulnerability
 `CVE-2026-61522 · CVSS 9.8`
@@ -48,6 +93,15 @@ Brotli4j packages contain an out-of-bounds write vulnerability (CVE-2026-111497)
 **Do:** Upgrade Brotli4j to a patched version.
 
 [GitHub Advisory](https://github.com/advisories/GHSA-x524-jrqf-vwq6)
+
+### 🟠 macOS RPG Stealer Poses as Chrome Update
+`exploited`
+
+A new macOS information stealer named RPG Stealer masquerades as a Google Chrome updater to harvest browser passwords, crypto wallet data, and credentials for AI coding tools.
+
+**Do:** Audit macOS endpoints for fake Chrome updaters and inspect running processes for unauthorized data exfiltration.
+
+[The Hacker News](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html)
 
 ### 🟠 Rust brotlic-sys Out-of-Bounds Write Vulnerability
 
@@ -100,7 +154,7 @@ A maximum-severity missing authentication flaw (CVE-2026-81735) in ByteDance UI-
 
 **Do:** Audit environments for affected ByteDance UI-TARS npm packages and restrict unauthenticated access.
 
-[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/)
+[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/) · [SecurityWeek](https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/)
 
 ### 🔴 Teclib GLPI .htaccess Removal Flaw
 `CVE-2020-15175 · EPSS 0.70 · CISA KEV`
@@ -109,7 +163,7 @@ Teclib GLPI contains a files accessibility vulnerability in pluginimage.send.php
 
 **Do:** Apply mitigations in accordance with vendor instructions and CISA guidance.
 
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2020-15175)
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2020-15175) · [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
 
 ### 🔴 Now exploited: maven:nu.validator:validator and vnu-jar RCE Flaw
 `CVE-2020-15175, CVE-2026-149358, CVE-2026-161211, CVE-2026-52728 · CVSS 9.8 · CISA KEV`
@@ -229,14 +283,14 @@ A Linux kernel flaw tracked as CVE-2026-157642 allows public IPv6 traffic to rea
 
 **Do:** Apply available Linux kernel patches for CVE-2026-157642.
 
-[The Hacker News](https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html)
+[The Hacker News](https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/)
 
 ### 🟠 Wyoming Declares State of Emergency After Cyberattacks
 `exploited`
 
 The State of Wyoming declared a state of emergency following multiple cyberattacks impacting government systems.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/) · [The Record](https://therecord.media/wyoming-state-government-cyberattacks)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/) · [The Record](https://therecord.media/wyoming-state-government-cyberattacks) · [SecurityWeek](https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/)
 
 ### 🟠 Yale New Haven Health to Pay $7M for 2025 Breach
 `exploited`
@@ -825,15 +879,6 @@ Node-git-lib through 1.6.0 contains an OS command injection vulnerability in the
 
 ## 2026-12-23
 
-### 🔴 ServiceNow AI Platform Sandbox Escape Zero-Day Exploited
-`exploited`
-
-ServiceNow warned of a critical sandbox escape zero-day vulnerability in its AI Platform being exploited in the wild, allowing unauthenticated remote code execution.
-
-**Do:** Apply emergency patches provided by ServiceNow immediately.
-
-[SecurityWeek](https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/)
-
 ### 🔴 Quantum CatDV Server SQL Injection Flaw
 `CVE-2026-156442 · EPSS 0.00 · CISA KEV`
 
@@ -905,15 +950,6 @@ A cluster of news sites, including Khaleej Times, was observed serving Coruna an
 **Do:** Avoid visiting compromised news sites from vulnerable mobile devices and ensure iOS is fully updated.
 
 [The Hacker News](https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html)
-
-### 🟠 Trellix Patches Critical HX Appliance Flaws
-`CVE-2026-107101 · exploited`
-
-Trellix patched three critical vulnerabilities in its HX appliance line, with potential links to zero-day attacks.
-
-**Do:** Update Trellix HX appliances to the latest patched versions.
-
-[SecurityWeek](https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/) · [The Hacker News](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
 
 ### 🟠 Smart Gateways Smart Meter Gateway Default Credentials
 `CVE-2026-158779 · CVSS 9.8`
@@ -1039,14 +1075,6 @@ Redis confirmed that credentials exposed in a recent breach of its development s
 **Do:** Rotate all internal development credentials and audit access logs.
 
 [The Hacker News](https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html)
-
-### 🟠 Voya Financial Data Breach Exposes Advisor Personal Data
-
-Voya Financial disclosed a data breach after attackers accessed two online portals in October and stole personal data, including Social Security numbers, of financial advisors.
-
-**Do:** Monitor accounts and review access logs for Voya portals.
-
-[SecurityWeek](https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/)
 
 ### 🟠 IBM Verify and Security Verify Access Crypto Flaw
 `CVE-2026-13261 · CVSS 9.1`
