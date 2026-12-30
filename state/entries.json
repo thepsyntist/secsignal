@@ -1,5 +1,151 @@
 [
  {
+  "key": "nvd:CVE-2026-89014",
+  "tier": "watch",
+  "score": 67,
+  "headline": "DrayTek VigorAP Unauthenticated OS Command Injection Flaw",
+  "tldr": "DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an unauthenticated OS command injection vulnerability in the libseeds.so web-management library, allowing remote attackers to execute arbitrary commands as root.",
+  "action": "Upgrade DrayOS5 firmware to version 5.1.2 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-89014"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89014"
+   }
+  ],
+  "first_seen": "2026-12-30T02:46:28+00:00",
+  "updated": "2026-12-30T02:46:28+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-162163",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Meteor Prototype Pollution Account Takeover Flaw",
+  "tldr": "Meteor before 3.3.4, 3.4 before 3.4.3, and 3.5 before 3.5.4 contains a prototype pollution vulnerability in the EJSON $escape decoder, allowing unauthenticated DDP clients to recover password-reset tokens and TOTP secrets.",
+  "action": "Upgrade Meteor to version 3.3.4, 3.4.3, 3.5.4, or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-162163"
+  ],
+  "cvss": 9.3,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162163"
+   }
+  ],
+  "first_seen": "2026-12-30T02:46:28+00:00",
+  "updated": "2026-12-30T02:46:28+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-61522",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Cohere Terrarium Sandbox Escape Vulnerability",
+  "tldr": "Cohere Terrarium through 1.0.1 contains a sandbox escape vulnerability in its Pyodide-based Python sandbox allowing arbitrary code execution on the host via unblocked ctypes. The project is unmaintained and archived.",
+  "action": "Avoid using cohere-terrarium and remove it from deployments.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-61522"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61522"
+   }
+  ],
+  "first_seen": "2026-12-30T02:46:28+00:00",
+  "updated": "2026-12-30T02:46:28+00:00"
+ },
+ {
+  "key": "nvd:CVE-2023-54432",
+  "tier": "watch",
+  "score": 59,
+  "headline": "PGYER CodeFever Auth Bypass Password Reset Flaw",
+  "tldr": "PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability allowing unauthenticated attackers to reset administrator passwords by predicting TOTP-based reset codes.",
+  "action": "Update CodeFever beyond commit 21078db.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2023-54432"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54432"
+   }
+  ],
+  "first_seen": "2026-12-30T02:46:28+00:00",
+  "updated": "2026-12-30T02:46:28+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-x524-jrqf-vwq6",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Brotli4j Out-of-Bounds Write Vulnerability",
+  "tldr": "Brotli4j packages contain an out-of-bounds write vulnerability (CVE-2026-111497) in the bundled Brotli decoder, potentially leading to a crash or code execution.",
+  "action": "Upgrade Brotli4j to a patched version.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": 9.2,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-x524-jrqf-vwq6"
+   }
+  ],
+  "first_seen": "2026-12-30T02:46:28+00:00",
+  "updated": "2026-12-30T02:46:28+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-764j-84wf-2r33",
+  "tier": "watch",
+  "score": 56,
+  "headline": "Rust brotlic-sys Out-of-Bounds Write Vulnerability",
+  "tldr": "Rust brotlic-sys releases before 0.2.3 bundle an affected version of Google's brotli C decoder containing an out-of-bounds write vulnerability (CVE-2026-111497).",
+  "action": "Upgrade brotlic-sys to version 0.2.3 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-764j-84wf-2r33"
+   }
+  ],
+  "first_seen": "2026-12-30T02:46:28+00:00",
+  "updated": "2026-12-30T02:46:28+00:00"
+ },
+ {
   "key": "rss:https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
   "tier": "act",
   "score": 79,
@@ -323,10 +469,14 @@
    {
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+   },
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/wyoming-state-government-cyberattacks"
    }
   ],
   "first_seen": "2026-12-29T21:18:16+00:00",
-  "updated": "2026-12-29T21:18:16+00:00"
+  "updated": "2026-12-30T02:46:28+00:00"
  },
  {
   "key": "rss:https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
@@ -16616,31 +16766,6 @@
   ],
   "first_seen": "2026-11-30T11:49:40+00:00",
   "updated": "2026-11-30T11:49:40+00:00"
- },
- {
-  "key": "nvd:CVE-2026-138445",
-  "tier": "watch",
-  "score": 51,
-  "headline": "Umami Reports API SQL Injection Vulnerability",
-  "tldr": "Umami through 3.5.0 contains an SQL injection vulnerability in the Reports API object filters via the prefix field. Authenticated users or share token holders can exploit this to read or modify data.",
-  "action": "Upgrade Umami beyond version 3.5.0.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-138445"
-  ],
-  "cvss": 9.9,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138445"
-   }
-  ],
-  "first_seen": "2026-11-30T00:26:02+00:00",
-  "updated": "2026-11-30T00:26:02+00:00"
  },
  {
   "key": "nvd:CVE-2026-138165",

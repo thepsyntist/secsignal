@@ -2,6 +2,61 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-30
+
+### 🟠 DrayTek VigorAP Unauthenticated OS Command Injection Flaw
+`CVE-2026-89014 · CVSS 9.8`
+
+DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an unauthenticated OS command injection vulnerability in the libseeds.so web-management library, allowing remote attackers to execute arbitrary commands as root.
+
+**Do:** Upgrade DrayOS5 firmware to version 5.1.2 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89014)
+
+### 🟠 Meteor Prototype Pollution Account Takeover Flaw
+`CVE-2026-162163 · CVSS 9.3`
+
+Meteor before 3.3.4, 3.4 before 3.4.3, and 3.5 before 3.5.4 contains a prototype pollution vulnerability in the EJSON $escape decoder, allowing unauthenticated DDP clients to recover password-reset tokens and TOTP secrets.
+
+**Do:** Upgrade Meteor to version 3.3.4, 3.4.3, 3.5.4, or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-162163)
+
+### 🟠 Cohere Terrarium Sandbox Escape Vulnerability
+`CVE-2026-61522 · CVSS 9.8`
+
+Cohere Terrarium through 1.0.1 contains a sandbox escape vulnerability in its Pyodide-based Python sandbox allowing arbitrary code execution on the host via unblocked ctypes. The project is unmaintained and archived.
+
+**Do:** Avoid using cohere-terrarium and remove it from deployments.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-61522)
+
+### 🟠 PGYER CodeFever Auth Bypass Password Reset Flaw
+`CVE-2023-54432 · CVSS 9.8`
+
+PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability allowing unauthenticated attackers to reset administrator passwords by predicting TOTP-based reset codes.
+
+**Do:** Update CodeFever beyond commit 21078db.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2023-54432)
+
+### 🟠 Brotli4j Out-of-Bounds Write Vulnerability
+`CVSS 9.2`
+
+Brotli4j packages contain an out-of-bounds write vulnerability (CVE-2026-111497) in the bundled Brotli decoder, potentially leading to a crash or code execution.
+
+**Do:** Upgrade Brotli4j to a patched version.
+
+[GitHub Advisory](https://github.com/advisories/GHSA-x524-jrqf-vwq6)
+
+### 🟠 Rust brotlic-sys Out-of-Bounds Write Vulnerability
+
+Rust brotlic-sys releases before 0.2.3 bundle an affected version of Google's brotli C decoder containing an out-of-bounds write vulnerability (CVE-2026-111497).
+
+**Do:** Upgrade brotlic-sys to version 0.2.3 or later.
+
+[GitHub Advisory](https://github.com/advisories/GHSA-764j-84wf-2r33)
+
 ## 2026-12-29
 
 ### 🔴 Citrix Endpoint Management cloud breach exposes customer data
@@ -181,7 +236,7 @@ A Linux kernel flaw tracked as CVE-2026-157642 allows public IPv6 traffic to rea
 
 The State of Wyoming declared a state of emergency following multiple cyberattacks impacting government systems.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/) · [The Record](https://therecord.media/wyoming-state-government-cyberattacks)
 
 ### 🟠 Yale New Haven Health to Pay $7M for 2025 Breach
 `exploited`
@@ -833,15 +888,6 @@ InsForge through 2.3.5 contains an authentication bypass in findOrCreateThirdPar
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158879)
 
-### 🔴 CyberPanel Cloud API OS Command Injection Flaw
-`CVE-2026-157164 · CVSS 9.1 · exploited`
-
-usmannasir CyberPanel up to 1.9.1 contains a remote OS command injection vulnerability in the Cloud API highAvailability module. Public exploits are available.
-
-**Do:** Upgrade CyberPanel or restrict access to the Cloud API.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-157164)
-
 ### 🟠 DigiCert and Barnes & Noble Compromised via Third-Party Scripts
 `exploited`
 
@@ -868,13 +914,6 @@ Trellix patched three critical vulnerabilities in its HX appliance line, with po
 **Do:** Update Trellix HX appliances to the latest patched versions.
 
 [SecurityWeek](https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/) · [The Hacker News](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
-
-### 🟠 Sompo Japan Insurance Breach Exposes 27.57 Million Records
-`exploited`
-
-Sompo Japan Insurance confirmed a cybersecurity incident may have exposed up to 27.57 million customer data records.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/) · [SecurityWeek](https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/)
 
 ### 🟠 Smart Gateways Smart Meter Gateway Default Credentials
 `CVE-2026-158779 · CVSS 9.8`
@@ -939,24 +978,6 @@ goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the 
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158987)
 
-### 🟠 Kodbox Authentication Bypass Vulnerability
-`CVE-2026-158243 · CVSS 9.8`
-
-Kodbox before 1.71.04 contains an authentication bypass via Host header spoofing in KodSSO::checkToken(), allowing unauthenticated attackers to access Adminer.
-
-**Do:** Upgrade Kodbox to 1.71.04 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158243)
-
-### 🟠 Proxmox VE libpve-network-api-perl Command Injection Flaw
-`CVE-2026-158251 · CVSS 9.4`
-
-Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability allowing SDN administrators to execute root commands.
-
-**Do:** Upgrade Proxmox VE libpve-network-api-perl to 1.6.16 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158251)
-
 ### 🟠 MongoDB Ops Manager Admin Password Reset Vulnerability
 `CVE-2026-155101 · EPSS 0.00`
 
@@ -973,15 +994,6 @@ A critical vulnerability in Grafana allows users with the Viewer role or unauthe
 **Do:** Upgrade Grafana to patched versions immediately.
 
 [The Hacker News](https://thehackernews.com/2026/12/grafana-patches-critical-sql.html)
-
-### 🟠 Outstatic Media Route Stored XSS Vulnerability
-`CVE-2026-158278 · CVSS 9.3`
-
-Outstatic 1.5.0-canary.0 before 2.2.6 has a cross-site scripting vulnerability in the media route that can steal editor sessions and GitHub tokens via crafted files.
-
-**Do:** Upgrade Outstatic to 2.2.6 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158278)
 
 ### 🟠 itch.io Discloses Data Breach Affecting Early Accounts
 `exploited`
@@ -1054,33 +1066,6 @@ Sandboxed Containers Operator PeerPod API contains a potential authorization con
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158191)
 
-### 🟠 rConfig Core and Pro Vue Template Injection Flaw
-`CVE-2026-158271 · CVSS 9.3`
-
-rConfig Core 8.x before 8.3.10 and Pro 8.x before 8.5.1 contain a client-side Vue template injection vulnerability allowing script execution.
-
-**Do:** Upgrade rConfig Core to 8.3.10+ and Pro to 8.5.1+.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158271)
-
-### 🟠 ovos-tts-plugin-cotovia OS Command Injection Flaw
-`CVE-2026-158298 · CVSS 9.8`
-
-ovos-tts-plugin-cotovia before 0.5.1a1 contains an OS command injection vulnerability via unsanitized spoken text passed to shell execution.
-
-**Do:** Upgrade ovos-tts-plugin-cotovia to 0.5.1a1 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158298)
-
-### 🟠 NASA F Prime CfdpManager Path Traversal Flaw
-`CVE-2026-158339 · CVSS 9.1`
-
-NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the CFDP receive path allowing arbitrary file creation or overwriting.
-
-**Do:** Upgrade NASA F Prime beyond version 4.4.2.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158339)
-
 ### 🟠 DNSSEC Validation Flaw Affects BIND, Knot Resolver, and PowerDNS
 
 A DNSSEC validation flaw in BIND, Knot Resolver, and PowerDNS Recursor allows resolvers to authenticate forged answers for nonexistent names.
@@ -1088,185 +1073,4 @@ A DNSSEC validation flaw in BIND, Knot Resolver, and PowerDNS Recursor allows re
 **Do:** Apply patches for BIND, Knot Resolver, and PowerDNS Recursor.
 
 [The Hacker News](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)
-
-## 2026-12-22
-
-### 🔴 vm2 Host Promise Species Handling Sandbox Escape
-`CVE-2026-93606 · CVSS 10.0 · EPSS 0.01`
-
-vm2 fails to sanitize rejection reasons on host-realm promises returned by exposed async APIs, allowing sandbox escape and RCE.
-
-**Do:** Update vm2 or migrate away from unsupported vm2 packages.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-6454-5x88-m6jw)
-
-### 🔴 vm2 Nullish this-receiver Host Function Sandbox Escape
-`CVE-2026-93603 · CVSS 10.0 · EPSS 0.01`
-
-When host functions are called without a receiver in sloppy mode, vm2 passes the host global object back, allowing sandboxed scripts to access process and execute host commands.
-
-**Do:** Ensure all exposed host functions use strict mode or update vm2.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-j89j-5m6r-cr2q)
-
-### 🟠 Edimax BR-6428nS formUpload Signature Verification Flaw
-`CVE-2026-156911 · CVSS 10.0`
-
-Edimax BR-6428nS 1.16 contains a remote code execution vulnerability in the formUpload function of /bin/webs due to improper cryptographic signature verification.
-
-**Do:** Apply vendor patches or replace vulnerable Edimax routers.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156911)
-
-### 🟠 Lucee Admin.cfc Missing Authentication RCE Flaw
-`CVE-2026-157914 · CVSS 9.8`
-
-Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 contains a missing authentication vulnerability in Admin.cfc invoke() allowing unauthenticated attackers to create scheduled tasks and execute code.
-
-**Do:** Upgrade Lucee to version 5.4.4.22, 6.0.1.1, or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-157914)
-
-### 🟠 Adobe Experience Manager Forms Code Injection Flaw
-`CVE-2026-119015 · CVSS 9.9`
-
-Adobe Experience Manager Forms is affected by an Improper Control of Generation of Code vulnerability that allows low-privileged attackers to execute arbitrary code.
-
-**Do:** Apply the latest security updates from Adobe.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-119015)
-
-### 🟠 Adobe Experience Manager Forms Deserialization Flaw
-`CVE-2026-119016 · CVSS 9.9`
-
-Adobe Experience Manager Forms is affected by a Deserialization of Untrusted Data vulnerability that allows low-privileged attackers to execute arbitrary code.
-
-**Do:** Apply the latest security updates from Adobe.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-119016)
-
-### 🟠 Linksys Velop LN1100 container.cgi Path Traversal Flaw
-`CVE-2026-156255 · CVSS 9.9 · EPSS 0.01`
-
-Linksys Velop LN1100 1.0.9.216616 contains a path traversal vulnerability in /cgi-bin/container.cgi via the c_name argument, with public exploits available.
-
-**Do:** Apply firmware updates or restrict access to the web interface.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156255)
-
-### 🟠 Four-Faith F-NR100 Hard-Coded Credentials Flaw
-`CVE-2026-157089 · CVSS 10.0`
-
-Four-Faith F-NR100 2.0 contains hard-coded credentials that can be exploited remotely, with public exploits available.
-
-**Do:** Change default credentials and restrict management interface access.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-157089)
-
-### 🟠 AbstractIntegratedModule P2P Layer Pickle Deserialization
-`CVE-2026-97386 · CVSS 9.2 · EPSS 0.01`
-
-AbstractIntegratedModule has a pre-auth deserialization vulnerability in its P2P layer where pickle.loads() is called before signature verification.
-
-**Do:** Upgrade AbstractIntegratedModule to a patched version.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-cj6c-8r52-wgg4)
-
-### 🟠 OpenAM XACML Policy Import Remote Code Execution
-`CVE-2026-63468 · CVSS 9.1`
-
-OpenAM's XACML policy import endpoint instantiates arbitrary classes from attacker-controlled XML without an allowlist, leading to RCE.
-
-**Do:** Upgrade OpenAM entitlements component to a patched version.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-f4gj-9m66-8rcx)
-
-### 🟠 pnpm v12 Global Virtual Store Path Traversal Flaw
-`CVE-2026-145650 · CVSS 10.0 · EPSS 0.01`
-
-On the Rust pnpm v12 install path, a dependency's version string is copied verbatim into the store path without traversal checks, allowing files to be written outside the store.
-
-**Do:** Upgrade pnpm to a patched version.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-jg5c-8mvg-5wph)
-
-### 🟠 Dicker Data Confirms Microsoft Cloud CSP Breach
-
-Dicker Data confirmed that hackers breached its Microsoft Cloud Solution Provider management environments and accessed several tenancies.
-
-**Do:** Audit Microsoft CSP tenancies and review access logs for unauthorized activity.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/)
-
-### 🟠 Guitar Center Discloses Black Friday Payment Card Breach
-`exploited`
-
-Guitar Center disclosed a cyberattack on its e-commerce system on November 27 that compromised payment card info for 4.3 million individuals.
-
-**Do:** Monitor payment cards for fraudulent activity and review e-commerce security controls.
-
-[The Record](https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach)
-
-### 🟠 W3C Resets Passwords After HTML Validator Breach
-`exploited`
-
-The World Wide Web Consortium reset all account passwords after an attacker broke into its network via a public HTML validator and copied hashed passwords.
-
-**Do:** Reset passwords if you maintain an account on W3C systems.
-
-[The Hacker News](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/)
-
-### 🟠 OpenStack meta-operator Privilege Escalation Flaw
-`CVE-2026-156546 · CVSS 9.9`
-
-An authenticated user with standard edit or admin rights in one project can create a matching resource that causes the meta-operator to rewrite cluster-wide role bindings and admission webhook configurations.
-
-**Do:** Upgrade OpenStack meta-operator to the latest patched version.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156546)
-
-### 🟠 Hanko LinkAccount Improper Authentication Flaw
-`CVE-2026-157933 · CVSS 9.3`
-
-Hanko before 3.1.0 contains an improper authentication vulnerability in LinkAccount() that skips email verification for OAuth/OIDC logins, allowing account takeover.
-
-**Do:** Upgrade Hanko to version 3.1.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-157933)
-
-### 🟠 Multicluster Global Hub Initialization Privilege Escalation
-`CVE-2026-158189 · CVSS 9.9`
-
-A tenant-created MulticlusterGlobalHub or MulticlusterGlobalHubAgent can cause ServiceAccounts in the tenant's namespace to receive broad cluster permissions.
-
-**Do:** Upgrade Multicluster Global Hub to a patched version.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158189)
-
-### 🟠 Agent Sandbox Router Unauthenticated Cross-Namespace Access
-`CVE-2026-158192 · CVSS 9.9`
-
-In allow-all configurations, a caller reaching the Agent Sandbox router can name another tenant's sandbox and proxy requests into it, bypassing network isolation.
-
-**Do:** Review and update Agent Sandbox router configurations.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158192)
-
-### 🟠 OpenAM Groovy Script Sandbox Escape RCE Flaw
-`CVE-2026-62261 · CVSS 9.9 · EPSS 0.01`
-
-OpenAM sandboxes Groovy scripts using a runtime-only interceptor, allowing compile-time AST annotations to execute arbitrary code during script validation.
-
-**Do:** Restrict script validation/creation rights and apply patches.
-
-[GitHub Advisory](https://github.com/advisories/GHSA-5hgj-6j53-p729)
-
-### 🟠 UK Labour Party Confirms Member Data Accessed
-`exploited`
-
-The UK Labour Party confirmed in an email to members that personal data belonging to members and supporters was compromised in a cyber incident.
-
-**Do:** Notify affected members and review internal access controls.
-
-[The Record](https://therecord.media/uk-labor-party-data-breach)
 
