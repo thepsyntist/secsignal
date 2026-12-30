@@ -1,5 +1,533 @@
 [
  {
+  "key": "rss:https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+  "tier": "act",
+  "score": 97,
+  "headline": "Citrix NetScaler Authentication Bypass Flaw Exploited",
+  "tldr": "A mass exploitation campaign targeted thousands of Citrix NetScaler endpoints using authentication bypass vulnerability CVE-2026-19490.",
+  "action": "Apply available patches and audit NetScaler endpoints for unauthorized sessions.",
+  "category": "exploitation",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-19490"
+  ],
+  "cvss": null,
+  "epss": 0.74238,
+  "watch": "citrix",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+   }
+  ],
+  "first_seen": "2026-12-30T19:41:50+00:00",
+  "updated": "2026-12-30T19:41:50+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-149566",
+  "tier": "act",
+  "score": 84,
+  "headline": "Broadcom VMware vCenter OS Command Injection Flaw",
+  "tldr": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow allowing authenticated administrators to execute arbitrary commands.",
+  "action": "Apply mitigations or updates per vendor instructions.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-149566"
+  ],
+  "cvss": null,
+  "epss": 0.01263,
+  "watch": "vmware",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566"
+   }
+  ],
+  "first_seen": "2026-12-30T19:41:50+00:00",
+  "updated": "2026-12-30T19:41:50+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-160619",
+  "tier": "act",
+  "score": 82,
+  "headline": "PaperCut MF Deserialization Vulnerability",
+  "tldr": "PaperCut MF contains a deserialization vulnerability allowing unauthenticated attackers with file-write access to execute arbitrary code with application server privileges.",
+  "action": "Apply mitigations or updates per vendor instructions.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-160619"
+  ],
+  "cvss": 9.8,
+  "epss": 0.01479,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619"
+   }
+  ],
+  "first_seen": "2026-12-30T19:41:50+00:00",
+  "updated": "2026-12-30T19:41:50+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-107105",
+  "tier": "act",
+  "score": 79,
+  "headline": "Trellix HX Console Authentication Bypass Flaw",
+  "tldr": "Trellix HX Console contains an authentication bypass vulnerability that allows unauthenticated remote attackers to upload arbitrary files.",
+  "action": "Apply vendor updates.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-107105"
+  ],
+  "cvss": null,
+  "epss": 0.00798,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105"
+   }
+  ],
+  "first_seen": "2026-12-30T19:41:50+00:00",
+  "updated": "2026-12-30T19:41:50+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-13403",
+  "tier": "act",
+  "score": 79,
+  "headline": "Trellix HX Console SSRF Vulnerability",
+  "tldr": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint leading to command execution.",
+  "action": "Apply vendor updates.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-13403"
+  ],
+  "cvss": null,
+  "epss": 0.00679,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403"
+   }
+  ],
+  "first_seen": "2026-12-30T19:41:50+00:00",
+  "updated": "2026-12-30T19:41:50+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-107101",
+  "tier": "act",
+  "score": 79,
+  "headline": "Trellix HX Console Authentication Bypass by Spoofing",
+  "tldr": "Trellix HX Console contains an authentication bypass vulnerability caused by improper Host header validation.",
+  "action": "Apply vendor updates.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-107101"
+  ],
+  "cvss": null,
+  "epss": 0.00808,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101"
+   }
+  ],
+  "first_seen": "2026-12-30T19:41:50+00:00",
+  "updated": "2026-12-30T19:41:50+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-94182",
+  "tier": "act",
+  "score": 79,
+  "headline": "PaperCut NG/MF Weak Authentication Vulnerability",
+  "tldr": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality allowing token theft.",
+  "action": "Apply vendor updates.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-94182"
+  ],
+  "cvss": null,
+  "epss": 0.0076,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182"
+   }
+  ],
+  "first_seen": "2026-12-30T19:41:50+00:00",
+  "updated": "2026-12-30T19:41:50+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-160616",
+  "tier": "act",
+  "score": 79,
+  "headline": "PaperCut NG/MF Access Control Flaw",
+  "tldr": "PaperCut NG/MF contains an access control vulnerability in an external API allowing nonprivileged users to modify restricted settings.",
+  "action": "Apply vendor updates.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-160616"
+  ],
+  "cvss": null,
+  "epss": 0.0054,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616"
+   }
+  ],
+  "first_seen": "2026-12-30T19:41:50+00:00",
+  "updated": "2026-12-30T19:41:50+00:00"
+ },
+ {
+  "key": "kev:CVE-2026-160618",
+  "tier": "act",
+  "score": 79,
+  "headline": "PaperCut MF Path Vulnerability",
+  "tldr": "PaperCut MF contains an external control of file name or path vulnerability allowing privileged attackers to write files.",
+  "action": "Apply vendor updates.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-160618"
+  ],
+  "cvss": null,
+  "epss": 0.00613,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618"
+   }
+  ],
+  "first_seen": "2026-12-30T19:41:50+00:00",
+  "updated": "2026-12-30T19:41:50+00:00"
+ },
+ {
+  "key": "rss:https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+  "tier": "act",
+  "score": 79,
+  "headline": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+  "tldr": "CISA added eight actively exploited vulnerabilities, including issues in Trellix HX Console, PaperCut NG/MF, and VMware vCenter, to its KEV catalog.",
+  "action": "Review CISA KEV catalog and apply necessary patches.",
+  "category": "advisory",
+  "exploited": true,
+  "kev": true,
+  "cves": [
+   "CVE-2026-107101",
+   "CVE-2026-107105",
+   "CVE-2026-13403",
+   "CVE-2026-149566",
+   "CVE-2026-160616",
+   "CVE-2026-160618",
+   "CVE-2026-160619",
+   "CVE-2026-94182"
+  ],
+  "cvss": null,
+  "epss": 0.01479,
+  "watch": "",
+  "links": [
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+   }
+  ],
+  "first_seen": "2026-12-30T19:41:50+00:00",
+  "updated": "2026-12-30T19:41:50+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Linux glibc Local Privilege Escalation Flaw",
+  "tldr": "A local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged attackers to gain root on major Linux distributions.",
+  "action": "Update glibc packages across affected Linux distributions.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "glibc",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+   }
+  ],
+  "first_seen": "2026-12-30T19:41:50+00:00",
+  "updated": "2026-12-30T19:41:50+00:00"
+ },
+ {
+  "key": "rss:https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities",
+  "tier": "watch",
+  "score": 69,
+  "headline": "CISA Adds Seven Vulnerabilities to Known Exploited List",
+  "tldr": "CISA added seven actively exploited vulnerabilities affecting GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket products to its KEV catalog.",
+  "action": "Review CISA KEV catalog and apply patches for listed products immediately.",
+  "category": "advisory",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+   }
+  ],
+  "first_seen": "2026-12-30T19:41:50+00:00",
+  "updated": "2026-12-30T19:41:50+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-71999",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Robustel M1200 OS Command Injection Flaw",
+  "tldr": "Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the weblogin endpoint allowing root command execution.",
+  "action": "Upgrade Robustel M1200 firmware to 5.3.7 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-71999"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71999"
+   }
+  ],
+  "first_seen": "2026-12-30T19:41:50+00:00",
+  "updated": "2026-12-30T19:41:50+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Ubiquiti UniFi OS Critical Authentication Bypass Flaw",
+  "tldr": "Ubiquiti patched multiple security flaws in UniFi OS, including a critical authentication bypass and file path vulnerability rated CVSS 9.6.",
+  "action": "Update UniFi OS on all routers, gateways, and firewalls to the latest patched version.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-162355"
+  ],
+  "cvss": null,
+  "epss": 0.00524,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+   }
+  ],
+  "first_seen": "2026-12-30T19:41:50+00:00",
+  "updated": "2026-12-30T19:41:50+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-162566",
+  "tier": "watch",
+  "score": 59,
+  "headline": "openDCIM Authentication Bypass Flaw",
+  "tldr": "openDCIM 20.01 before 26.02 contains an authentication bypass vulnerability accepting default emergency LDAP debug credentials.",
+  "action": "Upgrade openDCIM to 26.02 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-162566"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162566"
+   }
+  ],
+  "first_seen": "2026-12-30T19:41:50+00:00",
+  "updated": "2026-12-30T19:41:50+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-162574",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Craftplan Incorrect Privilege Assignment Flaw",
+  "tldr": "Craftplan before 0.6.2 allows unauthenticated attackers to create administrator accounts during registration.",
+  "action": "Upgrade Craftplan to 0.6.2 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-162574"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162574"
+   }
+  ],
+  "first_seen": "2026-12-30T19:41:50+00:00",
+  "updated": "2026-12-30T19:41:50+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-162577",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Youtube-dl-REST OS Command Injection Flaw",
+  "tldr": "Youtube-dl-REST contains an OS command injection vulnerability in the subtitle handler due to unvalidated locale values.",
+  "action": "Apply updates or restrict access to the affected endpoint.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-162577"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162577"
+   }
+  ],
+  "first_seen": "2026-12-30T19:41:50+00:00",
+  "updated": "2026-12-30T19:41:50+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-162579",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Dograh Incorrect Permission Assignment Flaw",
+  "tldr": "Dograh before 1.56.0 grants anonymous users write, delete, and list access on voice audio buckets in MinIO.",
+  "action": "Upgrade Dograh to 1.56.0 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-162579"
+  ],
+  "cvss": 9.4,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162579"
+   }
+  ],
+  "first_seen": "2026-12-30T19:41:50+00:00",
+  "updated": "2026-12-30T19:41:50+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-162585",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Ycode Missing Authorization Flaw",
+  "tldr": "Ycode before 1.45.11 contains a missing authorization vulnerability allowing roleless Supabase accounts to gain designer access.",
+  "action": "Upgrade Ycode to 1.45.11 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-162585"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162585"
+   }
+  ],
+  "first_seen": "2026-12-30T19:41:50+00:00",
+  "updated": "2026-12-30T19:41:50+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-162663",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Aralez Incorrect Authorization Flaw",
+  "tldr": "Aralez before 0.96.2 contains an authorization vulnerability in ForwardAuth allowing unauthenticated path bypass.",
+  "action": "Upgrade Aralez to 0.96.2 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-162663"
+  ],
+  "cvss": 9.3,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162663"
+   }
+  ],
+  "first_seen": "2026-12-30T19:41:50+00:00",
+  "updated": "2026-12-30T19:41:50+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-rc5x-vh5v-473f",
+  "tier": "watch",
+  "score": 59,
+  "headline": "AVideo Incomplete Fix OS Command Injection Flaw",
+  "tldr": "AVideo contains an incomplete fix for CVE-2026-45578, re-enabling OS command injection via shell re-wrapping.",
+  "action": "Apply the updated vendor patch for AVideo.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-64625"
+  ],
+  "cvss": 9.3,
+  "epss": 0.00351,
+  "watch": "",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-rc5x-vh5v-473f"
+   }
+  ],
+  "first_seen": "2026-12-30T19:41:50+00:00",
+  "updated": "2026-12-30T19:41:50+00:00"
+ },
+ {
   "key": "rss:https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people",
   "tier": "watch",
   "score": 69,
@@ -111,10 +639,14 @@
    {
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
    }
   ],
   "first_seen": "2026-12-30T11:58:30+00:00",
-  "updated": "2026-12-30T11:58:30+00:00"
+  "updated": "2026-12-30T19:41:50+00:00"
  },
  {
   "key": "rss:https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",

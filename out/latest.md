@@ -4,6 +4,113 @@
 
 ## 2026-12-30
 
+### 🔴 Citrix NetScaler Authentication Bypass Flaw Exploited
+`CVE-2026-19490 · EPSS 0.74 · CISA KEV`
+
+A mass exploitation campaign targeted thousands of Citrix NetScaler endpoints using authentication bypass vulnerability CVE-2026-19490.
+
+**Do:** Apply available patches and audit NetScaler endpoints for unauthorized sessions.
+
+[The Hacker News](https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html)
+
+### 🔴 Broadcom VMware vCenter OS Command Injection Flaw
+`CVE-2026-149566 · EPSS 0.01 · CISA KEV`
+
+Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow allowing authenticated administrators to execute arbitrary commands.
+
+**Do:** Apply mitigations or updates per vendor instructions.
+
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-149566)
+
+### 🔴 PaperCut MF Deserialization Vulnerability
+`CVE-2026-160619 · CVSS 9.8 · EPSS 0.01 · CISA KEV`
+
+PaperCut MF contains a deserialization vulnerability allowing unauthenticated attackers with file-write access to execute arbitrary code with application server privileges.
+
+**Do:** Apply mitigations or updates per vendor instructions.
+
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-160619)
+
+### 🔴 Trellix HX Console Authentication Bypass Flaw
+`CVE-2026-107105 · EPSS 0.01 · CISA KEV`
+
+Trellix HX Console contains an authentication bypass vulnerability that allows unauthenticated remote attackers to upload arbitrary files.
+
+**Do:** Apply vendor updates.
+
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-107105)
+
+### 🔴 Trellix HX Console SSRF Vulnerability
+`CVE-2026-13403 · EPSS 0.01 · CISA KEV`
+
+Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint leading to command execution.
+
+**Do:** Apply vendor updates.
+
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-13403)
+
+### 🔴 Trellix HX Console Authentication Bypass by Spoofing
+`CVE-2026-107101 · EPSS 0.01 · CISA KEV`
+
+Trellix HX Console contains an authentication bypass vulnerability caused by improper Host header validation.
+
+**Do:** Apply vendor updates.
+
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-107101)
+
+### 🔴 PaperCut NG/MF Weak Authentication Vulnerability
+`CVE-2026-94182 · EPSS 0.01 · CISA KEV`
+
+PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality allowing token theft.
+
+**Do:** Apply vendor updates.
+
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-94182)
+
+### 🔴 PaperCut NG/MF Access Control Flaw
+`CVE-2026-160616 · EPSS 0.01 · CISA KEV`
+
+PaperCut NG/MF contains an access control vulnerability in an external API allowing nonprivileged users to modify restricted settings.
+
+**Do:** Apply vendor updates.
+
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-160616)
+
+### 🔴 PaperCut MF Path Vulnerability
+`CVE-2026-160618 · EPSS 0.01 · CISA KEV`
+
+PaperCut MF contains an external control of file name or path vulnerability allowing privileged attackers to write files.
+
+**Do:** Apply vendor updates.
+
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-160618)
+
+### 🔴 CISA Adds Eight Known Exploited Vulnerabilities to Catalog
+`CVE-2026-107101, CVE-2026-107105, CVE-2026-13403, CVE-2026-149566 … · EPSS 0.01 · CISA KEV`
+
+CISA added eight actively exploited vulnerabilities, including issues in Trellix HX Console, PaperCut NG/MF, and VMware vCenter, to its KEV catalog.
+
+**Do:** Review CISA KEV catalog and apply necessary patches.
+
+[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog)
+
+### 🟠 Linux glibc Local Privilege Escalation Flaw
+
+A local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged attackers to gain root on major Linux distributions.
+
+**Do:** Update glibc packages across affected Linux distributions.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/)
+
+### 🟠 CISA Adds Seven Vulnerabilities to Known Exploited List
+`exploited`
+
+CISA added seven actively exploited vulnerabilities affecting GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket products to its KEV catalog.
+
+**Do:** Review CISA KEV catalog and apply patches for listed products immediately.
+
+[SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/)
+
 ### 🟠 Oscar Health Data Breaches Impact 8.1 Million People
 `exploited`
 
@@ -12,6 +119,15 @@ Three separate incidents resulted in the theft of contact information, Social Se
 **Do:** Monitor affected accounts and notify impacted individuals according to regulatory requirements.
 
 [SecurityWeek](https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/)
+
+### 🟠 Robustel M1200 OS Command Injection Flaw
+`CVE-2026-71999 · CVSS 9.8`
+
+Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the weblogin endpoint allowing root command execution.
+
+**Do:** Upgrade Robustel M1200 firmware to 5.3.7 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-71999)
 
 ### 🟠 Pacemaker Redis Resource Agent Root Privilege Escalation Flaw
 `CVE-2026-162399 · CVSS 9.8`
@@ -40,6 +156,15 @@ Meteor before 3.3.4, 3.4 before 3.4.3, and 3.5 before 3.5.4 contains a prototype
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-162163)
 
+### 🟠 Ubiquiti UniFi OS Critical Authentication Bypass Flaw
+`CVE-2026-162355 · EPSS 0.01`
+
+Ubiquiti patched multiple security flaws in UniFi OS, including a critical authentication bypass and file path vulnerability rated CVSS 9.6.
+
+**Do:** Update UniFi OS on all routers, gateways, and firewalls to the latest patched version.
+
+[The Hacker News](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html)
+
 ### 🟠 ezTaxReturn Data Breach Impacts 2.6 Million People
 `exploited`
 
@@ -65,7 +190,70 @@ Intruders accessed Apache Software Foundation internal systems, backups, and sto
 
 **Do:** Audit public-facing demonstration environments and ensure proper separation from internal production networks.
 
-[The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)
+[The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/)
+
+### 🟠 openDCIM Authentication Bypass Flaw
+`CVE-2026-162566 · CVSS 9.8`
+
+openDCIM 20.01 before 26.02 contains an authentication bypass vulnerability accepting default emergency LDAP debug credentials.
+
+**Do:** Upgrade openDCIM to 26.02 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-162566)
+
+### 🟠 Craftplan Incorrect Privilege Assignment Flaw
+`CVE-2026-162574 · CVSS 9.8`
+
+Craftplan before 0.6.2 allows unauthenticated attackers to create administrator accounts during registration.
+
+**Do:** Upgrade Craftplan to 0.6.2 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-162574)
+
+### 🟠 Youtube-dl-REST OS Command Injection Flaw
+`CVE-2026-162577 · CVSS 9.8`
+
+Youtube-dl-REST contains an OS command injection vulnerability in the subtitle handler due to unvalidated locale values.
+
+**Do:** Apply updates or restrict access to the affected endpoint.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-162577)
+
+### 🟠 Dograh Incorrect Permission Assignment Flaw
+`CVE-2026-162579 · CVSS 9.4`
+
+Dograh before 1.56.0 grants anonymous users write, delete, and list access on voice audio buckets in MinIO.
+
+**Do:** Upgrade Dograh to 1.56.0 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-162579)
+
+### 🟠 Ycode Missing Authorization Flaw
+`CVE-2026-162585 · CVSS 9.8`
+
+Ycode before 1.45.11 contains a missing authorization vulnerability allowing roleless Supabase accounts to gain designer access.
+
+**Do:** Upgrade Ycode to 1.45.11 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-162585)
+
+### 🟠 Aralez Incorrect Authorization Flaw
+`CVE-2026-162663 · CVSS 9.3`
+
+Aralez before 0.96.2 contains an authorization vulnerability in ForwardAuth allowing unauthenticated path bypass.
+
+**Do:** Upgrade Aralez to 0.96.2 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-162663)
+
+### 🟠 AVideo Incomplete Fix OS Command Injection Flaw
+`CVE-2026-64625 · CVSS 9.3 · EPSS 0.00`
+
+AVideo contains an incomplete fix for CVE-2026-45578, re-enabling OS command injection via shell re-wrapping.
+
+**Do:** Apply the updated vendor patch for AVideo.
+
+[GitHub Advisory](https://github.com/advisories/GHSA-rc5x-vh5v-473f)
 
 ### 🟠 Cohere Terrarium Sandbox Escape Vulnerability
 `CVE-2026-61522 · CVSS 9.8`
@@ -876,229 +1064,4 @@ Node-git-lib through 1.6.0 contains an OS command injection vulnerability in the
 **Do:** Upgrade node-git-lib beyond version 1.6.0.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-37295)
-
-## 2026-12-23
-
-### 🔴 Quantum CatDV Server SQL Injection Flaw
-`CVE-2026-156442 · EPSS 0.00 · CISA KEV`
-
-Quantum CatDV Server contains an SQL injection vulnerability allowing authenticated privileged users to impact confidentiality and integrity, now confirmed exploited in the wild.
-
-**Do:** Apply vendor mitigations for CVE-2026-156442 immediately.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-156442) · [SecurityWeek](https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/)
-
-### 🔴 Quantum CatDV Server Authentication Bypass
-`CVE-2026-156441 · EPSS 0.01 · CISA KEV`
-
-Quantum CatDV Server contains a missing authentication vulnerability allowing remote unauthenticated attackers to create administrator accounts, now confirmed exploited in the wild.
-
-**Do:** Apply vendor mitigations for CVE-2026-156441 immediately.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-156441) · [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
-
-### 🔴 Six Apart Movable Type OS Command Injection Flaw
-`CVE-2026-125615 · EPSS 0.26 · CISA KEV`
-
-Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi, allowing remote unauthenticated attackers to execute arbitrary system commands, confirmed exploited in the wild.
-
-**Do:** Apply vendor mitigations for CVE-2026-125615 immediately.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-125615) · [SecurityWeek](https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/)
-
-### 🔴 Six Apart Movable Type Information Disclosure Flaw
-`CVE-2026-144980 · EPSS 0.01 · CISA KEV`
-
-Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API, allowing remote unauthenticated attackers to obtain sensitive information, confirmed exploited in the wild.
-
-**Do:** Apply vendor mitigations for CVE-2026-144980 immediately.
-
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-144980)
-
-### 🔴 CISA Adds Four Exploited Vulnerabilities to KEV Catalog
-`CVE-2026-125615, CVE-2026-144980, CVE-2026-156441, CVE-2026-156442 · EPSS 0.26 · CISA KEV`
-
-CISA added four actively exploited vulnerabilities affecting Six Apart Movable Type and Quantum CatDV Server to its KEV catalog.
-
-**Do:** Review CISA KEV catalog additions and apply required mitigations.
-
-[CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog)
-
-### 🔴 InsForge OAuth Authentication Bypass Flaw
-`CVE-2026-158879 · CVSS 9.3`
-
-InsForge through 2.3.5 contains an authentication bypass in findOrCreateThirdPartyUser() linking OAuth identities by unverified email, allowing persistent session hijacking.
-
-**Do:** Upgrade InsForge beyond version 2.3.5.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158879)
-
-### 🟠 DigiCert and Barnes & Noble Compromised via Third-Party Scripts
-`exploited`
-
-Third-party scripts used by DigiCert and Barnes & Noble were compromised to plant malicious code stealing payment card data.
-
-**Do:** Audit third-party script integrations and check for unauthorized external script execution.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/)
-
-### 🟠 Compromised News Sites Deploy DarkSword and Coruna Exploit Chains
-`exploited`
-
-A cluster of news sites, including Khaleej Times, was observed serving Coruna and DarkSword exploit chains to steal iPhone credentials and data.
-
-**Do:** Avoid visiting compromised news sites from vulnerable mobile devices and ensure iOS is fully updated.
-
-[The Hacker News](https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html)
-
-### 🟠 Smart Gateways Smart Meter Gateway Default Credentials
-`CVE-2026-158779 · CVSS 9.8`
-
-Smart Gateways Smart Meter Gateway firmware through 2026120201 contains default administrative credentials (admin:smartgateways) that remain active after commissioning.
-
-**Do:** Change default credentials on Smart Gateways Smart Meter Gateway devices.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158779)
-
-### 🟠 Milvus Missing Authentication Configuration Flaw
-`CVE-2026-158813 · CVSS 9.8`
-
-Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleAlterConfig() allowing unauthenticated attackers to write arbitrary etcd configuration keys.
-
-**Do:** Upgrade Milvus to versions 2.6.25, 3.0.3, or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158813)
-
-### 🟠 tick-stock-panel Code Injection Flaw
-`CVE-2026-158897 · CVSS 9.8`
-
-tick-stock-panel before 0.1.86 contains a code injection vulnerability allowing unauthenticated attackers to bypass strategy code safety checks and execute arbitrary Python code.
-
-**Do:** Upgrade tick-stock-panel to version 0.1.86 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158897)
-
-### 🟠 IBM Verify and Security Verify Access Command Injection
-`CVE-2026-125351 · CVSS 9.8`
-
-IBM Verify Identity Access 11.0-11.0.3.2 Interim Fix 001 and Security Verify Access 10.0-10.0.9.4 Interim Fix 001 contain a template engine command injection vulnerability.
-
-**Do:** Apply IBM interim fixes and patches.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125351)
-
-### 🟠 IBM Verify and Security Verify Access Deserialization Flaw
-`CVE-2026-16995 · CVSS 9.0`
-
-IBM Security Verify Access and Verify Identity Access Appliance versions contain an unsafe Java object deserialization vulnerability allowing remote code execution.
-
-**Do:** Apply IBM patches for CVE-2026-16995.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-16995)
-
-### 🟠 IBM Verify and Security Verify Access Auth Bypass Flaw
-`CVE-2026-17205 · CVSS 9.8`
-
-IBM Security Verify Access and Verify Identity Access Appliance versions contain an authentication bypass vulnerability due to improper authentication and certificate validation.
-
-**Do:** Apply IBM patches for CVE-2026-17205.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-17205)
-
-### 🟠 goshs Missing Authentication Command Execution Flaw
-`CVE-2026-158987 · CVSS 9.8`
-
-goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard allowing unauthenticated command execution when basic auth credentials are empty.
-
-**Do:** Upgrade goshs to version 2.1.9 or later and ensure credentials are set.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158987)
-
-### 🟠 MongoDB Ops Manager Admin Password Reset Vulnerability
-`CVE-2026-155101 · EPSS 0.00`
-
-A critical flaw (CVE-2026-155101) in MongoDB Ops Manager allows unauthenticated attackers to reset admin passwords on installations with self-registration enabled.
-
-**Do:** Disable self-registration in MongoDB Ops Manager and apply vendor patches immediately.
-
-[The Hacker News](https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/)
-
-### 🟠 Grafana SQL Expressions Critical Arbitrary Code Execution Flaw
-
-A critical vulnerability in Grafana allows users with the Viewer role or unauthenticated visitors to execute arbitrary code as the Grafana process.
-
-**Do:** Upgrade Grafana to patched versions immediately.
-
-[The Hacker News](https://thehackernews.com/2026/12/grafana-patches-critical-sql.html)
-
-### 🟠 itch.io Discloses Data Breach Affecting Early Accounts
-`exploited`
-
-Indie game marketplace itch.io disclosed a data breach involving account information registered before April 2015 and older server source code.
-
-**Do:** Review accounts for potential credential reuse if registered prior to April 2015.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/)
-
-### 🟠 Fidelity International UK Reports Data Breach
-`exploited`
-
-The British arm of Fidelity International reported a data breach amid a wave of cyber incidents targeting UK investment platforms.
-
-**Do:** Monitor UK investment account security.
-
-[The Record](https://therecord.media/fidelity-uk-investment-platform-data-breach)
-
-### 🟠 Cegid Investigates Security Incident Affecting Services
-`exploited`
-
-Accounting and payroll software provider Cegid is investigating a security incident affecting two of its services.
-
-**Do:** Monitor Cegid software deployments for security advisories.
-
-[The Record](https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm)
-
-### 🟠 Gaming and Software Download Sites Compromised to Deliver Malware
-`exploited`
-
-An operator used an AI-powered pentesting tool to compromise five gaming and software download sites, replacing legitimate downloads with remote access malware.
-
-**Do:** Audit software and game downloads from affected sites for malware.
-
-[The Hacker News](https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html)
-
-### 🟠 Redis Confirms Unauthorized Access Using Stolen Credentials
-`exploited`
-
-Redis confirmed that credentials exposed in a recent breach of its development systems were used to gain unauthorized access.
-
-**Do:** Rotate all internal development credentials and audit access logs.
-
-[The Hacker News](https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html)
-
-### 🟠 IBM Verify and Security Verify Access Crypto Flaw
-`CVE-2026-13261 · CVSS 9.1`
-
-IBM Security Verify Access and Verify Identity Access in certain configurations provide weaker than expected cryptographic validation.
-
-**Do:** Apply official IBM updates and review cryptographic configurations.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-13261)
-
-### 🟠 Sandboxed Containers Operator PeerPod API Authorization Flaw
-`CVE-2026-158191 · CVSS 9.9`
-
-Sandboxed Containers Operator PeerPod API contains a potential authorization concern where tenant-controlled references may be processed by a reconciler beyond the tenant namespace.
-
-**Do:** Review Sandboxed Containers Operator configuration and updates.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158191)
-
-### 🟠 DNSSEC Validation Flaw Affects BIND, Knot Resolver, and PowerDNS
-
-A DNSSEC validation flaw in BIND, Knot Resolver, and PowerDNS Recursor allows resolvers to authenticate forged answers for nonexistent names.
-
-**Do:** Apply patches for BIND, Knot Resolver, and PowerDNS Recursor.
-
-[The Hacker News](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)
 
