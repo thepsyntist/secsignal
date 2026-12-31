@@ -4,6 +4,78 @@
 
 ## 2026-12-31
 
+### 🟠 Virto Commerce Platform Authentication Bypass Flaw
+`CVE-2022-51038 · CVSS 9.8`
+
+Virto Commerce Platform 3.0.0 before 3.216.0 contains an authentication bypass vulnerability allowing attackers to forge JWT access tokens using a hard-coded signing key.
+
+**Do:** Upgrade Virto Commerce Platform to version 3.216.0 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2022-51038)
+
+### 🟠 Magic Path Traversal and RCE Vulnerability
+`CVE-2026-162879 · CVSS 9.8`
+
+Magic before 23.5.19 contains a path traversal vulnerability in unauthenticated download endpoints, enabling attackers to read configuration files, forge JWTs, and execute code.
+
+**Do:** Upgrade Magic to version 23.5.19 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-162879)
+
+### 🟠 LibreChat Authentication Bypass Vulnerability
+`CVE-2026-162891 · CVSS 9.3`
+
+LibreChat before 0.9.0 contains an authentication bypass vulnerability allowing unverified provider emails during Discord or OpenID login to hijack existing accounts.
+
+**Do:** Upgrade LibreChat to version 0.9.0 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-162891)
+
+### 🟠 OAuth2 Proxy Authentication Bypass Vulnerability
+`CVE-2026-162896 · CVSS 9.3`
+
+OAuth2 Proxy 7.5.1 before 7.15.5 contains an authentication bypass vulnerability caused by inconsistent skip-auth path interpretation.
+
+**Do:** Upgrade OAuth2 Proxy to version 7.15.5 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-162896)
+
+### 🟠 MikoPBX Stored XSS and Root RCE Vulnerability
+`CVE-2026-162910 · CVSS 9.4`
+
+MikoPBX 2026.1.223 before 2026.12.32 contains a stored XSS vulnerability via SIP User-Agent headers that allows executing commands as root when viewed by administrators.
+
+**Do:** Upgrade MikoPBX to version 2026.12.32 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-162910)
+
+### 🟠 MikoPBX Dialplan Injection Vulnerability
+`CVE-2026-162911 · CVSS 9.8`
+
+MikoPBX 2021.1.54 before 2026.12.32 contains a dialplan injection vulnerability allowing unauthenticated attackers to execute OS commands as root via crafted caller numbers.
+
+**Do:** Upgrade MikoPBX to version 2026.12.32 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-162911)
+
+### 🟠 ICP DAS UA-2200 OS Command Injection Flaw
+`CVE-2026-162739 · CVSS 10.0`
+
+ICP DAS UA-2200 1.5.6.5 and 1.5.9.2 contain an OS command injection vulnerability in LAN static IP configuration functions with a public exploit.
+
+**Do:** Restrict network access to vulnerable ICP DAS devices.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-162739)
+
+### 🟠 ICP DAS UA-5200 OS Command Injection Flaw
+`CVE-2026-162740 · CVSS 10.0`
+
+ICP DAS UA-5200 1.5.6.5 and 1.5.8.7 contain an OS command injection vulnerability in the Web Server CGI interface with a public exploit.
+
+**Do:** Restrict network access to vulnerable ICP DAS devices.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-162740)
+
 ### 🟠 SGLang Unauthenticated Weight Exfiltration and Tampering Flaw
 `CVE-2026-15978 · CVSS 9.1 · EPSS 0.01`
 
@@ -19,6 +91,24 @@ SGLang before 1.0.0 features unauthenticated weight-transfer endpoints allowing 
 A cyberattack impacting the Rhode Island Judiciary forced the suspension of court dates from December 27 through January 6.
 
 [The Record](https://therecord.media/rhode-island-cancels-court-dates-after-incident)
+
+### 🟠 BaaRai ARTEX Sandbox Escape Vulnerability
+`CVE-2026-162819 · CVSS 9.3`
+
+BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability allowing remote attackers to execute server-side JavaScript in the panel process via unfiltered Playwright MCP tools.
+
+**Do:** Upgrade BaaRai ARTEX to a patched version once available.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-162819)
+
+### 🟠 BaaRai ARTEX Remote Code Execution Vulnerability
+`CVE-2026-162826 · CVSS 9.3`
+
+BaaRai ARTEX 0.7.2 contains a remote code execution vulnerability due to incomplete browser input checks, allowing attackers to write files and load malicious PKCS#11 modules.
+
+**Do:** Upgrade BaaRai ARTEX to a patched version once available.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-162826)
 
 ### 🟠 Ruby debug Gem Remote Cookie Bypass RCE Flaw
 `CVE-2026-162279 · CVSS 9.2 · EPSS 0.01`
@@ -92,7 +182,7 @@ Trellix HX Console contains an authentication bypass vulnerability caused by imp
 
 **Do:** Apply vendor updates.
 
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-107101)
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-107101) · [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html)
 
 ### 🔴 PaperCut NG/MF Weak Authentication Vulnerability
 `CVE-2026-94182 · EPSS 0.01 · CISA KEV`
@@ -1004,14 +1094,6 @@ Convex Auth before 0.0.99 contains an improper authentication flaw allowing unau
 **Do:** Upgrade Convex Auth to 0.0.99 or later.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-159417)
-
-### 🟠 Microsoft Windows SMB Signing Unpatched Flaw
-
-An unpatched flaw in SMB signing affecting Windows 11 and Windows Server allows attackers to intercept and forge AES-GMAC signed session traffic to read, change, or delete files.
-
-**Do:** Monitor Microsoft security advisories and apply patches when available.
-
-[The Hacker News](https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/)
 
 ### 🟠 node-git-lib OS Command Injection Vulnerability
 `CVE-2020-37295 · CVSS 9.8`
