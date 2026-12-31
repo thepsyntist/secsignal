@@ -1,5 +1,55 @@
 [
  {
+  "key": "nvd:CVE-2026-162960",
+  "tier": "act",
+  "score": 72,
+  "headline": "Linksys RE6700 OS Command Injection Vulnerability",
+  "tldr": "Linksys RE6700 1.2.07.001 contains an OS command injection vulnerability in the systemCommand/pingstart function via mod_form.so, with public exploits available.",
+  "action": "Apply available vendor patches or restrict access to the device.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": false,
+  "cves": [
+   "CVE-2026-162960"
+  ],
+  "cvss": 10.0,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162960"
+   }
+  ],
+  "first_seen": "2026-12-31T23:42:36+00:00",
+  "updated": "2026-12-31T23:42:36+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-163630",
+  "tier": "watch",
+  "score": 59,
+  "headline": "imagemagick-webui Authentication Bypass Vulnerability",
+  "tldr": "imagemagick-webui before 1.1.10 contains an authentication bypass vulnerability allowing unauthenticated attackers to forge login tokens using a default jwt_secret.",
+  "action": "Upgrade imagemagick-webui to version 1.1.10 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-163630"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163630"
+   }
+  ],
+  "first_seen": "2026-12-31T23:42:36+00:00",
+  "updated": "2026-12-31T23:42:36+00:00"
+ },
+ {
   "key": "nvd:CVE-2026-162750",
   "tier": "act",
   "score": 72,
@@ -2299,10 +2349,14 @@
    {
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
+   },
+   {
+    "source": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
    }
   ],
   "first_seen": "2026-12-29T03:02:50+00:00",
-  "updated": "2026-12-31T17:57:17+00:00"
+  "updated": "2026-12-31T23:42:36+00:00"
  },
  {
   "key": "rss:https://therecord.media/arizona-cyberattack-university-ai",
@@ -17090,41 +17144,6 @@
   "updated": "2026-12-02T21:41:51+00:00"
  },
  {
-  "key": "rss:https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-  "tier": "act",
-  "score": 71,
-  "headline": "Canada NEXCOL Export Permit System Breached",
-  "tldr": "Global Affairs Canada took its New Export Controls Online (NEXCOL) system offline following a cyberattack suspected of using AI tools.",
-  "action": "",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"
-   }
-  ],
-  "first_seen": "2026-12-01T22:48:07+00:00",
-  "updated": "2026-12-01T22:48:07+00:00"
- },
- {
   "key": "rss:https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
   "tier": "watch",
   "score": 69,
@@ -17154,461 +17173,5 @@
   ],
   "first_seen": "2026-12-01T22:48:07+00:00",
   "updated": "2026-12-02T21:41:51+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-  "tier": "watch",
-  "score": 66,
-  "headline": "Linux Kernel USB2Shell Local Root Vulnerability",
-  "tldr": "A flaw dubbed USB2Shell in the Linux kernel allows crafted USB devices to run commands as root without authentication or user interaction upon connection.",
-  "action": "Update Linux kernel to patched versions.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "docker",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
-   }
-  ],
-  "first_seen": "2026-12-01T22:48:07+00:00",
-  "updated": "2026-12-01T22:48:07+00:00"
- },
- {
-  "key": "rss:https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-  "tier": "watch",
-  "score": 64,
-  "headline": "Nextgen Healthcare Mirth Connect BridgeLink Flaws",
-  "tldr": "Nextgen Healthcare Mirth Connect BridgeLink versions prior to 26.3.1 contain default credentials and weak password vulnerabilities allowing RCE and MitM attacks.",
-  "action": "Upgrade Mirth Connect BridgeLink to version 26.3.1 or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-128050",
-   "CVE-2026-128061",
-   "CVE-2026-128062"
-  ],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "CISA Advisories",
-    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01"
-   }
-  ],
-  "first_seen": "2026-12-01T22:48:07+00:00",
-  "updated": "2026-12-01T22:48:07+00:00"
- },
- {
-  "key": "nvd:CVE-2026-140042",
-  "tier": "watch",
-  "score": 59,
-  "headline": "WAVLINK WL-WN530BE1-A Buffer Overflow CVE-2026-140042",
-  "tldr": "A stack-based buffer overflow exists in WAVLINK WL-WN530BE1-A M30BE1_V251117 via the protocol.csp endpoint device_name parameter.",
-  "action": "",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-140042"
-  ],
-  "cvss": 9.9,
-  "epss": 0.00783,
-  "watch": "",
-  "links": [
-   {
-    "source": "NVD",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140042"
-   }
-  ],
-  "first_seen": "2026-12-01T22:48:07+00:00",
-  "updated": "2026-12-01T22:48:07+00:00"
- },
- {
-  "key": "ghsa:GHSA-pf93-24xc-xgxc",
-  "tier": "watch",
-  "score": 59,
-  "headline": "Ruby websocket-driver Message Corruption CVE-2026-140016",
-  "tldr": "An unauthenticated remote client can trigger message corruption or denial of service in websocket-driver via crafted draft75/draft76 WebSocket connections.",
-  "action": "Update websocket-driver.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-140004",
-   "CVE-2026-140016"
-  ],
-  "cvss": 9.1,
-  "epss": 0.00806,
-  "watch": "",
-  "links": [
-   {
-    "source": "GitHub Advisory",
-    "url": "https://github.com/advisories/GHSA-v36f-rjg3-3v46"
-   },
-   {
-    "source": "GitHub Advisory",
-    "url": "https://github.com/advisories/GHSA-pf93-24xc-xgxc"
-   }
-  ],
-  "first_seen": "2026-12-01T22:48:07+00:00",
-  "updated": "2026-12-01T22:48:07+00:00"
- },
- {
-  "key": "ghsa:GHSA-ghv9-86vm-4v8m",
-  "tier": "watch",
-  "score": 59,
-  "headline": "npm cross-spawn Windows Command Injection CVE-2026-137199",
-  "tldr": "cross-spawn on Windows improperly escapes arguments when spawning batch files other than npm cmd-shims, allowing command injection.",
-  "action": "Update cross-spawn.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-137199"
-  ],
-  "cvss": 9.2,
-  "epss": 0.0101,
-  "watch": "",
-  "links": [
-   {
-    "source": "GitHub Advisory",
-    "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m"
-   }
-  ],
-  "first_seen": "2026-12-01T22:48:07+00:00",
-  "updated": "2026-12-01T22:48:07+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected",
-  "tier": "watch",
-  "score": 58,
-  "headline": "Japanese Power Company JERA Discloses Data Breach",
-  "tldr": "Japan's JERA suffered a data breach where hackers stole 400 records containing email addresses and business partner information.",
-  "action": "",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/"
-   }
-  ],
-  "first_seen": "2026-12-01T22:48:07+00:00",
-  "updated": "2026-12-01T22:48:07+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-  "tier": "watch",
-  "score": 58,
-  "headline": "Hugging Face and GitHub Flooded With Fake Game Cheat Lures",
-  "tldr": "Attackers flooded Hugging Face Spaces and GitHub with over 5,000 fake game-cheat pages distributing credential-stealing malware.",
-  "action": "",
-  "category": "malware",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "github",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"
-   }
-  ],
-  "first_seen": "2026-12-01T22:48:07+00:00",
-  "updated": "2026-12-01T22:48:07+00:00"
- },
- {
-  "key": "rss:https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-  "tier": "watch",
-  "score": 56,
-  "headline": "EDK II Network-Boot UEFI Secure Boot Bypass Flaw",
-  "tldr": "An 18-year-old vulnerability, CVE-2026-97631, in EDK II's network-boot code allows network-based pre-OS code execution and Secure Boot bypass.",
-  "action": "Apply firmware updates addressing EDK II network-boot vulnerabilities when available.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-97631"
-  ],
-  "cvss": null,
-  "epss": 0.01418,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
-   }
-  ],
-  "first_seen": "2026-12-01T22:48:07+00:00",
-  "updated": "2026-12-01T22:48:07+00:00"
- },
- {
-  "key": "rss:https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-  "tier": "watch",
-  "score": 56,
-  "headline": "OFFIS DCMTK DICOM Toolkit Authorization Flaws",
-  "tldr": "OFFIS DCMTK Toolkit versions 3.5.4 through 3.7.0 contain missing authorization and string comparison vulnerabilities impacting product integrity and availability.",
-  "action": "Update OFFIS DCMTK Toolkit beyond version 3.7.0.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-125130",
-   "CVE-2026-126500"
-  ],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "CISA Advisories",
-    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02"
-   }
-  ],
-  "first_seen": "2026-12-01T22:48:07+00:00",
-  "updated": "2026-12-01T22:48:07+00:00"
- },
- {
-  "key": "rss:https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
-  "tier": "watch",
-  "score": 56,
-  "headline": "WAGO OS Linux Shell Command Injection and PROFIBUS Flaws",
-  "tldr": "Custom WAGO OS Linux versions prior to 4.10.0 (70) on CC100, Edge Controller, and PFC100 G2 devices contain vulnerabilities allowing shell command injection and PROFIBUS parameter modification.",
-  "action": "Upgrade WAGO OS Linux to version 4.10.0 (70) or later.",
-  "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
-  "cves": [
-   "CVE-2026-80466",
-   "CVE-2026-88850"
-  ],
-  "cvss": null,
-  "epss": 0.00763,
-  "watch": "",
-  "links": [
-   {
-    "source": "CISA Advisories",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
-   }
-  ],
-  "first_seen": "2026-12-01T22:48:07+00:00",
-  "updated": "2026-12-01T22:48:07+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors",
-  "tier": "watch",
-  "score": 53,
-  "headline": "Microsoft Store Fake 2FA and AI Apps Contain Backdoors",
-  "tldr": "Fake applications disguised as 2FA tools and AI image upscalers on the Microsoft Store contained backdoors between September and November.",
-  "action": "",
-  "category": "malware",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/"
-   }
-  ],
-  "first_seen": "2026-12-01T22:48:07+00:00",
-  "updated": "2026-12-01T22:48:07+00:00"
- },
- {
-  "key": "rss:https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
-  "tier": "watch",
-  "score": 53,
-  "headline": "Illinois and Alabama Government Systems Disrupted",
-  "tldr": "Cook County Illinois Circuit Court and Alabama's state pension system experienced cybersecurity incidents and outages.",
-  "action": "",
-  "category": "outage",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site"
-   }
-  ],
-  "first_seen": "2026-12-01T22:48:07+00:00",
-  "updated": "2026-12-01T22:48:07+00:00"
- },
- {
-  "key": "kev:CVE-2026-125160",
-  "tier": "act",
-  "score": 87,
-  "headline": "CISA Adds TYPO3 CMS and Rejetto HFS Flaws to KEV",
-  "tldr": "CISA added TYPO3 CMS CVE-2026-125160 (info disclosure) and Rejetto HTTP File Server CVE-2026-61500 (PRNG weakness leading to RCE) to its KEV catalog based on active exploitation.",
-  "action": "Apply vendor mitigations for CVE-2026-125160 and CVE-2026-61500 per CISA BOD 26-04.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": true,
-  "cves": [
-   "CVE-2026-125160",
-   "CVE-2026-61500"
-  ],
-  "cvss": null,
-  "epss": 0.02274,
-  "watch": "",
-  "links": [
-   {
-    "source": "CISA Advisories",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-   },
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
-   },
-   {
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
-   },
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"
-   },
-   {
-    "source": "The Record",
-    "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/"
-   }
-  ],
-  "first_seen": "2026-12-01T02:31:13+00:00",
-  "updated": "2026-12-01T22:48:07+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites",
-  "tier": "watch",
-  "score": 69,
-  "headline": "Active Exploitation of WordPress WP Rocket RCE Flaw CVE-2026-125812",
-  "tldr": "Threat actors are actively exploiting a critical remote code execution vulnerability, CVE-2026-125812, in the WP Rocket caching plugin for WordPress.",
-  "action": "Update WP Rocket immediately to the latest patched version.",
-  "category": "vulnerability",
-  "exploited": true,
-  "kev": false,
-  "cves": [
-   "CVE-2026-125812"
-  ],
-  "cvss": null,
-  "epss": 0.01307,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/"
-   }
-  ],
-  "first_seen": "2026-12-01T02:31:13+00:00",
-  "updated": "2026-12-01T22:48:07+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations",
-  "tier": "watch",
-  "score": 61,
-  "headline": "React2Keys Campaign Steals Credentials Across 400 Organizations",
-  "tldr": "An automated AI-powered credential theft campaign dubbed React2Keys has stolen over 50,000 credentials from 19,000 hosts across 400 organizations.",
-  "action": "",
-  "category": "malware",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/"
-   }
-  ],
-  "first_seen": "2026-12-01T02:31:13+00:00",
-  "updated": "2026-12-01T22:48:07+00:00"
- },
- {
-  "key": "rss:https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys",
-  "tier": "watch",
-  "score": 61,
-  "headline": "easyDNS Data Breach Exposes Customer Info and AWS Keys",
-  "tldr": "Canadian domain name registrar easyDNS suffered a breach of its AWS account, resulting in the theft of customer personal information and AWS keys.",
-  "action": "Audit and rotate AWS keys exposed in the easyDNS breach.",
-  "category": "breach",
-  "exploited": true,
-  "kev": false,
-  "cves": [],
-  "cvss": null,
-  "epss": null,
-  "watch": "",
-  "links": [
-   {
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
-   },
-   {
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
-   },
-   {
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/"
-   }
-  ],
-  "first_seen": "2026-11-30T11:49:40+00:00",
-  "updated": "2026-12-01T22:48:07+00:00"
  }
 ]

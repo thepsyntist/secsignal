@@ -4,6 +4,15 @@
 
 ## 2026-12-31
 
+### 🔴 Linksys RE6700 OS Command Injection Vulnerability
+`CVE-2026-162960 · CVSS 10.0 · exploited`
+
+Linksys RE6700 1.2.07.001 contains an OS command injection vulnerability in the systemCommand/pingstart function via mod_form.so, with public exploits available.
+
+**Do:** Apply available vendor patches or restrict access to the device.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-162960)
+
 ### 🔴 InHand Networks IR302 OS Command Injection Vulnerability
 `CVE-2026-162750 · CVSS 9.9 · exploited`
 
@@ -148,6 +157,15 @@ At least 18 banks across six European countries restricted online services follo
 A cyberattack impacting the Rhode Island Judiciary forced the suspension of court dates from December 27 through January 6.
 
 [The Record](https://therecord.media/rhode-island-cancels-court-dates-after-incident)
+
+### 🟠 imagemagick-webui Authentication Bypass Vulnerability
+`CVE-2026-163630 · CVSS 9.8`
+
+imagemagick-webui before 1.1.10 contains an authentication bypass vulnerability allowing unauthenticated attackers to forge login tokens using a default jwt_secret.
+
+**Do:** Upgrade imagemagick-webui to version 1.1.10 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-163630)
 
 ### 🟠 Guaardvark Missing Authentication RCE Flaw
 `CVE-2026-163464 · CVSS 9.8`
@@ -611,7 +629,7 @@ HaloPSA prior to 2.250.115 contains an authentication bypass and SQL injection v
 
 **Do:** Upgrade HaloPSA to version 2.250.115 or later (or beta builds 2.264.9+).
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160777) · [The Hacker News](https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html) · [SecurityWeek](https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160777) · [The Hacker News](https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html) · [SecurityWeek](https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog)
 
 ### 🟠 Phoenix Contact hit by cyberattack, takes IT systems offline
 `exploited`
@@ -1140,31 +1158,4 @@ A certificate flaw in iOS tracked as CVE-2026-114015 allowed a nearby attacker t
 **Do:** Upgrade to iOS 27.3.1 or later.
 
 [The Hacker News](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
-
-## 2026-12-24
-
-### 🟠 Singapore NHG Health Data Breach Affects 1.1 Million
-`exploited`
-
-Singapore's NHG Health disclosed a data breach impacting approximately 1.1 million individuals, with indications that threat actors utilized AI tools during the attack.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/)
-
-### 🟠 Argo CD Arbitrary Command Execution via Symlink Flaw
-`CVE-2026-159562 · CVSS 9.9`
-
-Argo CD versions 1.8.0 through 3.6.6 contain a vulnerability allowing symlinks into the .git directory, enabling arbitrary command execution on the server. Fixed in versions 3.4.19, 3.5.13, and 3.6.7.
-
-**Do:** Upgrade Argo CD to versions 3.4.19, 3.5.13, 3.6.7 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-159562)
-
-### 🟠 Argo CD Argument Injection Vulnerability
-`CVE-2026-159564 · CVSS 9.9`
-
-Argo CD versions 2.1.0 through 3.6.6 contain an argument injection vulnerability allowing authenticated users to execute commands via Kustomize helmCharts releaseName. Fixed in versions 3.4.19, 3.5.13, and 3.6.7.
-
-**Do:** Upgrade Argo CD to versions 3.4.19, 3.5.13, 3.6.7 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-159564)
 
