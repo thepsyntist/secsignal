@@ -4,6 +4,38 @@
 
 ## 2026-12-31
 
+### 🔴 InHand Networks IR302 OS Command Injection Vulnerability
+`CVE-2026-162750 · CVSS 9.9 · exploited`
+
+InHand Networks IR302 up to 3.5.119 contains an OS command injection flaw in the tcpdump.cgi interface via the iface argument. Public exploits are available.
+
+**Do:** Upgrade InHand Networks IR302 to version 3.5.120 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-162750)
+
+### 🟠 Vail Resorts Data Breach Exposes Guest Information
+`exploited`
+
+Nearly 9 million guest email addresses from Vail Resorts were leaked after being published by the Inception extortion gang.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/)
+
+### 🟠 French Government Services Offline Following Cyberattacks
+`exploited`
+
+The French government took its tax website offline and suspended driver's license applications amid a wave of cyber intrusions disrupting public services.
+
+[The Record](https://therecord.media/france-cyberattacks-website-offline)
+
+### 🟠 ZeroTier Discloses Breach Linked to Suspected Zero-Day
+`exploited`
+
+ZeroTier suffered a breach of internal systems, databases, and billing data between December 18 and 22, 2026, leveraging a suspected zero-day vulnerability in its Legacy Central platform.
+
+**Do:** Recreate ZeroTier networks as advised by the vendor.
+
+[The Hacker News](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)
+
 ### 🟠 Virto Commerce Platform Authentication Bypass Flaw
 `CVE-2022-51038 · CVSS 9.8`
 
@@ -85,12 +117,82 @@ SGLang before 1.0.0 features unauthenticated weight-transfer endpoints allowing 
 
 [GitHub Advisory](https://github.com/advisories/GHSA-cpqq-22v3-2wfm)
 
+### 🟠 Zoho Confirms Data Breach via Employee Social Engineering
+`exploited`
+
+Zoho disclosed a data breach after hackers compromised two employee accounts via social engineering and exfiltrated customer information.
+
+**Do:** Review access controls and monitor employee accounts for social engineering indicators.
+
+[SecurityWeek](https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/)
+
+### 🟠 Stormkit Authentication Bypass and Account Takeover Flaw
+`CVE-2026-163473 · CVSS 9.8`
+
+Stormkit before 2026.09.29.1 contains a missing authentication vulnerability in the GitHub callback handler, allowing unauthenticated attackers to overwrite GitHub credentials and take over repository access.
+
+**Do:** Upgrade Stormkit to version 2026.09.29.1 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-163473)
+
+### 🟠 European Banks Restrict Online Services Amid Surge in Attacks
+`exploited`
+
+At least 18 banks across six European countries restricted online services following security breaches and precautions amid rising cyberattacks.
+
+[The Record](https://therecord.media/european-banks-shut-online-services-amid-ai-fears)
+
 ### 🟠 Rhode Island Judiciary Cancels Court Dates Following Cyberattack
 `exploited`
 
 A cyberattack impacting the Rhode Island Judiciary forced the suspension of court dates from December 27 through January 6.
 
 [The Record](https://therecord.media/rhode-island-cancels-court-dates-after-incident)
+
+### 🟠 Guaardvark Missing Authentication RCE Flaw
+`CVE-2026-163464 · CVSS 9.8`
+
+Guaardvark before 3.6.0 contains a missing authentication vulnerability in POST /api/swarm/launch, allowing unauthenticated remote attackers to achieve remote code execution.
+
+**Do:** Upgrade Guaardvark to version 3.6.0 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-163464)
+
+### 🟠 Guaardvark Plugin Control Authentication Bypass Flaw
+`CVE-2026-163465 · CVSS 9.8`
+
+Guaardvark before 3.7.0 contains a missing authentication vulnerability in plugin control routes, allowing unauthenticated attackers to install and reconfigure plugins.
+
+**Do:** Upgrade Guaardvark to version 3.7.0 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-163465)
+
+### 🟠 Stormkit Unsigned Webhook Deployment Trigger Flaw
+`CVE-2026-163474 · CVSS 9.8`
+
+Stormkit before 2026.09.28.1 contains a missing authentication vulnerability allowing unauthenticated attackers to trigger deployments using unsigned Git webhooks.
+
+**Do:** Upgrade Stormkit to version 2026.09.28.1 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-163474)
+
+### 🟠 ComfyUI-Login Authentication Bypass Flaw
+`CVE-2026-163495 · CVSS 9.4`
+
+ComfyUI-Login before 1.0.1 contains an authentication bypass vulnerability allowing unauthenticated attackers to read, write, and delete user data files via specific suffixed paths.
+
+**Do:** Upgrade ComfyUI-Login to version 1.0.1 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-163495)
+
+### 🟠 MONAI Label Insecure Default Initialization Flaw
+`CVE-2026-163527 · CVSS 9.8`
+
+MONAI Label 0.1.0 before 0.8.9 binds to all interfaces by default with authentication disabled, allowing unauthenticated remote access to studies and administrative APIs.
+
+**Do:** Upgrade MONAI Label to version 0.8.9 or later and ensure authentication is enabled.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-163527)
 
 ### 🟠 BaaRai ARTEX Sandbox Escape Vulnerability
 `CVE-2026-162819 · CVSS 9.3`
@@ -128,6 +230,20 @@ The rubygems debug package allows bypassing the remote debugger cookie by sendin
 
 [GitHub Advisory](https://github.com/advisories/GHSA-wg5r-4h8f-3w25)
 
+### 🟠 Brunello Cucinelli Confirms Data Theft and Ransom Demand
+`exploited`
+
+Italian luxury brand Brunello Cucinelli received a ransomware demand following a data theft incident.
+
+[The Record](https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom)
+
+### 🟠 Spanish Soccer Federation Hit by Cyberattack
+`exploited`
+
+Spain's national soccer federation suffered a cyberattack affecting the digital platform used for player registration and licenses.
+
+[The Record](https://therecord.media/spain-football-rfef-cyberattack)
+
 ## 2026-12-30
 
 ### 🔴 Citrix NetScaler Authentication Bypass Flaw Exploited
@@ -146,7 +262,7 @@ Broadcom VMware vCenter contains an OS command injection vulnerability in the se
 
 **Do:** Apply mitigations or updates per vendor instructions.
 
-[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-149566)
+[CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-149566) · [SecurityWeek](https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/)
 
 ### 🔴 PaperCut MF Deserialization Vulnerability
 `CVE-2026-160619 · CVSS 9.8 · EPSS 0.01 · CISA KEV`
@@ -488,6 +604,15 @@ Validator checker service in maven:nu.validator:validator and vnu-jar contains a
 
 [GitHub Advisory](https://github.com/advisories/GHSA-h42g-x9f9-rgvr) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-161211) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-52728) · [CISA KEV](https://nvd.nist.gov/vuln/detail/CVE-2026-149358)
 
+### 🔴 Now exploited: HaloPSA /api/Tickets Auth Bypass and SQLi Flaw
+`CVE-2026-160777 · CVSS 9.8 · CISA KEV`
+
+HaloPSA prior to 2.250.115 contains an authentication bypass and SQL injection vulnerability in the /api/Tickets endpoint allowing admin account takeover.
+
+**Do:** Upgrade HaloPSA to version 2.250.115 or later (or beta builds 2.264.9+).
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160777) · [The Hacker News](https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html) · [SecurityWeek](https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/)
+
 ### 🟠 Phoenix Contact hit by cyberattack, takes IT systems offline
 `exploited`
 
@@ -564,15 +689,6 @@ UVdesk core-framework through 1.1.7 contains a path traversal flaw in TicketServ
 **Do:** Upgrade UVdesk core-framework beyond 1.1.7.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-162078)
-
-### 🟠 HaloPSA /api/Tickets Auth Bypass and SQLi Flaw
-`CVE-2026-160777 · CVSS 9.8`
-
-HaloPSA prior to 2.250.115 contains an authentication bypass and SQL injection vulnerability in the /api/Tickets endpoint allowing admin account takeover.
-
-**Do:** Upgrade HaloPSA to version 2.250.115 or later (or beta builds 2.264.9+).
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160777) · [The Hacker News](https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html) · [SecurityWeek](https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/)
 
 ### 🟠 QEMU VM Escape Flaw Requires VPS Power Cycles
 
@@ -1034,15 +1150,6 @@ Singapore's NHG Health disclosed a data breach impacting approximately 1.1 milli
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/)
 
-### 🟠 ScyllaDB Cloud Breach Exposes Source Code and Customer Data
-`exploited`
-
-A threat actor exploited a zero-day vulnerability to gain access to ScyllaDB’s development, CI/CD, and production environments, exposing data and source code.
-
-**Do:** Review cloud environment access logs and apply vendor security updates.
-
-[SecurityWeek](https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/)
-
 ### 🟠 Argo CD Arbitrary Command Execution via Symlink Flaw
 `CVE-2026-159562 · CVSS 9.9`
 
@@ -1060,47 +1167,4 @@ Argo CD versions 2.1.0 through 3.6.6 contain an argument injection vulnerability
 **Do:** Upgrade Argo CD to versions 3.4.19, 3.5.13, 3.6.7 or later.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-159564)
-
-### 🟠 PaperCut NG and MF Servers Targeted in AI-Assisted Attacks
-`exploited`
-
-PaperCut warns that threat actors are using AI tools to exploit complex multi-step vulnerability chains in internet-facing PaperCut NG and MF servers.
-
-**Do:** Audit exposure of PaperCut NG and MF servers and apply latest vendor patches and mitigations.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/) · [The Hacker News](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)
-
-### 🟠 KFC Japan Data Breach Exposes Customer Information
-`exploited`
-
-KFC Japan disclosed a data breach affecting up to 17.45 million customers after hackers compromised a third-party cloud-based data analytics service.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/)
-
-### 🟠 Card-Skimming Campaign Affects 300+ Payment Pages
-`exploited`
-
-A card-skimming campaign has compromised over 300 payment pages across eight countries, including municipal and utility portals.
-
-**Do:** Audit web checkout pages for unauthorized scripts and third-party code integrity.
-
-[The Hacker News](https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html)
-
-### 🟠 Convex Auth Improper Authentication Vulnerability
-`CVE-2026-159417 · CVSS 9.3`
-
-Convex Auth before 0.0.99 contains an improper authentication flaw allowing unauthenticated attackers to take over accounts by manipulating email and phone parameters.
-
-**Do:** Upgrade Convex Auth to 0.0.99 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-159417)
-
-### 🟠 node-git-lib OS Command Injection Vulnerability
-`CVE-2020-37295 · CVSS 9.8`
-
-Node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() function, allowing attackers controlling input to execute system commands.
-
-**Do:** Upgrade node-git-lib beyond version 1.6.0.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-37295)
 

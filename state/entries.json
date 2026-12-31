@@ -1,5 +1,345 @@
 [
  {
+  "key": "nvd:CVE-2026-162750",
+  "tier": "act",
+  "score": 72,
+  "headline": "InHand Networks IR302 OS Command Injection Vulnerability",
+  "tldr": "InHand Networks IR302 up to 3.5.119 contains an OS command injection flaw in the tcpdump.cgi interface via the iface argument. Public exploits are available.",
+  "action": "Upgrade InHand Networks IR302 to version 3.5.120 or later.",
+  "category": "vulnerability",
+  "exploited": true,
+  "kev": false,
+  "cves": [
+   "CVE-2026-162750"
+  ],
+  "cvss": 9.9,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162750"
+   }
+  ],
+  "first_seen": "2026-12-31T17:57:17+00:00",
+  "updated": "2026-12-31T17:57:17+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Vail Resorts Data Breach Exposes Guest Information",
+  "tldr": "Nearly 9 million guest email addresses from Vail Resorts were leaked after being published by the Inception extortion gang.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+   }
+  ],
+  "first_seen": "2026-12-31T17:57:17+00:00",
+  "updated": "2026-12-31T17:57:17+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/france-cyberattacks-website-offline",
+  "tier": "watch",
+  "score": 69,
+  "headline": "French Government Services Offline Following Cyberattacks",
+  "tldr": "The French government took its tax website offline and suspended driver's license applications amid a wave of cyber intrusions disrupting public services.",
+  "action": "",
+  "category": "outage",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/france-cyberattacks-website-offline"
+   }
+  ],
+  "first_seen": "2026-12-31T17:57:17+00:00",
+  "updated": "2026-12-31T17:57:17+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+  "tier": "watch",
+  "score": 69,
+  "headline": "ZeroTier Discloses Breach Linked to Suspected Zero-Day",
+  "tldr": "ZeroTier suffered a breach of internal systems, databases, and billing data between December 18 and 22, 2026, leveraging a suspected zero-day vulnerability in its Legacy Central platform.",
+  "action": "Recreate ZeroTier networks as advised by the vendor.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+   }
+  ],
+  "first_seen": "2026-12-31T17:57:17+00:00",
+  "updated": "2026-12-31T17:57:17+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts",
+  "tier": "watch",
+  "score": 66,
+  "headline": "Zoho Confirms Data Breach via Employee Social Engineering",
+  "tldr": "Zoho disclosed a data breach after hackers compromised two employee accounts via social engineering and exfiltrated customer information.",
+  "action": "Review access controls and monitor employee accounts for social engineering indicators.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/"
+   },
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+   }
+  ],
+  "first_seen": "2026-12-31T17:57:17+00:00",
+  "updated": "2026-12-31T17:57:17+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-163473",
+  "tier": "watch",
+  "score": 64,
+  "headline": "Stormkit Authentication Bypass and Account Takeover Flaw",
+  "tldr": "Stormkit before 2026.09.29.1 contains a missing authentication vulnerability in the GitHub callback handler, allowing unauthenticated attackers to overwrite GitHub credentials and take over repository access.",
+  "action": "Upgrade Stormkit to version 2026.09.29.1 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-163473"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "github",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163473"
+   }
+  ],
+  "first_seen": "2026-12-31T17:57:17+00:00",
+  "updated": "2026-12-31T17:57:17+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+  "tier": "watch",
+  "score": 61,
+  "headline": "European Banks Restrict Online Services Amid Surge in Attacks",
+  "tldr": "At least 18 banks across six European countries restricted online services following security breaches and precautions amid rising cyberattacks.",
+  "action": "",
+  "category": "outage",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+   }
+  ],
+  "first_seen": "2026-12-31T17:57:17+00:00",
+  "updated": "2026-12-31T17:57:17+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-163464",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Guaardvark Missing Authentication RCE Flaw",
+  "tldr": "Guaardvark before 3.6.0 contains a missing authentication vulnerability in POST /api/swarm/launch, allowing unauthenticated remote attackers to achieve remote code execution.",
+  "action": "Upgrade Guaardvark to version 3.6.0 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-163464"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163464"
+   }
+  ],
+  "first_seen": "2026-12-31T17:57:17+00:00",
+  "updated": "2026-12-31T17:57:17+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-163465",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Guaardvark Plugin Control Authentication Bypass Flaw",
+  "tldr": "Guaardvark before 3.7.0 contains a missing authentication vulnerability in plugin control routes, allowing unauthenticated attackers to install and reconfigure plugins.",
+  "action": "Upgrade Guaardvark to version 3.7.0 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-163465"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163465"
+   }
+  ],
+  "first_seen": "2026-12-31T17:57:17+00:00",
+  "updated": "2026-12-31T17:57:17+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-163474",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Stormkit Unsigned Webhook Deployment Trigger Flaw",
+  "tldr": "Stormkit before 2026.09.28.1 contains a missing authentication vulnerability allowing unauthenticated attackers to trigger deployments using unsigned Git webhooks.",
+  "action": "Upgrade Stormkit to version 2026.09.28.1 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-163474"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163474"
+   }
+  ],
+  "first_seen": "2026-12-31T17:57:17+00:00",
+  "updated": "2026-12-31T17:57:17+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-163495",
+  "tier": "watch",
+  "score": 59,
+  "headline": "ComfyUI-Login Authentication Bypass Flaw",
+  "tldr": "ComfyUI-Login before 1.0.1 contains an authentication bypass vulnerability allowing unauthenticated attackers to read, write, and delete user data files via specific suffixed paths.",
+  "action": "Upgrade ComfyUI-Login to version 1.0.1 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-163495"
+  ],
+  "cvss": 9.4,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163495"
+   }
+  ],
+  "first_seen": "2026-12-31T17:57:17+00:00",
+  "updated": "2026-12-31T17:57:17+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-163527",
+  "tier": "watch",
+  "score": 59,
+  "headline": "MONAI Label Insecure Default Initialization Flaw",
+  "tldr": "MONAI Label 0.1.0 before 0.8.9 binds to all interfaces by default with authentication disabled, allowing unauthenticated remote access to studies and administrative APIs.",
+  "action": "Upgrade MONAI Label to version 0.8.9 or later and ensure authentication is enabled.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-163527"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163527"
+   }
+  ],
+  "first_seen": "2026-12-31T17:57:17+00:00",
+  "updated": "2026-12-31T17:57:17+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+  "tier": "watch",
+  "score": 53,
+  "headline": "Brunello Cucinelli Confirms Data Theft and Ransom Demand",
+  "tldr": "Italian luxury brand Brunello Cucinelli received a ransomware demand following a data theft incident.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom"
+   }
+  ],
+  "first_seen": "2026-12-31T17:57:17+00:00",
+  "updated": "2026-12-31T17:57:17+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/spain-football-rfef-cyberattack",
+  "tier": "watch",
+  "score": 53,
+  "headline": "Spanish Soccer Federation Hit by Cyberattack",
+  "tldr": "Spain's national soccer federation suffered a cyberattack affecting the digital platform used for player registration and licenses.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/spain-football-rfef-cyberattack"
+   }
+  ],
+  "first_seen": "2026-12-31T17:57:17+00:00",
+  "updated": "2026-12-31T17:57:17+00:00"
+ },
+ {
   "key": "nvd:CVE-2022-51038",
   "tier": "watch",
   "score": 67,
@@ -392,10 +732,14 @@
    {
     "source": "CISA KEV",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566"
+   },
+   {
+    "source": "SecurityWeek",
+    "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
    }
   ],
   "first_seen": "2026-12-30T19:41:50+00:00",
-  "updated": "2026-12-30T19:41:50+00:00"
+  "updated": "2026-12-31T17:57:17+00:00"
  },
  {
   "key": "kev:CVE-2026-160619",
@@ -1925,14 +2269,14 @@
  },
  {
   "key": "nvd:CVE-2026-160777",
-  "tier": "watch",
+  "tier": "act",
   "score": 67,
-  "headline": "HaloPSA /api/Tickets Auth Bypass and SQLi Flaw",
+  "headline": "Now exploited: HaloPSA /api/Tickets Auth Bypass and SQLi Flaw",
   "tldr": "HaloPSA prior to 2.250.115 contains an authentication bypass and SQL injection vulnerability in the /api/Tickets endpoint allowing admin account takeover.",
   "action": "Upgrade HaloPSA to version 2.250.115 or later (or beta builds 2.264.9+).",
   "category": "vulnerability",
-  "exploited": false,
-  "kev": false,
+  "exploited": true,
+  "kev": true,
   "cves": [
    "CVE-2026-160777"
   ],
@@ -1958,7 +2302,7 @@
    }
   ],
   "first_seen": "2026-12-29T03:02:50+00:00",
-  "updated": "2026-12-29T12:45:02+00:00"
+  "updated": "2026-12-31T17:57:17+00:00"
  },
  {
   "key": "rss:https://therecord.media/arizona-cyberattack-university-ai",
