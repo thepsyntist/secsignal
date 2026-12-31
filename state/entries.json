@@ -1,5 +1,103 @@
 [
  {
+  "key": "ghsa:GHSA-cpqq-22v3-2wfm",
+  "tier": "watch",
+  "score": 67,
+  "headline": "SGLang Unauthenticated Weight Exfiltration and Tampering Flaw",
+  "tldr": "SGLang before 1.0.0 features unauthenticated weight-transfer endpoints allowing unauthorized model weight exfiltration and tampering on servers started without API keys.",
+  "action": "Upgrade SGLang to 1.0.0 or later and ensure API keys are enabled.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-15978"
+  ],
+  "cvss": 9.1,
+  "epss": 0.0053,
+  "watch": "",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-cpqq-22v3-2wfm"
+   }
+  ],
+  "first_seen": "2026-12-31T01:07:27+00:00",
+  "updated": "2026-12-31T01:07:27+00:00"
+ },
+ {
+  "key": "rss:https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Rhode Island Judiciary Cancels Court Dates Following Cyberattack",
+  "tldr": "A cyberattack impacting the Rhode Island Judiciary forced the suspension of court dates from December 27 through January 6.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Record",
+    "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident"
+   }
+  ],
+  "first_seen": "2026-12-31T01:07:27+00:00",
+  "updated": "2026-12-31T01:07:27+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-7r39-x8rp-x2hf",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Ruby debug Gem Remote Cookie Bypass RCE Flaw",
+  "tldr": "The rubygems debug package fails to check the remote debugger cookie for some client types, allowing arbitrary Ruby code execution if TCP/IP ports are exposed.",
+  "action": "Update the debug gem and restrict access to remote debugger ports.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-162279"
+  ],
+  "cvss": 9.2,
+  "epss": 0.00516,
+  "watch": "",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-7r39-x8rp-x2hf"
+   }
+  ],
+  "first_seen": "2026-12-31T01:07:27+00:00",
+  "updated": "2026-12-31T01:07:27+00:00"
+ },
+ {
+  "key": "ghsa:GHSA-wg5r-4h8f-3w25",
+  "tier": "watch",
+  "score": 59,
+  "headline": "Ruby debug Gem Sentinel Cookie Bypass RCE Flaw",
+  "tldr": "The rubygems debug package allows bypassing the remote debugger cookie by sending an unauthenticated sentinel message, leading to arbitrary code execution.",
+  "action": "Update the debug gem and restrict access to remote debugger ports.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-162280"
+  ],
+  "cvss": 9.2,
+  "epss": 0.00516,
+  "watch": "",
+  "links": [
+   {
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-wg5r-4h8f-3w25"
+   }
+  ],
+  "first_seen": "2026-12-31T01:07:27+00:00",
+  "updated": "2026-12-31T01:07:27+00:00"
+ },
+ {
   "key": "rss:https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
   "tier": "act",
   "score": 97,

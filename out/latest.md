@@ -2,6 +2,42 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2026-12-31
+
+### 🟠 SGLang Unauthenticated Weight Exfiltration and Tampering Flaw
+`CVE-2026-15978 · CVSS 9.1 · EPSS 0.01`
+
+SGLang before 1.0.0 features unauthenticated weight-transfer endpoints allowing unauthorized model weight exfiltration and tampering on servers started without API keys.
+
+**Do:** Upgrade SGLang to 1.0.0 or later and ensure API keys are enabled.
+
+[GitHub Advisory](https://github.com/advisories/GHSA-cpqq-22v3-2wfm)
+
+### 🟠 Rhode Island Judiciary Cancels Court Dates Following Cyberattack
+`exploited`
+
+A cyberattack impacting the Rhode Island Judiciary forced the suspension of court dates from December 27 through January 6.
+
+[The Record](https://therecord.media/rhode-island-cancels-court-dates-after-incident)
+
+### 🟠 Ruby debug Gem Remote Cookie Bypass RCE Flaw
+`CVE-2026-162279 · CVSS 9.2 · EPSS 0.01`
+
+The rubygems debug package fails to check the remote debugger cookie for some client types, allowing arbitrary Ruby code execution if TCP/IP ports are exposed.
+
+**Do:** Update the debug gem and restrict access to remote debugger ports.
+
+[GitHub Advisory](https://github.com/advisories/GHSA-7r39-x8rp-x2hf)
+
+### 🟠 Ruby debug Gem Sentinel Cookie Bypass RCE Flaw
+`CVE-2026-162280 · CVSS 9.2 · EPSS 0.01`
+
+The rubygems debug package allows bypassing the remote debugger cookie by sending an unauthenticated sentinel message, leading to arbitrary code execution.
+
+**Do:** Update the debug gem and restrict access to remote debugger ports.
+
+[GitHub Advisory](https://github.com/advisories/GHSA-wg5r-4h8f-3w25)
+
 ## 2026-12-30
 
 ### 🔴 Citrix NetScaler Authentication Bypass Flaw Exploited
@@ -935,33 +971,6 @@ Argo CD versions 2.1.0 through 3.6.6 contain an argument injection vulnerability
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-159564)
 
-### 🟠 Zbtlink WG3526 and Z8103AX OS Command Injection Flaw
-`CVE-2026-155818 · CVSS 9.8`
-
-Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthenticated OS command injection vulnerability in the set_wifi_client operation of the /cgi-bin/webapi interface. Unauthenticated remote attackers can send a crafted macaddr parameter to execute arbitrary commands as root.
-
-**Do:** Apply vendor firmware updates if available or restrict access to the web management interface.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155818)
-
-### 🟠 facileManager Missing Authentication Flaw
-`CVE-2026-159152, CVE-2026-159443 · CVSS 10.0`
-
-facileManager before 6.0.11 contains a missing authentication vulnerability in admin-servers.php that allows unauthenticated attackers to retrieve stored SSH private keys and gain root access on managed servers.
-
-**Do:** Upgrade facileManager to version 6.0.11 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-159152) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-159443)
-
-### 🟠 Platypush Path Traversal and RCE Vulnerability
-`CVE-2026-159153 · CVSS 9.8`
-
-Platypush before 1.4.2 contains a path traversal vulnerability in the unauthenticated GET /resources/ route, enabling attackers to read configuration files and replay session tokens to execute commands.
-
-**Do:** Upgrade Platypush to version 1.4.2 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-159153)
-
 ### 🟠 PaperCut NG and MF Servers Targeted in AI-Assisted Attacks
 `exploited`
 
@@ -987,13 +996,6 @@ A card-skimming campaign has compromised over 300 payment pages across eight cou
 
 [The Hacker News](https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html)
 
-### 🟠 City of Omaha Confirms Ransomware Attack
-`exploited`
-
-The government of Omaha, Nebraska, confirmed it is facing a ransomware extortion attack involving the theft of data belonging to residents.
-
-[The Record](https://therecord.media/omaha-cyberattack-ransomware-nebraska)
-
 ### 🟠 Convex Auth Improper Authentication Vulnerability
 `CVE-2026-159417 · CVSS 9.3`
 
@@ -1003,42 +1005,6 @@ Convex Auth before 0.0.99 contains an improper authentication flaw allowing unau
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-159417)
 
-### 🟠 NocoBase plugin-block-template Privilege Escalation Flaw
-`CVE-2026-155832 · CVSS 9.8`
-
-NocoBase @nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a privilege escalation vulnerability in the blockTemplates:link action. Authenticated users with the default member role can assign themselves administrative roles and permissions.
-
-**Do:** Upgrade NocoBase @nocobase/plugin-block-template to version 2.2.59 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155832)
-
-### 🟠 Kirschbaum-development eloquent-power-joins SQL Injection
-`CVE-2026-159138 · CVSS 9.3`
-
-Kirschbaum-development eloquent-power-joins before 4.4.0 contains an SQL injection vulnerability via crafted aggregation arguments supplied to orderByPowerJoins(), allowing attackers to read data from accessible tables.
-
-**Do:** Upgrade eloquent-power-joins to version 4.4.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-159138)
-
-### 🟠 libopenapi-validator Authentication Bypass Flaw
-`CVE-2026-159159, CVE-2026-159160 · CVSS 9.3`
-
-libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability due to path matching failing to percent-decode path segments during radix tree lookups.
-
-**Do:** Upgrade libopenapi-validator to version 0.16.3 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-159159) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-159160)
-
-### 🟠 Tanq16 local-content-share Path Traversal Flaw
-`CVE-2026-159174 · CVSS 9.8`
-
-Tanq16 local-content-share through 37 contains a path traversal vulnerability in file handling endpoints, allowing unauthenticated attackers to read, overwrite, delete, or rename server files.
-
-**Do:** Upgrade or apply patches to local-content-share beyond version 37.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-159174)
-
 ### 🟠 Microsoft Windows SMB Signing Unpatched Flaw
 
 An unpatched flaw in SMB signing affecting Windows 11 and Windows Server allows attackers to intercept and forge AES-GMAC signed session traffic to read, change, or delete files.
@@ -1046,15 +1012,6 @@ An unpatched flaw in SMB signing affecting Windows 11 and Windows Server allows 
 **Do:** Monitor Microsoft security advisories and apply patches when available.
 
 [The Hacker News](https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/)
-
-### 🟠 Casio Confirms Data Breach via Third-Party Provider Yotpo
-`exploited`
-
-Casio confirmed that a security breach at its third-party service provider Yotpo exposed 1.35 million customer records.
-
-**Do:** Monitor accounts for potential phishing or credential misuse if affected.
-
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/)
 
 ### 🟠 node-git-lib OS Command Injection Vulnerability
 `CVE-2020-37295 · CVSS 9.8`
