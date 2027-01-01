@@ -2,6 +2,53 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2027-01-01
+
+### 🔴 Foxit Admin Console Cross-Tenant Authorization Vulnerability Breach
+`exploited`
+
+Foxit disclosed a cyber attack where attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console to access customer integration settings and credentials. Affected Microsoft Entra users are urged to revoke app secrets.
+
+**Do:** Revoke app secrets and review integration settings for Foxit Admin Console in Microsoft Entra.
+
+[The Hacker News](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html)
+
+### 🟠 Zapier Security Incident Exposes Customer Records and Config Data
+`exploited`
+
+Zapier disclosed a security incident where an unauthorized third-party accessed an employee's Looker analytics account to query customer records and Zap configuration data between March 30 and July 27, 2026.
+
+**Do:** Review Zapier integration permissions and audit accounts for unauthorized access.
+
+[The Hacker News](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html)
+
+### 🟠 Dolibarr ERP CRM Authentication Bypass Vulnerability
+`CVE-2026-163740 · CVSS 9.8`
+
+Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in check_user_password_ldap() allowing unauthenticated attackers to log in by submitting an empty password via WebDAV, SOAP, or OpenID-enabled logins.
+
+**Do:** Upgrade Dolibarr ERP CRM to a patched version.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-163740)
+
+### 🟠 OpenGRC Vendor Portal Missing Authentication Vulnerability
+`CVE-2026-163741 · CVSS 9.3`
+
+OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal survey access page, allowing unauthenticated attackers to overwrite vendor user passwords via the setPassword() action.
+
+**Do:** Upgrade OpenGRC to version 1.1.0 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-163741)
+
+### 🟠 WGDashboard Rate Limiting Flaw Allows Account Takeover
+`CVE-2026-163768 · CVSS 9.3`
+
+WGDashboard 4.3.0 before 4.3.5 lacks rate limiting on password reset endpoints, allowing attackers to brute-force six-digit reset tokens, reset passwords and TOTP secrets, and read WireGuard private keys.
+
+**Do:** Upgrade WGDashboard to version 4.3.5 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-163768)
+
 ## 2026-12-31
 
 ### 🔴 Linksys RE6700 OS Command Injection Vulnerability
@@ -629,7 +676,7 @@ HaloPSA prior to 2.250.115 contains an authentication bypass and SQL injection v
 
 **Do:** Upgrade HaloPSA to version 2.250.115 or later (or beta builds 2.264.9+).
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160777) · [The Hacker News](https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html) · [SecurityWeek](https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160777) · [The Hacker News](https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html) · [SecurityWeek](https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/) · [CISA Advisories](https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog) · [The Hacker News](https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html)
 
 ### 🟠 Phoenix Contact hit by cyberattack, takes IT systems offline
 `exploited`
@@ -1119,14 +1166,6 @@ Australian fashion retailer Supré and Italian payments group Nexi disclosed dat
 
 ## 2026-12-25
 
-### 🔴 Linux Backdoor Discovered in Debian and Ubuntu Anacron Package
-
-A backdoor capable of running a payload with root privileges was discovered in anacron versions 2.3-46 through 2.3-53 shipped with Debian and Ubuntu.
-
-**Do:** Update anacron to a patched version and audit systems for unauthorized modifications.
-
-[The Hacker News](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/)
-
 ### 🟠 Adminer Pre-Auth RCE Vulnerability in PostgreSQL Login
 
 Adminer version 6.3.4 fixes a critical pre-authentication RCE flaw (CVSS 9.8) allowing unauthenticated users to execute code via the PostgreSQL login page. The official Docker image is currently shipping the vulnerable version.
@@ -1134,14 +1173,6 @@ Adminer version 6.3.4 fixes a critical pre-authentication RCE flaw (CVSS 9.8) al
 **Do:** Upgrade Adminer to 6.3.4+ and update official Docker images.
 
 [The Hacker News](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html)
-
-### 🟠 Eclipse Adoptium Temurin 17 Marketplace Listing Altered via Leaked Key
-
-A leaked Eclipse Adoptium marketplace signing key was used to sign an altered marketplace download URL for Eclipse Temurin 17 Linux build, pointing to an outside web host for four minutes.
-
-**Do:** Verify integrity of Eclipse Temurin 17 builds deployed from the marketplace during the incident.
-
-[The Hacker News](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)
 
 ### 🟠 Coinbase Deposit Processing Bug Exploited to Steal Corporate Funds
 `exploited`

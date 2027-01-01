@@ -1,5 +1,126 @@
 [
  {
+  "key": "rss:https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+  "tier": "act",
+  "score": 74,
+  "headline": "Foxit Admin Console Cross-Tenant Authorization Vulnerability Breach",
+  "tldr": "Foxit disclosed a cyber attack where attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console to access customer integration settings and credentials. Affected Microsoft Entra users are urged to revoke app secrets.",
+  "action": "Revoke app secrets and review integration settings for Foxit Admin Console in Microsoft Entra.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "entra",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+   }
+  ],
+  "first_seen": "2027-01-01T07:11:33+00:00",
+  "updated": "2027-01-01T07:11:33+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+  "tier": "watch",
+  "score": 69,
+  "headline": "Zapier Security Incident Exposes Customer Records and Config Data",
+  "tldr": "Zapier disclosed a security incident where an unauthorized third-party accessed an employee's Looker analytics account to query customer records and Zap configuration data between March 30 and July 27, 2026.",
+  "action": "Review Zapier integration permissions and audit accounts for unauthorized access.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+   }
+  ],
+  "first_seen": "2027-01-01T07:11:33+00:00",
+  "updated": "2027-01-01T07:11:33+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-163740",
+  "tier": "watch",
+  "score": 67,
+  "headline": "Dolibarr ERP CRM Authentication Bypass Vulnerability",
+  "tldr": "Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in check_user_password_ldap() allowing unauthenticated attackers to log in by submitting an empty password via WebDAV, SOAP, or OpenID-enabled logins.",
+  "action": "Upgrade Dolibarr ERP CRM to a patched version.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-163740"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163740"
+   }
+  ],
+  "first_seen": "2027-01-01T07:11:33+00:00",
+  "updated": "2027-01-01T07:11:33+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-163741",
+  "tier": "watch",
+  "score": 59,
+  "headline": "OpenGRC Vendor Portal Missing Authentication Vulnerability",
+  "tldr": "OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal survey access page, allowing unauthenticated attackers to overwrite vendor user passwords via the setPassword() action.",
+  "action": "Upgrade OpenGRC to version 1.1.0 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-163741"
+  ],
+  "cvss": 9.3,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163741"
+   }
+  ],
+  "first_seen": "2027-01-01T07:11:33+00:00",
+  "updated": "2027-01-01T07:11:33+00:00"
+ },
+ {
+  "key": "nvd:CVE-2026-163768",
+  "tier": "watch",
+  "score": 59,
+  "headline": "WGDashboard Rate Limiting Flaw Allows Account Takeover",
+  "tldr": "WGDashboard 4.3.0 before 4.3.5 lacks rate limiting on password reset endpoints, allowing attackers to brute-force six-digit reset tokens, reset passwords and TOTP secrets, and read WireGuard private keys.",
+  "action": "Upgrade WGDashboard to version 4.3.5 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-163768"
+  ],
+  "cvss": 9.3,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163768"
+   }
+  ],
+  "first_seen": "2027-01-01T07:11:33+00:00",
+  "updated": "2027-01-01T07:11:33+00:00"
+ },
+ {
   "key": "nvd:CVE-2026-162960",
   "tier": "act",
   "score": 72,
@@ -2353,10 +2474,14 @@
    {
     "source": "CISA Advisories",
     "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
+   },
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
    }
   ],
   "first_seen": "2026-12-29T03:02:50+00:00",
-  "updated": "2026-12-31T23:42:36+00:00"
+  "updated": "2027-01-01T07:11:33+00:00"
  },
  {
   "key": "rss:https://therecord.media/arizona-cyberattack-university-ai",
