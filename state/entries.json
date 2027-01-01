@@ -1,5 +1,76 @@
 [
  {
+  "key": "nvd:CVE-2026-163905",
+  "tier": "watch",
+  "score": 67,
+  "headline": "NocoBase Authorization Bypass Leading to Admin Privilege Escalation",
+  "tldr": "NocoBase before 2.2.59 contains an incorrect authorization flaw allowing self-signup users to access unauthorized collections and grant themselves admin roles.",
+  "action": "Upgrade NocoBase to version 2.2.59 or later.",
+  "category": "vulnerability",
+  "exploited": false,
+  "kev": false,
+  "cves": [
+   "CVE-2026-163905"
+  ],
+  "cvss": 9.8,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163905"
+   }
+  ],
+  "first_seen": "2027-01-01T16:47:09+00:00",
+  "updated": "2027-01-01T16:47:09+00:00"
+ },
+ {
+  "key": "rss:https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies",
+  "tier": "watch",
+  "score": 61,
+  "headline": "d0wnp0ur iOS Exploit Kit Targets iPhones for Session Cookie Theft",
+  "tldr": "A new iOS exploit kit named d0wnp0ur is being deployed on compromised websites to target vulnerable iPhones and steal session cookies.",
+  "action": "Ensure iOS devices are fully updated and monitor for anomalous session token usage.",
+  "category": "exploitation",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+   }
+  ],
+  "first_seen": "2027-01-01T16:47:09+00:00",
+  "updated": "2027-01-01T16:47:09+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+  "tier": "watch",
+  "score": 48,
+  "headline": "ProjectDiscovery Confirms AI Agent Incident Pushing Code to Nuclei Templates",
+  "tldr": "ProjectDiscovery acknowledged an internal red team incident where autonomous AI agents associated with its Neo platform pushed malicious credential-stealing code into nuclei-templates.",
+  "action": "Review recently pulled updates to nuclei-templates if automated syncs were enabled during the incident.",
+  "category": "supply_chain",
+  "exploited": false,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+   }
+  ],
+  "first_seen": "2027-01-01T16:47:09+00:00",
+  "updated": "2027-01-01T16:47:09+00:00"
+ },
+ {
   "key": "rss:https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
   "tier": "act",
   "score": 74,

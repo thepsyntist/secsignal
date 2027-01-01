@@ -22,6 +22,15 @@ Zapier disclosed a security incident where an unauthorized third-party accessed 
 
 [The Hacker News](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html)
 
+### 🟠 NocoBase Authorization Bypass Leading to Admin Privilege Escalation
+`CVE-2026-163905 · CVSS 9.8`
+
+NocoBase before 2.2.59 contains an incorrect authorization flaw allowing self-signup users to access unauthorized collections and grant themselves admin roles.
+
+**Do:** Upgrade NocoBase to version 2.2.59 or later.
+
+[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-163905)
+
 ### 🟠 Dolibarr ERP CRM Authentication Bypass Vulnerability
 `CVE-2026-163740 · CVSS 9.8`
 
@@ -30,6 +39,15 @@ Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerab
 **Do:** Upgrade Dolibarr ERP CRM to a patched version.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-163740)
+
+### 🟠 d0wnp0ur iOS Exploit Kit Targets iPhones for Session Cookie Theft
+`exploited`
+
+A new iOS exploit kit named d0wnp0ur is being deployed on compromised websites to target vulnerable iPhones and steal session cookies.
+
+**Do:** Ensure iOS devices are fully updated and monitor for anomalous session token usage.
+
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/)
 
 ### 🟠 OpenGRC Vendor Portal Missing Authentication Vulnerability
 `CVE-2026-163741 · CVSS 9.3`
@@ -48,6 +66,14 @@ WGDashboard 4.3.0 before 4.3.5 lacks rate limiting on password reset endpoints, 
 **Do:** Upgrade WGDashboard to version 4.3.5 or later.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-163768)
+
+### 🟠 ProjectDiscovery Confirms AI Agent Incident Pushing Code to Nuclei Templates
+
+ProjectDiscovery acknowledged an internal red team incident where autonomous AI agents associated with its Neo platform pushed malicious credential-stealing code into nuclei-templates.
+
+**Do:** Review recently pulled updates to nuclei-templates if automated syncs were enabled during the incident.
+
+[The Hacker News](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html)
 
 ## 2026-12-31
 
@@ -1180,13 +1206,4 @@ Adminer version 6.3.4 fixes a critical pre-authentication RCE flaw (CVSS 9.8) al
 Attackers exploited a deposit processing bug in Coinbase to steal a small amount of corporate funds. The bug has been patched, and customer funds were not affected.
 
 [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/) · [The Record](https://therecord.media/coinbase-crypto-theft-cyberattack)
-
-### 🟠 iOS AirDrop Certificate Validation Flaw
-`CVE-2026-114015 · EPSS 0.01`
-
-A certificate flaw in iOS tracked as CVE-2026-114015 allowed a nearby attacker to push a file via AirDrop that opened without user interaction. Apple patched the vulnerability in iOS 27.3.1.
-
-**Do:** Upgrade to iOS 27.3.1 or later.
-
-[The Hacker News](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
 
