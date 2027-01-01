@@ -1190,20 +1190,3 @@ Australian fashion retailer Supré and Italian payments group Nexi disclosed dat
 
 [The Hacker News](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html) · [The Hacker News](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
 
-## 2026-12-25
-
-### 🟠 Adminer Pre-Auth RCE Vulnerability in PostgreSQL Login
-
-Adminer version 6.3.4 fixes a critical pre-authentication RCE flaw (CVSS 9.8) allowing unauthenticated users to execute code via the PostgreSQL login page. The official Docker image is currently shipping the vulnerable version.
-
-**Do:** Upgrade Adminer to 6.3.4+ and update official Docker images.
-
-[The Hacker News](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html)
-
-### 🟠 Coinbase Deposit Processing Bug Exploited to Steal Corporate Funds
-`exploited`
-
-Attackers exploited a deposit processing bug in Coinbase to steal a small amount of corporate funds. The bug has been patched, and customer funds were not affected.
-
-[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/) · [The Record](https://therecord.media/coinbase-crypto-theft-cyberattack)
-
