@@ -41,13 +41,13 @@ Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerab
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-163740)
 
 ### 🟠 d0wnp0ur iOS Exploit Kit Targets iPhones for Session Cookie Theft
-`exploited`
+`CVE-2026-132519 · exploited`
 
 A new iOS exploit kit named d0wnp0ur is being deployed on compromised websites to target vulnerable iPhones and steal session cookies.
 
 **Do:** Ensure iOS devices are fully updated and monitor for anomalous session token usage.
 
-[BleepingComputer](https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/)
+[BleepingComputer](https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/) · [The Hacker News](https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html)
 
 ### 🟠 OpenGRC Vendor Portal Missing Authentication Vulnerability
 `CVE-2026-163741 · CVSS 9.3`
@@ -1127,15 +1127,6 @@ Rogers Communications warned internet and TV customers of a data breach after un
 
 ## 2026-12-26
 
-### 🔴 authentik Proxy Outpost Authentication Bypass Vulnerability
-`CVE-2026-160086 · CVSS 9.3`
-
-authentik before 2026.5.9 and versions 2026.8.0 through 2026.8.6 contain an authentication bypass flaw in the proxy outpost's nginx forward-auth handler. Unauthenticated attackers can use traversal sequences to bypass session checks and gain read and write access to protected upstream resources.
-
-**Do:** Upgrade authentik to 2026.5.9 or 2026.8.7+.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160086)
-
 ### 🟠 Volumio OS Command Injection Vulnerability
 `CVE-2026-160415 · CVSS 9.8`
 
@@ -1144,33 +1135,6 @@ Volumio before 4.264 contains an OS command injection vulnerability via the Sock
 **Do:** Upgrade Volumio to 4.264 or later.
 
 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160415)
-
-### 🟠 OCO-Server Incorrect Authorization Vulnerability
-`CVE-2026-160090 · CVSS 9.4`
-
-OCO-Server before 1.3.0 contains an incorrect authorization vulnerability in deployment rule creation and editing functions. Authenticated users with group write permissions can create deployment rules to install packages and execute commands as root or SYSTEM on unauthorized managed computers.
-
-**Do:** Upgrade OCO-Server to 1.3.0 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160090)
-
-### 🟠 OpenSign Missing Authorization Vulnerability
-`CVE-2026-160093, CVE-2026-160414 · CVSS 9.3`
-
-OpenSign before 3.3.1 contains a missing authorization vulnerability allowing unauthenticated attackers to forge email login codes for any account via the Parse REST API. Attackers can obtain session tokens and compromise victim accounts.
-
-**Do:** Upgrade OpenSign to 3.3.1 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160093) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160414)
-
-### 🟠 @smenikdov/libreoffice-convert OS Command Injection Vulnerability
-`CVE-2026-160131 · CVSS 9.8`
-
-@smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles(). Attackers influencing outputDir or extOutput arguments can inject shell metacharacters to execute arbitrary commands as the Node.js process.
-
-**Do:** Upgrade @smenikdov/libreoffice-convert to 1.0.6 or later.
-
-[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-160131)
 
 ### 🟠 Orlando Health Confirms Disruption from ARTEX Cyberattack
 `exploited`
