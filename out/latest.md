@@ -2,6 +2,33 @@
 
 🔴 act now · 🟠 worth knowing
 
+## 2027-01-02
+
+### 🟠 Alby Confirms Bitcoin Theft and Drained Cloud Wallets
+`exploited`
+
+Attackers breached Alby and drained funds from some customers of its Alby Cloud hosting service. The company advised users running self-hosted Alby Hub with linked Alby accounts to shut down their wallets.
+
+**Do:** Shut down self-hosted Alby Hub instances with linked Alby accounts as advised.
+
+[The Hacker News](https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html)
+
+### 🟠 CloudSEK: Attackers Harvest 23,900+ WhatsApp Business Tokens
+`exploited`
+
+Attackers harvested over 23,900 WhatsApp Business tokens in a campaign against messaging providers, allowing them to send messages appearing to come from real organizations.
+
+[The Hacker News](https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html)
+
+### 🟠 AlmaLinux Breach via MantisBT Bug Tracker Vulnerability
+`exploited`
+
+AlmaLinux reset passwords for all accounts on its public bug tracker after attackers compromised the site using a flaw in MantisBT software.
+
+**Do:** Reset your AlmaLinux bug tracker and central account passwords if you have an account.
+
+[The Hacker News](https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html)
+
 ## 2027-01-01
 
 ### 🔴 Foxit Admin Console Cross-Tenant Authorization Vulnerability Breach
@@ -1144,13 +1171,4 @@ Florida healthcare system Orlando Health confirmed that recent IT disruptions an
 **Do:** Monitor systems for unauthorized activity and follow incident response procedures.
 
 [BleepingComputer](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/)
-
-### 🟠 Supré and Nexi Data Breaches Expose Payment Card Data
-`exploited`
-
-Australian fashion retailer Supré and Italian payments group Nexi disclosed data breaches involving card-skimming and unauthorized access that exposed credit card data for tens of thousands of customers.
-
-**Do:** Review payment gateway scripts and monitor for unauthorized data exfiltration.
-
-[The Hacker News](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html) · [The Hacker News](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
 

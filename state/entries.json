@@ -1,5 +1,74 @@
 [
  {
+  "key": "rss:https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+  "tier": "watch",
+  "score": 61,
+  "headline": "Alby Confirms Bitcoin Theft and Drained Cloud Wallets",
+  "tldr": "Attackers breached Alby and drained funds from some customers of its Alby Cloud hosting service. The company advised users running self-hosted Alby Hub with linked Alby accounts to shut down their wallets.",
+  "action": "Shut down self-hosted Alby Hub instances with linked Alby accounts as advised.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html"
+   }
+  ],
+  "first_seen": "2027-01-02T15:27:52+00:00",
+  "updated": "2027-01-02T15:27:52+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+  "tier": "watch",
+  "score": 61,
+  "headline": "CloudSEK: Attackers Harvest 23,900+ WhatsApp Business Tokens",
+  "tldr": "Attackers harvested over 23,900 WhatsApp Business tokens in a campaign against messaging providers, allowing them to send messages appearing to come from real organizations.",
+  "action": "",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html"
+   }
+  ],
+  "first_seen": "2027-01-02T15:27:52+00:00",
+  "updated": "2027-01-02T15:27:52+00:00"
+ },
+ {
+  "key": "rss:https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+  "tier": "watch",
+  "score": 53,
+  "headline": "AlmaLinux Breach via MantisBT Bug Tracker Vulnerability",
+  "tldr": "AlmaLinux reset passwords for all accounts on its public bug tracker after attackers compromised the site using a flaw in MantisBT software.",
+  "action": "Reset your AlmaLinux bug tracker and central account passwords if you have an account.",
+  "category": "breach",
+  "exploited": true,
+  "kev": false,
+  "cves": [],
+  "cvss": null,
+  "epss": null,
+  "watch": "",
+  "links": [
+   {
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html"
+   }
+  ],
+  "first_seen": "2027-01-02T15:27:52+00:00",
+  "updated": "2027-01-02T15:27:52+00:00"
+ },
+ {
   "key": "nvd:CVE-2026-163905",
   "tier": "watch",
   "score": 67,
